@@ -1,0 +1,25 @@
+name: Görsel üret (deneme/örnek)
+on:
+  workflow_dispatch:
+    inputs:
+      istemler: {description: "JSON liste: [\"istem1\", \"istem2\"]", required: true}
+      en: {default: "768"}
+      boy: {default: "1344"}
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Görseller (Pollinations, 45 sn'de 1)
+        env: {ISTEMLER: "${{ inputs.istemler }}", EN: "${{ inputs.en }}", BOY: "${{ inputs.boy }}"}
+        run: |
+          mkdir -p gorsel
+          python3 - <<'P'
+          import json, os, subprocess, time
+          for i, p in enumerate(json.loads(os.environ["ISTEMLER"])):
+              subprocess.run(["python3", "-u", "bilmece/tema/pol.py", f"gorsel/{i}.jpg", p, os.environ["EN"], os.environ["BOY"]])
+              time.sleep(46)
+          P
+      - uses: actions/upload-artifact@v4
+        with: {name: gorseller, path: gorsel/}
