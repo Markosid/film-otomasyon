@@ -1,0 +1,19 @@
+name: Bilmece yorum botu
+on:
+  schedule:
+    - cron: "*/20 5-21 * * *"  # TR 08:00-00:59 arası 20 dakikada bir
+  workflow_dispatch:
+    inputs:
+      deneme: {description: "Deneme (sadece yazdır, cevap yazma)", type: boolean, default: true}
+jobs:
+  yorum:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Yorumları cevapla
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: "17841444957782939"  # @bilmece.sokagi
+          DENEME: ${{ inputs.deneme && '1' || '' }}
+        run: python3 bilmece/yorum.py
