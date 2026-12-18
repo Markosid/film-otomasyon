@@ -7,8 +7,9 @@ STIL = {"boya": "cute children's crayon drawing on cream paper, wax crayon textu
         "neon": "glowing neon line art on a dark night background, vibrant pink cyan yellow neon tubes, synthwave, "}
 SON = " Square composition, centered subject, no text, no letters, no words."
 no, tema = int(sys.argv[1]), sys.argv[2]; b = B[no - 1]; d = os.path.dirname(os.path.abspath(__file__))
+os.makedirs(os.path.join(d, "img"), exist_ok=True)
 isler = [(f"img/{no}_{i}.jpg", s[0]) for i, s in enumerate(b["s"])] + [(f"img/{no}_c.jpg", "The answer is: " + b["cevap"][1] + ". " + b["cevap"][0])]
 for out, txt in isler:
     if os.path.exists(os.path.join(d, out)): continue
-    subprocess.run(["python3", os.path.join(d, "pol.py"), os.path.join(d, out), STIL[tema] + "illustrating this Turkish riddle scene (translate meaning): " + txt + SON])
+    subprocess.run(["python3", "-u", os.path.join(d, "pol.py"), os.path.join(d, out), STIL[tema] + "illustrating this Turkish riddle scene (translate meaning): " + txt + SON])
     time.sleep(46)

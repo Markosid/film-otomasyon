@@ -184,7 +184,8 @@ def main():
     if k.get("bilmece"):  # bilmece sayfası: videoyu kalıptan o anda üret
         if k.get("tema"):  # temalı çizim (boya / tebesir / neon): bilmece/tema/
             tema = takvim_yolu.parent / "tema"; no = str(k["bilmece"])
-            subprocess.run(["python3", "gorseller.py", no, k["tema"]], cwd=tema, timeout=420)  # olmazsa emojiyle devam
+            try: subprocess.run(["python3", "-u", "gorseller.py", no, k["tema"]], cwd=tema, timeout=600)
+            except subprocess.TimeoutExpired: print("görsel zaman aşımı, eksikler emojiyle")  # olmazsa emojiyle devam
             subprocess.run(["python3", "hazirla.py", no, k["tema"]], cwd=tema, check=True)
             subprocess.run(["python3", "ses.py", "IS" + no], cwd=tema, check=True)
             (takvim_yolu.parent / "stok").mkdir(exist_ok=True)
