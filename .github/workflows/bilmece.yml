@@ -1,7 +1,7 @@
 name: Bilmece paylaşımı (@bilmece.sokagi)
 on:
   schedule:
-    - cron: "7,37 9,10,15,16,18,19 * * *"  # yalnız 12, 18, 21 TR civarında bakar (gecikmeye karşı 1 saat yedek)
+    - cron: "7,37 8,9,11,12,14,15,17,18,19,20 * * *"  # 11, 14, 17, 20, 22 TR civarında bakar
   workflow_dispatch:
     inputs:
       deneme:
@@ -26,7 +26,7 @@ jobs:
         id: k
         env:
           TARIH: ${{ inputs.tarih }}
-          SAATLER: "12,18,21"
+          SAATLER: "11,14,17,20,22"
         run: python3 paylas.py bilmece/takvim.json --kontrol
       - name: Araçları kur
         if: steps.k.outputs.var == '1'
@@ -34,6 +34,7 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-freefont-ttf fonts-jetbrains-mono fonts-noto-color-emoji
           pip install -q edge-tts numpy pillow
+          (cd bilmece/tema && npm i -s --no-audit --no-fund playwright@1.49.1 && npx playwright install --with-deps chromium >/dev/null)
       - name: Videoyu üret ve paylaş
         if: steps.k.outputs.var == '1'
         env:
@@ -42,7 +43,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           DENEME: ${{ inputs.deneme && '1' || '' }}
           TARIH: ${{ inputs.tarih }}
-          SAATLER: "12,18,21"
+          SAATLER: "11,14,17,20,22"
         run: |  # kimlik yoksa film sayfasına yanlışlıkla bilmece atılmasın
           [ -n "$IG_USER_ID" ] || [ -n "$DENEME" ] || { echo "bilmece.sokagi hesap kimliği workflow dosyasına yazılmamış"; exit 1; }
           python3 paylas.py bilmece/takvim.json

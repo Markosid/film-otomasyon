@@ -182,7 +182,14 @@ def main():
         print("Şu an paylaşılacak video yok."); return
     k = takvim[i]
     if k.get("bilmece"):  # bilmece sayfası: videoyu kalıptan o anda üret
-        subprocess.run(["python3", "kalip.py", str(k["bilmece"])], cwd=takvim_yolu.parent, check=True)
+        if k.get("tema"):  # temalı çizim (boya / tebesir / neon): bilmece/tema/
+            tema = takvim_yolu.parent / "tema"; no = str(k["bilmece"])
+            subprocess.run(["python3", "hazirla.py", no, k["tema"]], cwd=tema, check=True)
+            subprocess.run(["python3", "ses.py", "IS" + no], cwd=tema, check=True)
+            (takvim_yolu.parent / "stok").mkdir(exist_ok=True)
+            subprocess.run(["node", "render.mjs", "IS" + no, str((takvim_yolu.parent / "stok" / f"bilmece{k['bilmece']:02d}.mp4").resolve())], cwd=tema, check=True)
+        else:
+            subprocess.run(["python3", "kalip.py", str(k["bilmece"])], cwd=takvim_yolu.parent, check=True)
         Path("cikti").mkdir(exist_ok=True)
         dosya = Path("cikti") / f"bilmece{k['bilmece']:02d}.mp4"
         dosya.write_bytes((takvim_yolu.parent / "stok" / dosya.name).read_bytes())

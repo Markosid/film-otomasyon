@@ -1,0 +1,91 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts/fonts.css"><style>body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<canvas id="out" width="1080" height="1920"></canvas><script src="IS/zaman.js"></script><script src="IS/veri.js"></script>
+<script>
+// Genel bilmece kalıbı: aynı içerik, farklı tema (boya | tebesir | neon). Veri: window.V (bilmece), window.Z (ses zamanları)
+const W = 1080, H = 1920, Z = window.Z, V = window.V, TEMA = V.tema;
+const out = document.getElementById('out').getContext('2d');
+const mk = () => { const c = document.createElement('canvas'); c.width = W; c.height = H; return c; };
+const C = mk(), c = C.getContext('2d');
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), seg = (t, a, b) => clamp((t - a) / (b - a)), ss = x => x * x * (3 - 2 * x);
+function rnd(s) { let a = s >>> 0; return () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+const L = k => Z.lines.find(l => l.k === k), T = k => L(k).a;
+const cur = t => Z.lines.find(l => t >= l.a - .05 && t < l.b + .25);
+const sayi = t => (t >= Z.say && t < Z.say + 5) ? 5 - Math.floor(t - Z.say) : 0;
+const pop = (t, a) => { const q = seg(t, a, a + .35); return q <= 0 ? 0 : 1 + .35 * Math.sin(q * Math.PI) * (1 - q); };
+function sar(x, txt, maxW) { const o = []; let s = ''; for (const w of txt.split(' ')) { const q = s ? s + ' ' + w : w; if (x.measureText(q).width > maxW && s) { o.push(s); s = w; } else s = q; } if (s) o.push(s); return o; }
+function doku(w, h, seed, fn) { const cv = document.createElement('canvas'); cv.width = w; cv.height = h; const x = cv.getContext('2d'), d = x.createImageData(w, h), r = rnd(seed);
+  for (let i = 0; i < w * h; i++) { const p = fn(r, i % w, (i / w) | 0); d.data.set(p, i * 4); } x.putImageData(d, 0, 0); return cv; }
+const TM = {
+  boya: { bg: '#f4efe3', ink: '#2f2c6e', acc: '#d8432f', alt: ['#4c9a52', '#3d7cc9', '#8e5bb5', '#ee8a2c'], font: '"Lilita One"', sub: '#2f2c6e', subStroke: '#f4efe3', glow: 0 },
+  tebesir: { bg: '#1f3b2d', ink: '#f1f1e8', acc: '#ffd34d', alt: ['#9fe0ff', '#ffb3c7', '#c6f28b', '#ffd34d'], font: '"Lilita One"', sub: '#f1f1e8', subStroke: '#1f3b2d', glow: 0 },
+  neon: { bg: '#0b0920', ink: '#7ef9ff', acc: '#ff3fa4', alt: ['#ffe75c', '#8dff7a', '#b48cff', '#ff9d3c'], font: '"Lilita One"', sub: '#ffffff', subStroke: '#0b0920', glow: 28 },
+}[TEMA];
+// arka plan (bir kez)
+const BG = mk(); { const p = BG.getContext('2d'); p.fillStyle = TM.bg; p.fillRect(0, 0, W, H);
+  if (TEMA === 'boya') { p.drawImage(doku(270, 480, 11, r => [120, 100, 70, r() * 22]), 0, 0, W, H); }
+  if (TEMA === 'tebesir') { p.drawImage(doku(270, 480, 7, r => [255, 255, 255, r() * 10]), 0, 0, W, H); const r = rnd(3); p.globalAlpha = .06; p.fillStyle = '#fff';
+    for (let i = 0; i < 26; i++) { p.save(); p.translate(r() * W, r() * H); p.rotate(r() * .6 - .3); p.fillRect(-200, -18, 400 + r() * 200, 36); p.restore(); } p.globalAlpha = 1;
+    p.strokeStyle = '#8a5a34'; p.lineWidth = 40; p.strokeRect(0, 0, W, H); }
+  if (TEMA === 'neon') { p.strokeStyle = 'rgba(126,249,255,.07)'; p.lineWidth = 2; for (let x = 0; x <= W; x += 60) { p.beginPath(); p.moveTo(x, 0); p.lineTo(x, H); p.stroke(); } for (let y = 0; y <= H; y += 60) { p.beginPath(); p.moveTo(0, y); p.lineTo(W, y); p.stroke(); }
+    const g = p.createRadialGradient(W / 2, 900, 100, W / 2, 900, 1100); g.addColorStop(0, 'rgba(255,63,164,.16)'); g.addColorStop(1, 'rgba(0,0,0,0)'); p.fillStyle = g; p.fillRect(0, 0, W, H); } }
+const tooth = TEMA === 'boya' ? doku(540, 960, 5, (r, x, y) => { const v = r() + .12 * Math.sin(y * 1.7); return [0, 0, 0, v < .28 ? 215 : v < .5 ? 95 : 0]; })
+  : TEMA === 'tebesir' ? doku(540, 960, 9, r => [0, 0, 0, r() < .3 ? 170 : 0]) : null;
+let BF = 0;
+function yazi(txt, x, y, px, col, o = {}) { if (!txt) return; c.save(); c.translate(x, y); c.rotate(o.rot || 0); const s = o.s ?? 1; c.scale(s, s);
+  c.font = `${o.w || 400} ${px}px ${o.f || TM.font}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.globalAlpha = o.a ?? 1;
+  let fit = px; while (c.measureText(txt).width > (o.max || 960) && fit > 30) { fit -= 4; c.font = `${o.w || 400} ${fit}px ${o.f || TM.font}`; }
+  if (TM.glow) { c.shadowColor = col; c.shadowBlur = TM.glow; c.fillStyle = col; c.fillText(txt, 0, 0); c.shadowBlur = TM.glow * .4; c.fillStyle = '#fff'; c.globalAlpha *= .85; c.fillText(txt, 0, 0); }
+  else { const r = rnd((o.seed || 1) * 53 + BF); c.fillStyle = col; c.fillText(txt, (r() - .5) * 2.4, (r() - .5) * 2.4); c.globalAlpha *= .5; c.fillText(txt, (r() - .5) * 4, (r() - .5) * 4); }
+  c.restore(); }
+function emoji(e, x, y, px, o = {}) { if (!e) return; c.save(); c.translate(x, y); c.rotate(o.rot || 0); c.scale(o.s ?? 1, o.s ?? 1); c.globalAlpha = o.a ?? 1;
+  c.font = `${px}px "Noto Color Emoji"`; c.textAlign = 'center'; c.textBaseline = 'middle';
+  if (TM.glow) { c.shadowColor = TM.acc; c.shadowBlur = 40; } c.fillText(e, 0, 0); c.restore(); }
+function cizgi(x0, y0, x1, y1, col, w, p) { if (p <= 0) return; c.save(); c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; if (TM.glow) { c.shadowColor = col; c.shadowBlur = TM.glow; }
+  c.beginPath(); c.moveTo(x0, y0); c.lineTo(x0 + (x1 - x0) * p, y0 + (y1 - y0) * p); c.stroke(); c.restore(); }
+function kart(x, y, w, h, col, p) { if (p <= 0) return; c.save(); c.globalAlpha = p; c.strokeStyle = col; c.lineWidth = 8; if (TM.glow) { c.shadowColor = col; c.shadowBlur = TM.glow; }
+  const r = 40; c.beginPath(); c.roundRect(x - w / 2, y - h / 2, w, h, r); c.stroke(); c.restore(); }
+function render(t) { BF = Math.floor(t * 8);
+  const tk = T('kanca'), tq = T('soru'), tc = T('cevap'), tsn = T('son'), sahneler = V.s.map((_, i) => T('s' + (i + 1)));
+  out.drawImage(BG, 0, 0); c.clearRect(0, 0, W, H);
+  const bob = Math.sin(t * 2.2) * 8;
+  // hikâye adımları: her adımın büyük emojisi + büyük yazısı ortada, eski adımlar küçülüp yukarı kayar
+  let aktif = -1; sahneler.forEach((a, i) => { if (t >= a) aktif = i; });
+  if (t < tq) {
+    if (t >= tk && aktif < 0) { emoji('🧩', 540, 860 + bob, 300, { s: pop(t, tk) }); yazi(V.baslik.toLocaleUpperCase('tr'), 540, 1150, 110, TM.acc, { s: pop(t, tk + .3), seed: 2, rot: -.04 }); }
+    V.s.forEach(([anl, buyuk, em, hap], i) => { if (i > aktif) return; const yeni = i === aktif, a = sahneler[i];
+      if (yeni) { (em || []).forEach((e, j) => emoji(e, 540 + (j - (em.length - 1) / 2) * 300, 800 + bob, 280, { s: pop(t, a + j * .2), rot: Math.sin(t * 1.5 + j) * .06 }));
+        kart(540, 1130, 900, 210, TM.alt[i % 4], seg(t, a, a + .4)); yazi(buyuk.toLocaleUpperCase('tr'), 540, 1130, 120, TM.alt[i % 4], { s: pop(t, a + .2), seed: 10 + i });
+        (hap || []).forEach((h, j) => { if (t > a + .9 + j * .5) yazi(h, j % 2 ? 820 : 260, j % 2 ? 560 : 520, 64, TM.acc, { s: pop(t, a + .9 + j * .5), seed: 20 + j, rot: j % 2 ? .08 : -.08 }); }); }
+      else { const y = 430 + i * 0; yazi(buyuk.toLocaleUpperCase('tr'), 540, 1330 + i * 0, 1, TM.ink, { a: 0 }); } });
+    // geçmiş adımların küçük özetleri alt kısımda
+    V.s.forEach(([, buyuk], i) => { if (i < aktif) yazi('✓ ' + buyuk.toLocaleUpperCase('tr'), 540, 1300 + i * 70, 54, TM.ink, { a: .75, seed: 40 + i }); });
+  }
+  // soru + geri sayım
+  if (t >= tq && t < tc) { yazi(V.soru[1].toLocaleUpperCase('tr'), 540, 1150, 150, TM.acc, { s: pop(t, tq) * (1 + .05 * Math.sin(t * 6)), seed: 50 });
+    yazi('?', 540, 800 + bob, 420, TM.ink, { s: pop(t, tq + .2), seed: 51 });
+    V.s.forEach(([, buyuk], i) => yazi('✓ ' + buyuk.toLocaleUpperCase('tr'), 540, 1330 + i * 70, 50, TM.ink, { a: .6, seed: 52 + i })); }
+  // cevap
+  if (t >= tc) { const zip = -Math.abs(Math.sin((t - tc) * 5)) * 40 * Math.max(0, 1 - (t - tc) / 2.4);
+    (V.cevap[2] || []).forEach((e, j) => emoji(e, 540 + (j - (V.cevap[2].length - 1) / 2) * 300, 800 + zip + bob, 320, { s: pop(t, tc + j * .15) }));
+    kart(540, 1150, 940, 240, TM.acc, seg(t, tc, tc + .4)); yazi(V.cevap[1].toLocaleUpperCase('tr'), 540, 1150, 140, TM.acc, { s: pop(t, tc + .1) * 1.05, seed: 60 });
+    const r = rnd(9); if (t < tc + 2.5) for (let i = 0; i < 40; i++) { const q = (t - tc) * (1 + r()), x = 540 + (r() - .5) * 1000 * q, y = 700 - 500 * q + 600 * q * q; c.fillStyle = TM.alt[i % 4]; c.globalAlpha = 1 - q / 2.5; c.fillRect(x, y, 16, 26); } c.globalAlpha = 1;
+    if (t > tsn) { yazi(V.son[1].toUpperCase ? V.son[1].toLocaleUpperCase('tr') : V.son[1], 540, 1400, 70, TM.ink, { s: pop(t, tsn), seed: 61, rot: -.05, a: .85 });
+      const w = 520; cizgi(540 - w / 2, 1405, 540 + w / 2, 1395, TM.acc, 10, seg(t, tsn + .5, tsn + .9)); } }
+  // üst başlık / geri sayım
+  const n = sayi(t);
+  if (n) { const q = (t - Z.say) % 1; yazi(String(n), 540, 260, 260, TM.acc, { s: 1.25 - .25 * ss(clamp(q * 4)), seed: 70 });
+    c.save(); c.strokeStyle = TM.alt[0]; c.lineWidth = 14; c.lineCap = 'round'; if (TM.glow) { c.shadowColor = TM.alt[0]; c.shadowBlur = 20; } c.beginPath(); c.arc(540, 260, 160, -1.57, -1.57 + 6.283 * (1 - (t - Z.say) / 5)); c.stroke(); c.restore(); }
+  else if (t >= tc) yazi('CEVAP', 540, 250, 160, TM.acc, { s: pop(t, tc), seed: 71, rot: -.04 });
+  else { yazi('BİLMECE', 540, 240, 140, TM.ink, { seed: 72, s: pop(t, .1) }); if (V.no) yazi('#' + V.no, 880, 330, 60, TM.acc, { seed: 73, rot: .1 }); }
+  // doku: boya ve tebeşir tozlu görünsün
+  if (tooth) { c.save(); c.globalCompositeOperation = 'destination-out'; c.imageSmoothingEnabled = false; c.globalAlpha = TEMA === 'boya' ? .8 : .55; c.drawImage(tooth, 0, 0, W, H); c.restore(); }
+  out.drawImage(C, 0, 0);
+  // altyazı
+  const l = cur(t); if (l) { const cs = l.txt.match(/[^.!?:]+[.!?:]+/g) || [l.txt], tot = cs.reduce((a, s) => a + s.length, 0); let p = l.a, txt = cs[0], pp = 1;
+    for (let i = 0; i < cs.length; i++) { const d = (l.b - l.a) * cs[i].length / tot; if (t < p + d || i === cs.length - 1) { txt = cs[i].trim(); pp = clamp((t - p) / d); break; } p += d; }
+    out.save(); out.font = '500 68px Fredoka'; out.textBaseline = 'middle'; const ls = sar(out, txt, 940); let shown = Math.ceil(txt.length * clamp(pp * 3.2)), y = 1640 - (ls.length - 1) * 42;
+    for (const s of ls) { const part = s.slice(0, Math.max(0, shown)); shown -= s.length + 1; const w = out.measureText(s).width; out.textAlign = 'left'; out.lineWidth = 14; out.lineJoin = 'round'; out.strokeStyle = TM.subStroke; out.strokeText(part, 540 - w / 2, y); out.fillStyle = l.k === 'cevap' ? TM.acc : TM.sub; out.fillText(part, 540 - w / 2, y); y += 88; } out.restore(); }
+}
+window.DUR = Z.dur; window.render = render;
+document.fonts.load('60px Fredoka').then(() => document.fonts.load('60px "Lilita One"')).then(() => document.fonts.ready).then(() => { render(0); window.READY = true; });
+</script></body></html>
