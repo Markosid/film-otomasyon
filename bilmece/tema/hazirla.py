@@ -10,5 +10,5 @@ MUZ = {"boya": {"bpm": 108, "gam": [72, 74, 76, 79, 81], "gam2": [72, 76, 79, 84
        "tebesir": {"bpm": 96, "gam": [69, 72, 74, 76, 79], "gam2": [69, 72, 76, 81, 84], "dec": 3.5, "ses": .04},
        "neon": {"bpm": 120, "gam": [69, 71, 72, 76, 79], "gam2": [69, 72, 76, 81, 84], "dec": 6, "ses": .045, "oktav": 0}}[tema]
 json.dump({"hiz": "+8%", "muzik": dict(MUZ, tohum=no), "satirlar": sat}, open(f"{d}/metin.json", "w"), ensure_ascii=False)
-open(f"{d}/veri.js", "w").write("window.V=" + json.dumps(dict(tema=tema, no=no + 3, baslik=b["baslik"], s=b["s"], soru=b["soru"], cevap=b["cevap"], son=b["son"]), ensure_ascii=False) + ";")
+open(f"{d}/veri.js", "w").write("window.V=" + json.dumps(dict(tema=tema, no=no + 3, img=[f"img/{no}_{i}.jpg" for i in range(len(b["s"]))] + [f"img/{no}_c.jpg"] if os.path.exists(f"img/{no}_c.jpg") else None, baslik=b["baslik"], s=b["s"], soru=b["soru"], cevap=b["cevap"], son=b["son"]), ensure_ascii=False) + ";")
 print(d)
