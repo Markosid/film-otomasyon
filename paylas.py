@@ -156,7 +156,9 @@ def siradaki(takvim):
     simdi = dt.datetime.now(TR)
     elle = os.environ.get("TARIH")
     bugun = elle or simdi.date().isoformat()
-    gun = [i for i, k in enumerate(takvim) if k["tarih"] == bugun]
+    # GitHub zamanlayıcısı bazen saatlerce çalışmıyor: son 3 günden kaçanlar bugün sıradakilerden önce gelir
+    gun = [i for i, k in enumerate(takvim) if k["tarih"] == bugun] if elle else \
+        [i for i, k in enumerate(takvim) if (simdi.date() - dt.timedelta(days=3)).isoformat() <= k["tarih"] <= bugun]
     bekleyen = [i for i in gun if not takvim[i]["paylasildi"]]
     if not bekleyen:
         return None
