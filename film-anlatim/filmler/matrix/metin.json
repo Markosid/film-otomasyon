@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "MATRİX",
+  "yil": "1999",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Bilim kurgu / Aksiyon",
+ "soru": "Sen olsan kırmızı hapı mı alırdın, mavi hapı mı?",
+ "satirlar": [
+  {
+   "txt": "Ya yaşadığın dünya gerçek değilse? Ya her şey bir bilgisayar programıysa?",
+   "bas": "GERÇEK Mİ?",
+   "fx": "toz",
+   "img": [
+    "a man in a dark office looking at glowing green code reflected on his face, night",
+    "a city made of falling green digital code, surreal"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Neo gündüzleri sıradan bir çalışan, geceleri ise usta bir bilgisayar korsanı.",
+   "bas": "NEO",
+   "fx": "toz",
+   "img": [
+    "a lonely young hacker in a dark apartment full of computer screens, green glow",
+    "a gray cubicle office full of identical workers, gloomy"
+   ]
+  },
+  {
+   "txt": "Bir gece ekranında tek bir mesaj beliriyor: Beyaz tavşanı takip et.",
+   "bas": "MESAJ",
+   "fx": "isik",
+   "img": [
+    "a computer screen in the dark showing a glowing message, a tattoo of a white rabbit on a woman's shoulder",
+    "a crowded underground nightclub with red and green lights"
+   ]
+  },
+  {
+   "txt": "Gizemli bir adam, Morfeus, ona iki hap uzatıyor. Mavi hap: her şey eskisi gibi. Kırmızı hap: gerçeği öğrenirsin.",
+   "bas": "İKİ HAP",
+   "fx": "isik",
+   "img": [
+    "a mysterious man in sunglasses and a long coat sitting in a red leather armchair in a stormy room",
+    "two open hands holding a red pill and a blue pill, dramatic close-up"
+   ]
+  },
+  {
+   "txt": "Neo kırmızıyı seçiyor ve korkunç bir gerçekle uyanıyor.",
+   "bas": "UYANIŞ",
+   "fx": "damla",
+   "img": [
+    "a bald man waking up in a pod of pink liquid connected to cables, gasping",
+    "endless towers of human pods in a dark machine world, red lights"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Makineler insanları bir rüyanın içinde uyutup enerjileri için kullanıyor.",
+   "bas": "MAKİNELER",
+   "fx": "toz",
+   "img": [
+    "giant mechanical harvesting machines with glowing eyes over fields of human pods",
+    "a scorched dark sky over a ruined city of the future"
+   ]
+  },
+  {
+   "txt": "Direnişçiler Neo'nun kehanette sözü edilen kurtarıcı olduğuna inanıyor.",
+   "bas": "SEÇİLMİŞ KİŞİ",
+   "fx": "isik",
+   "img": [
+    "a rusty hovercraft ship interior with a small rebel crew around a table",
+    "an old woman oracle baking cookies in a small kitchen, warm light"
+   ]
+  },
+  {
+   "txt": "Neo dövüşmeyi saniyeler içinde öğreniyor ve sanal dünyanın kurallarını esnetmeye başlıyor.",
+   "bas": "EĞİTİM",
+   "fx": "toz",
+   "img": [
+    "two martial artists fighting in a traditional dojo, motion blur, dynamic",
+    "a man leaping between two skyscraper rooftops in a long coat, city below"
+   ]
+  },
+  {
+   "txt": "Ama peşinde ölümsüz ajanlar var. Ve ajanlardan kaçan kimse yok.",
+   "bas": "AJANLAR",
+   "fx": "kar",
+   "img": [
+    "a menacing agent in a black suit and sunglasses in a subway station, cold light",
+    "a man bending backwards dodging bullets in slow motion on a rooftop, bullet trails"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Son savaşta Neo bir an duruyor ve kodu görüyor. Artık kurşunlar bile onu durduramıyor.",
+   "bas": "UYANIŞ",
+   "fx": "isik",
+   "img": [
+    "a corridor where everything is made of glowing green code, a man raising his hand calmly",
+    "bullets frozen in mid air in front of an outstretched hand, green glow"
+   ]
+  },
+  {
+   "txt": "Sence sen de bir simülasyonun içinde olabilir misin? Sen olsan hangi hapı seçerdin? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "toz",
+   "img": [
+    "a red pill and a blue pill floating on a dark background with green code"
+   ],
+   "cta": 1
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "YILDIZLARARASI",
+  "yil": "2014",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Bilim kurgu / Dram",
+ "soru": "Cooper'ın yerinde olsan ailenden ayrılıp gider miydin?",
+ "satirlar": [
+  {
+   "txt": "İnsanlığı kurtarmak için evini terk etti. Döndüğünde kızı ondan yaşlıydı.",
+   "bas": "ZAMAN",
+   "fx": "toz",
+   "img": [
+    "an astronaut floating in space looking at a distant blue planet",
+    "a very old woman in a hospital bed holding a young man's hand"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Gelecekte dünya ölüyor. Toz fırtınaları ekinleri yok ediyor, insanlık açlıkla savaşıyor.",
+   "bas": "TOZ",
+   "fx": "toz",
+   "img": [
+    "a giant dust storm approaching a farmhouse in a cornfield",
+    "a family eating with dust covering the dining table, masks"
+   ]
+  },
+  {
+   "txt": "Eski pilot Cooper, kızı Murph'ün odasında tozla yazılmış gizemli koordinatlar buluyor.",
+   "bas": "İŞARET",
+   "fx": "toz",
+   "img": [
+    "a little girl's bedroom with lines of dust on the floor forming a pattern",
+    "a father and daughter driving a truck at night following coordinates"
+   ]
+  },
+  {
+   "txt": "Koordinatlar gizli bir uzay üssüne çıkıyor. Satürn'ün yanında bir solucan deliği açılmış.",
+   "bas": "SOLUCAN DELİĞİ",
+   "fx": "isik",
+   "img": [
+    "a hidden space base with a giant rocket inside a mountain",
+    "a glowing spherical wormhole next to the planet saturn, stars"
+   ]
+  },
+  {
+   "txt": "Cooper, insanlığa yeni bir ev bulmak için ağlayan kızını bırakıp yola çıkıyor.",
+   "bas": "VEDA",
+   "fx": "damla",
+   "img": [
+    "a girl crying in her room as her father leaves, warm light",
+    "a rocket launching through clouds, fire and smoke"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "İlk gezegen dev dalgalarla kaplı. Orada geçen bir saat, dünyada yedi yıl demek.",
+   "bas": "1 SAAT = 7 YIL",
+   "fx": "damla",
+   "img": [
+    "astronauts on a shallow ocean planet with a gigantic tidal wave approaching",
+    "a giant wave towering over a small spaceship"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Geri döndüklerinde dünyada yirmi üç yıl geçmiş. Cooper, büyüyen çocuklarının mesajlarını izleyip ağlıyor.",
+   "bas": "23 YIL",
+   "fx": "kar",
+   "img": [
+    "an astronaut crying while watching video messages on a screen in a spaceship",
+    "a spaceship drifting silently near a giant planet"
+   ]
+  },
+  {
+   "txt": "Son umut bir kara delik. Cooper geminin yükünü hafifletmek için kendini feda ediyor.",
+   "bas": "KARA DELİK",
+   "fx": "isik",
+   "img": [
+    "a massive black hole with a glowing ring of light, a tiny spaceship",
+    "a small capsule falling into the glowing black hole"
+   ]
+  },
+  {
+   "txt": "Kara deliğin içinde zamanın ötesine geçiyor ve kızına saatin kolundan mesaj gönderiyor.",
+   "bas": "MESAJ",
+   "fx": "isik",
+   "img": [
+    "an astronaut floating inside an endless library made of bookshelves and time lines",
+    "a wristwatch with a moving second hand, glowing dust"
+   ]
+  },
+  {
+   "txt": "Murph denklemi çözüyor ve insanlık kurtuluyor. Cooper, yaşlı kızıyla son kez buluşuyor.",
+   "bas": "BULUŞMA",
+   "fx": "isik",
+   "img": [
+    "a giant space station cylinder habitat with green fields and houses",
+    "an old woman and a young astronaut holding hands in a hospital room, tears"
+   ]
+  },
+  {
+   "txt": "Sence sevgi zamanı ve uzayı aşabilir mi? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a lone astronaut walking on a distant planet toward a sunrise"
+   ],
+   "cta": 1
+  }
+ ]
+}

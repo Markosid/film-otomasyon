@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "ASLAN KRAL",
+  "yil": "1994",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Macera",
+ "soru": "Simba'nın yerinde olsan geri döner miydin?",
+ "satirlar": [
+  {
+   "txt": "Babası onun gözü önünde öldü. Herkes suçun onda olduğunu söyledi. Ama gerçek bambaşkaydı.",
+   "bas": "SUÇLU MU?",
+   "fx": "toz",
+   "img": [
+    "a lion cub standing alone in a dusty canyon, sad, dramatic light",
+    "a dark lion silhouette on a rock under a storm sky"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Afrika savanında güneş doğuyor. Kral Mufasa'nın oğlu Simba tüm hayvanlara tanıtılıyor.",
+   "bas": "DOĞUŞ",
+   "fx": "isik",
+   "img": [
+    "a giant african savanna at sunrise with animals gathering around a high rock",
+    "an old baboon lifting a lion cub high on a cliff, animals bowing"
+   ]
+  },
+  {
+   "txt": "Mufasa oğluna öğütler veriyor: Işığın dokunduğu her yer bizim krallığımız.",
+   "bas": "KRALLIK",
+   "fx": "isik",
+   "img": [
+    "an adult lion and a cub sitting on a cliff looking at a golden kingdom",
+    "a lion cub playing with butterflies in tall golden grass"
+   ]
+  },
+  {
+   "txt": "Ama kıskanç amcası Scar tahtta gözü olan sinsi bir plan kuruyor.",
+   "bas": "SCAR",
+   "fx": "toz",
+   "img": [
+    "a thin dark lion with a scar in a shadowy cave, green eyes",
+    "a pack of hyenas laughing in a dark elephant graveyard"
+   ]
+  },
+  {
+   "txt": "Bir kanyonda dev bir antilop sürüsü üzerlerine koşuyor. Mufasa oğlunu kurtarıyor ama kendisi düşüyor.",
+   "bas": "TUZAK",
+   "fx": "toz",
+   "img": [
+    "a massive stampede of wildebeest pouring into a narrow canyon, dust",
+    "an adult lion clinging to a cliff edge above a stampede"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Scar, Simba'yı suçlu hissettirip sürgüne gönderiyor ve tahta oturuyor.",
+   "bas": "SÜRGÜN",
+   "fx": "kar",
+   "img": [
+    "a small lion cub running away into a desert alone",
+    "a wasteland kingdom with gray dead trees and hyenas, ruled by a dark lion"
+   ]
+  },
+  {
+   "txt": "Simba ormanda iki neşeli dost buluyor ve dertsiz bir hayat yaşıyor: Hakuna matata.",
+   "bas": "HAKUNA MATATA",
+   "fx": "isik",
+   "img": [
+    "a lush green jungle with a waterfall, a young lion with a meerkat and a warthog",
+    "a young lion, meerkat and warthog walking on a log at sunset"
+   ]
+  },
+  {
+   "txt": "Yıllar sonra çocukluk arkadaşı Nala onu buluyor: Krallık açlıktan ölüyor.",
+   "bas": "NALA",
+   "fx": "isik",
+   "img": [
+    "two adult lions meeting in a jungle clearing, joy",
+    "two lions under a starry night sky in tall grass"
+   ]
+  },
+  {
+   "txt": "Yıldızlarda babasının sesini duyuyor: Kim olduğunu hatırla.",
+   "bas": "HATIRLA",
+   "fx": "isik",
+   "img": [
+    "a lion staring at a giant face of a lion formed by clouds in the night sky",
+    "a lion running across the savanna at dawn, determined"
+   ]
+  },
+  {
+   "txt": "Simba geri dönüyor, gerçeği ortaya çıkarıyor ve tahtını geri alıyor. Yağmur yağıyor, krallık yeniden yeşeriyor.",
+   "bas": "KRAL",
+   "fx": "damla",
+   "img": [
+    "two lions fighting on a high rock surrounded by fire, night",
+    "a lion roaring on top of a high rock in the rain, savanna turning green"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Sence Simba'nın kaçması korkaklık mıydı? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a lion standing proudly on a high rock at sunset over the savanna"
+   ],
+   "cta": 1
+  }
+ ]
+}

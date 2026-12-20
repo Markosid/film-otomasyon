@@ -1,0 +1,115 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "JURASSIC PARK",
+  "yil": "1993",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Bilim kurgu / Macera",
+ "soru": "Sence dinozorları geri getirmek iyi bir fikir mi?",
+ "satirlar": [
+  {
+   "txt": "Milyonlarca yıl önce yok olan dinozorları geri getirdiler. Ve kontrolü kaybettiler.",
+   "bas": "GERİ DÖNÜŞ",
+   "fx": "toz",
+   "img": [
+    "a giant t-rex roaring in heavy rain at night beside a broken electric fence",
+    "a tropical island with huge dinosaurs walking in the mist"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Zengin bir iş adamı, tropik bir adada dinozor parkı kuruyor.",
+   "bas": "PARK",
+   "fx": "isik",
+   "img": [
+    "a huge wooden gate with torches opening into a jungle park",
+    "a helicopter flying over a misty tropical island with waterfalls"
+   ]
+  },
+  {
+   "txt": "Sivrisineklerin içinde kalan kandan dinozor DNA'sı çıkarmışlar.",
+   "bas": "DNA",
+   "fx": "isik",
+   "img": [
+    "a mosquito trapped inside golden amber, close-up",
+    "a laboratory with dinosaur eggs hatching under warm lights"
+   ]
+  },
+  {
+   "txt": "Parkı açmadan önce bilim insanları ve iki çocuk adayı geziyor. İlk gördükleri dev bir uzun boyunlu.",
+   "bas": "İLK GÖRÜŞ",
+   "fx": "isik",
+   "img": [
+    "a group of amazed people looking at a gigantic long-necked dinosaur eating from a tree",
+    "a herd of dinosaurs by a lake at sunset"
+   ]
+  },
+  {
+   "txt": "Ama bir çalışan embriyoları çalmak için güvenliği kapatıyor. Elektrikli çitler duruyor.",
+   "bas": "İHANET",
+   "fx": "damla",
+   "img": [
+    "a man at a computer turning off security systems at night, rain",
+    "a broken electric fence in the rain at night"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Fırtınalı gecede dev T-Rex kafesinden çıkıyor.",
+   "bas": "T-REX",
+   "fx": "damla",
+   "img": [
+    "a t-rex attacking a jeep at night in the rain, flashlights",
+    "a glass of water vibrating with ripples, tension"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Çocuklar ve bilim insanı ormanda kayboluyor. Etrafta her yerde dinozorlar var.",
+   "bas": "KAYIP",
+   "fx": "toz",
+   "img": [
+    "a man and two kids hiding in a huge tree at night, dinosaurs below",
+    "a stampede of fast small dinosaurs running across a field"
+   ]
+  },
+  {
+   "txt": "En tehlikelileri zeki avcılar: Velociraptorlar. Kapıları bile açabiliyorlar.",
+   "bas": "RAPTORLAR",
+   "fx": "kar",
+   "img": [
+    "a velociraptor in a dark industrial kitchen, two kids hiding",
+    "a raptor claw tapping on a metal floor, close-up"
+   ]
+  },
+  {
+   "txt": "Son anda T-Rex çıkıp raptorlara saldırıyor ve hayatta kalanlar kaçıyor.",
+   "bas": "KAÇIŞ",
+   "fx": "toz",
+   "img": [
+    "a t-rex roaring in a museum hall with a banner falling",
+    "a helicopter flying away from the island at sunrise"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "İş adamı anlıyor: Doğa her zaman bir yolunu bulur.",
+   "bas": "DERS",
+   "fx": "isik",
+   "img": [
+    "pelicans flying over the ocean at sunset, like the descendants of dinosaurs",
+    "an old man sitting sadly beside a cane with an amber mosquito handle"
+   ]
+  },
+  {
+   "txt": "Sence dinozorları geri getirmeli miyiz? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "toz",
+   "img": [
+    "a t-rex silhouette against a stormy sunset sky"
+   ],
+   "cta": 1
+  }
+ ]
+}

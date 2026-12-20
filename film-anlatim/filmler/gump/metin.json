@@ -1,0 +1,113 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "FORREST GUMP",
+  "yil": "1994",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Dram / Komedi",
+ "soru": "Hayat sence de bir kutu çikolata gibi mi?",
+ "satirlar": [
+  {
+   "txt": "Herkes onun yapamayacağını söyledi. O ise hayatı boyunca koştu ve tarihin içinden geçti.",
+   "bas": "KOŞ FORREST",
+   "fx": "isik",
+   "img": [
+    "a man with a beard running on an endless desert highway, sunrise",
+    "a white feather floating in the blue sky over a small town"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Forrest bacaklarında destekle doğuyor. Çocuklar onunla dalga geçiyor, ama Jenny hep yanında.",
+   "bas": "JENNY",
+   "fx": "isik",
+   "img": [
+    "a small boy with metal leg braces on a dirt road, sad",
+    "a little girl and boy sitting together on a tree branch, golden sunset"
+   ]
+  },
+  {
+   "txt": "Bir gün zorbalardan kaçarken bacak destekleri kırılıyor ve Forrest koşmaya başlıyor.",
+   "bas": "KOŞ!",
+   "fx": "toz",
+   "img": [
+    "a boy running fast, broken leg braces flying apart, dust",
+    "a boy running through a cornfield chased by kids on bikes"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Bu hız onu üniversite futbol yıldızı yapıyor, sonra da orduya götürüyor.",
+   "bas": "ŞAMPİYON",
+   "fx": "isik",
+   "img": [
+    "an american football player running across a stadium field, crowd cheering",
+    "young soldiers arriving in a humid jungle, helicopters"
+   ]
+  },
+  {
+   "txt": "Savaşta en yakın dostu Bubba ile karides teknesi alma sözü veriyorlar. Bubba geri dönemiyor.",
+   "bas": "SÖZ",
+   "fx": "damla",
+   "img": [
+    "two soldiers talking in heavy rain in a jungle at night",
+    "a soldier carrying wounded comrades through a burning jungle"
+   ]
+  },
+  {
+   "txt": "Forrest sözünü tutuyor ve karides teknesi alıyor. Bir fırtına sonrası zengin oluyor.",
+   "bas": "KARİDES",
+   "fx": "damla",
+   "img": [
+    "a small shrimp boat on a stormy sea, huge waves",
+    "a shrimp boat in calm sunny water full of shrimp nets, success"
+   ]
+  },
+  {
+   "txt": "Ama aklı hep Jenny'de. Jenny ise hayatın içinde kaybolmuş.",
+   "bas": "AŞK",
+   "fx": "toz",
+   "img": [
+    "a woman with guitar singing alone in a smoky club",
+    "a lonely man on a porch at night looking at the stars"
+   ]
+  },
+  {
+   "txt": "Bir sabah Forrest koşmaya başlıyor. Üç yıl boyunca ülkeyi baştan başa koşuyor, arkasından yüzlerce kişi geliyor.",
+   "bas": "3 YIL",
+   "fx": "isik",
+   "img": [
+    "a bearded man running through monument valley with a crowd following him",
+    "a runner on a coastal road at sunset with followers behind"
+   ]
+  },
+  {
+   "txt": "Sonunda Jenny ona bir sır veriyor: bir oğulları var. Ve Forrest'ın kalbi ilk kez bu kadar doluyor.",
+   "bas": "OĞUL",
+   "fx": "isik",
+   "img": [
+    "a man meeting a small boy for the first time in a sunny apartment, emotional",
+    "a father and son waiting for a school bus on a country road"
+   ]
+  },
+  {
+   "txt": "Annesinin dediği gibi: Hayat bir kutu çikolata gibidir, ne çıkacağını asla bilemezsin.",
+   "bas": "HAYAT",
+   "fx": "isik",
+   "img": [
+    "a man sitting on a park bench holding a box of chocolates, sunny park",
+    "a white feather floating up into a bright blue sky"
+   ]
+  },
+  {
+   "txt": "Sence hayatımızı kader mi belirler, yoksa biz mi? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a white feather on a park bench in golden light"
+   ],
+   "cta": 1
+  }
+ ]
+}

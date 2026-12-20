@@ -1,0 +1,113 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "ESARETİN BEDELİ",
+  "yil": "1994",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Dram",
+ "soru": "Andy'nin yerinde olsan 19 yıl sabredebilir miydin?",
+ "satirlar": [
+  {
+   "txt": "Yapmadığı bir suç yüzünden ömür boyu hapse girdi. On dokuz yıl sonra herkesi şaşırttı.",
+   "bas": "MASUM",
+   "fx": "toz",
+   "img": [
+    "a grim gray stone prison under a stormy sky, searchlights",
+    "a man in rain with arms raised to the sky, lightning, freedom"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Andy başarılı bir bankacı. Ama karısını öldürmekle suçlanıyor ve hiçbir şey kanıtlayamıyor.",
+   "bas": "SUÇLAMA",
+   "fx": "toz",
+   "img": [
+    "a 1940s courtroom, a calm man in a suit standing before a judge",
+    "a heavy prison gate closing, a new inmate walking in, cold light"
+   ]
+  },
+  {
+   "txt": "Hapishane acımasız. Gardiyanlar sert, müdür ise yolsuzluk batağında.",
+   "bas": "HAPİSHANE",
+   "fx": "kar",
+   "img": [
+    "a strict prison warden in a dark office with a bible and a safe",
+    "rows of prison cells and guards with batons, harsh light"
+   ]
+  },
+  {
+   "txt": "Andy orada bir dost buluyor: her şeyi getirebilen yaşlı mahkûm Red.",
+   "bas": "DOSTLUK",
+   "fx": "isik",
+   "img": [
+    "two prisoners talking in a sunny prison yard, an older man and a quiet man",
+    "inmates drinking cold beer on a rooftop in the sun, rare joy"
+   ]
+  },
+  {
+   "txt": "Red'den küçük bir taş çekici istiyor. Herkes bunun bir hobi olduğunu sanıyor.",
+   "bas": "TAŞ ÇEKİCİ",
+   "fx": "toz",
+   "img": [
+    "close-up of a small rock hammer in a man's hand",
+    "a prison cell wall with a large poster of a movie star"
+   ]
+  },
+  {
+   "txt": "Andy müdürün kara parasını aklıyor ama içten içe planını kuruyor. Kütüphane kuruyor, umudu yaşatıyor.",
+   "bas": "UMUT",
+   "fx": "isik",
+   "img": [
+    "a prisoner doing bookkeeping at a desk full of ledgers",
+    "a small prison library filled with books, sunbeams, prisoners reading"
+   ]
+  },
+  {
+   "txt": "Bir gece fırtına koptuğunda Andy hücresinden yok oluyor.",
+   "bas": "KAÇIŞ",
+   "fx": "damla",
+   "img": [
+    "a dark prison cell at night during a thunderstorm, lightning flash",
+    "a guard tearing a poster off a cell wall revealing a dark tunnel"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Poster arkasında on dokuz yılda kazdığı bir tünel var. Beş yüz metre lağım borusunun içinden sürünerek özgürlüğe çıkıyor.",
+   "bas": "19 YIL",
+   "fx": "damla",
+   "img": [
+    "a man crawling through a long dark sewer pipe with a flashlight",
+    "a man standing in a river in pouring rain, arms wide open, lightning, freedom"
+   ]
+  },
+  {
+   "txt": "Müdürün suçlarını ortaya çıkarıyor ve sessizce okyanus kıyısına gidiyor.",
+   "bas": "ADALET",
+   "fx": "isik",
+   "img": [
+    "newspapers flying with headlines, police cars outside a prison, morning",
+    "a quiet Mexican beach with turquoise water, a man sanding an old boat"
+   ]
+  },
+  {
+   "txt": "Red de şartlı tahliye ediliyor ve Andy'nin sözünü hatırlıyor: Umut iyi bir şeydir.",
+   "bas": "BULUŞMA",
+   "fx": "isik",
+   "img": [
+    "an old man walking along a stone wall in a green field under a big oak tree",
+    "two old friends hugging on a sunny white beach by the ocean"
+   ]
+  },
+  {
+   "txt": "Sence umut insanı ayakta tutar mı, yoksa delirtir mi? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "an empty sunlit beach with a small boat and calm turquoise sea"
+   ],
+   "cta": 1
+  }
+ ]
+}

@@ -211,6 +211,9 @@ def main():
         Path("cikti").mkdir(exist_ok=True)
         dosya = Path("cikti") / f"bilmece{k['bilmece']:02d}.mp4"
         dosya.write_bytes((takvim_yolu.parent / "stok" / dosya.name).read_bytes())
+    elif k.get("anlatim"):  # ünlü film anlatımı: yapay zekâ çizimleri + kendi anlatımımız (film-anlatim/)
+        subprocess.run(["python3", "uret.py", k["anlatim"]], cwd="film-anlatim", check=True)
+        dosya = Path("cikti") / f"{k['anlatim']}.mp4"
     elif k.get("hazir"):  # önceden hazırlanmış video
         Path("cikti").mkdir(exist_ok=True)
         dosya = Path("cikti") / Path(k["hazir"]).name

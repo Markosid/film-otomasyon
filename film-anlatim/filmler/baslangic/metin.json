@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "BAŞLANGIÇ",
+  "yil": "2010",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Bilim kurgu / Gerilim",
+ "soru": "Sonda topaç durdu mu sence?",
+ "satirlar": [
+  {
+   "txt": "Bir fikri insanın aklından çalmak kolaydı. Asıl zor olan, bir fikri yerleştirmekti.",
+   "bas": "FİKİR",
+   "fx": "toz",
+   "img": [
+    "a city folding over itself upside down in the sky, surreal",
+    "a spinning metal top on a wooden table, close-up"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Cobb, rüyalara girip sırları çalan bir hırsız. Ama geçmişi yüzünden evine dönemiyor.",
+   "bas": "COBB",
+   "fx": "toz",
+   "img": [
+    "a man in a suit in a luxurious japanese castle dream, rain at the windows",
+    "two small children playing in a garden, faces hidden, nostalgic"
+   ]
+  },
+  {
+   "txt": "Güçlü bir iş adamı ona bir teklif yapıyor: Rakibinin aklına bir fikir yerleştirirsen evine dönebilirsin.",
+   "bas": "TEKLİF",
+   "fx": "isik",
+   "img": [
+    "a businessman offering a deal in a helicopter on a rooftop",
+    "a team of specialists around a table with blueprints of mazes"
+   ]
+  },
+  {
+   "txt": "Bunun için rüyanın içinde rüya, onun içinde bir rüya daha kurmaları gerekiyor.",
+   "bas": "RÜYA İÇİNDE RÜYA",
+   "fx": "toz",
+   "img": [
+    "three layered dream worlds stacked: a rainy city, a hotel, a snowy mountain fortress",
+    "a young woman architect designing an impossible staircase"
+   ]
+  },
+  {
+   "txt": "Ama Cobb'un bilinçaltında ölen karısı Mal var. Ve her görevi sabote ediyor.",
+   "bas": "MAL",
+   "fx": "kar",
+   "img": [
+    "a beautiful woman in a black dress standing in an empty dream city, menacing",
+    "a train crashing through a city street in a dream, chaos"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Birinci seviyede bir minibüs köprüden düşüyor, ikincide otel koridorunda yerçekimi kayboluyor.",
+   "bas": "YERÇEKİMSİZ",
+   "fx": "damla",
+   "img": [
+    "a van falling off a bridge into a river in slow motion, rain",
+    "two men fighting in a rotating hotel corridor without gravity"
+   ]
+  },
+  {
+   "txt": "Üçüncü seviye karlı bir dağ kalesi. Her seviyede zaman daha yavaş akıyor.",
+   "bas": "KALE",
+   "fx": "kar",
+   "img": [
+    "a snowy mountain fortress attacked by skiers with guns",
+    "an avalanche of snow and explosions in mountains"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Cobb en derindeki sonsuz bilinçaltına iniyor ve sonunda Mal ile yüzleşip vedalaşıyor.",
+   "bas": "VEDA",
+   "fx": "damla",
+   "img": [
+    "a crumbling city of abandoned skyscrapers by an endless sea",
+    "a man and a woman saying goodbye in an empty house, tears"
+   ]
+  },
+  {
+   "txt": "Görev başarılı. Cobb uyanıyor ve sonunda çocuklarının yüzünü görüyor.",
+   "bas": "EV",
+   "fx": "isik",
+   "img": [
+    "a man walking through an airport arrival hall, sunrise light",
+    "a father hugging his two children in a sunny garden"
+   ]
+  },
+  {
+   "txt": "Ama masada topaç dönmeye devam ediyor. Ve film tam o anda bitiyor.",
+   "bas": "TOPAÇ",
+   "fx": "toz",
+   "img": [
+    "a metal spinning top wobbling on a wooden table, dramatic close-up",
+    "a spinning top casting a long shadow in warm light"
+   ]
+  },
+  {
+   "txt": "Sence sonunda gerçek mi, yoksa hâlâ rüya mı? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "toz",
+   "img": [
+    "a spinning top on a table, blurred family in background"
+   ],
+   "cta": 1
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "AVATAR",
+  "yil": "2009",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Bilim kurgu / Macera",
+ "soru": "Jake'in yerinde olsan hangi tarafı seçerdin?",
+ "satirlar": [
+  {
+   "txt": "Bir askeri casus olarak gönderildi. Sonunda düşman sandığı halkın lideri oldu.",
+   "bas": "CASUS",
+   "fx": "isik",
+   "img": [
+    "a glowing blue alien jungle at night with bioluminescent plants",
+    "a tall blue alien warrior with a bow on a giant tree"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Gelecekte insanlar Pandora gezegenine değerli bir maden için geliyor.",
+   "bas": "PANDORA",
+   "fx": "isik",
+   "img": [
+    "a lush alien moon with floating mountains and waterfalls",
+    "huge mining machines destroying a beautiful jungle"
+   ]
+  },
+  {
+   "txt": "Felçli eski asker Jake, yerlilerin vücuduna benzeyen bir avatara bağlanıyor ve yeniden yürüyor.",
+   "bas": "YENİ BEDEN",
+   "fx": "toz",
+   "img": [
+    "a man in a wheelchair looking at a tall blue body floating in a tank",
+    "a tall blue alien body running happily on alien soil"
+   ]
+  },
+  {
+   "txt": "Ormanda kaybolunca yerli bir savaşçı, Neytiri, onu ölümden kurtarıyor.",
+   "bas": "NEYTİRİ",
+   "fx": "isik",
+   "img": [
+    "a blue alien woman warrior saving a man from glowing beasts at night",
+    "glowing floating seeds landing on a man in a bioluminescent forest"
+   ]
+  },
+  {
+   "txt": "Jake halkın yaşamını öğreniyor. Uçan ejderhalara binmeyi, doğayla bağ kurmayı.",
+   "bas": "ÖĞRENME",
+   "fx": "isik",
+   "img": [
+    "a blue alien riding a colorful flying dragon over floating mountains",
+    "blue aliens connecting with a glowing sacred tree"
+   ]
+  },
+  {
+   "txt": "Ama aslında üsse bilgi taşıyan bir casus. Ve giderek o halka âşık oluyor.",
+   "bas": "İKİ ARADA",
+   "fx": "toz",
+   "img": [
+    "a man lying in a link pod in a military base, monitors",
+    "two blue aliens in love under a giant glowing tree"
+   ]
+  },
+  {
+   "txt": "Şirket sabrını kaybediyor. Dev Ev Ağacı'nı yıkıyorlar.",
+   "bas": "YIKIM",
+   "fx": "toz",
+   "img": [
+    "a gigantic tree burning and falling, helicopters attacking, smoke",
+    "blue aliens crying among ashes of their destroyed home"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Jake halkın güvenini geri kazanmak için en tehlikeli dev ejderhayı evcilleştiriyor.",
+   "bas": "EFSANE",
+   "fx": "isik",
+   "img": [
+    "a huge red flying dragon in the sky, a rider jumping onto it",
+    "a blue warrior riding a giant red dragon before a gathered tribe"
+   ]
+  },
+  {
+   "txt": "Tüm klanlar ve gezegenin hayvanları birleşiyor ve büyük savaş başlıyor.",
+   "bas": "SAVAŞ",
+   "fx": "toz",
+   "img": [
+    "a massive battle in the sky between flying dragons and gunships",
+    "giant alien animals charging soldiers in a jungle"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Kazanıyorlar. Jake insan bedenini sonsuza kadar bırakıp Pandora'nın bir parçası oluyor.",
+   "bas": "YENİ HAYAT",
+   "fx": "isik",
+   "img": [
+    "a sacred glowing tree ritual with a tribe around a man",
+    "a blue alien opening his eyes for the first time, glowing light"
+   ]
+  },
+  {
+   "txt": "Sence doğa için savaşmak doğru muydu? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a bioluminescent alien jungle at night with floating seeds"
+   ],
+   "cta": 1
+  }
+ ]
+}

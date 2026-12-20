@@ -1,7 +1,7 @@
 name: Instagram paylaşımı
 on:
   schedule:
-    - cron: "7,37 9,10,15,16,18,19 * * *"  # yalnız 12, 18, 21 TR civarında bakar (gecikmeye karşı 1 saat yedek)
+    - cron: "7,37 8,9,10,13,14,15,16,17,18,19 * * *"  # 12, 18, 21 TR civarı; seyrek çalışsa da kuyruk yetişir
   workflow_dispatch:
     inputs:
       deneme:
@@ -13,11 +13,12 @@ on:
         required: false
 permissions:
   contents: write
-concurrency: paylasim
+  issues: write
+concurrency: film
 jobs:
   paylas:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
       - name: En güncel takvimi al  # sırada bekleyen çalışma eski takvimle aynı videoyu tekrar paylaşmasın
@@ -31,8 +32,9 @@ jobs:
         if: steps.k.outputs.var == '1'
         timeout-minutes: 8
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-          pip install -q edge-tts
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-color-emoji
+          pip install -q edge-tts numpy
+          (cd film-anlatim && npm i -s --no-audit --no-fund playwright@1.49.1 && npx playwright install --with-deps chromium >/dev/null)
       - name: Film önbelleği
         if: steps.k.outputs.var == '1'
         uses: actions/cache@v4
@@ -40,24 +42,33 @@ jobs:
           path: lib
           key: filmler-${{ github.run_id }}
           restore-keys: filmler-
-      - name: Videoyu üret ve paylaş
+      - name: Videoyu üret ve paylaş (sıradaki 3 saat içindeki paylaşımları da bekleyip yapar)
         if: steps.k.outputs.var == '1'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           GH_TOKEN: ${{ github.token }}
           DENEME: ${{ inputs.deneme && '1' || '' }}
           TARIH: ${{ inputs.tarih }}
-        run: python3 paylas.py takvim.json
+        run: |  # GitHub zamanlayıcısı saatlerce gecikebildiği için çalışma açık kalıp sıradakileri de paylaşır
+          git config user.name "paylasim-botu"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for tur in 1 2 3 4; do
+            python3 paylas.py takvim.json
+            [ -n "$DENEME" ] && break
+            git add takvim.json
+            git diff --cached --quiet || (git commit -qm "Paylaşıldı: $(date -u +%F' '%H:%M)" && git pull -q --rebase origin main && git push -q)
+            s=$(python3 paylas.py takvim.json --bekle); echo "sıradaki için bekleme: $s sn"
+            [ "$s" -lt 0 ] && break
+            [ "$s" -gt 2400 ] && s=$((s-2400)) || s=0  # video üretimi ~35 dk sürüyor: erken başla
+            sleep "$s"; git pull -q --rebase origin main
+          done
       - name: Deneme videosunu indirilebilir yap
         if: ${{ inputs.deneme && steps.k.outputs.var == '1' }}
         uses: actions/upload-artifact@v4
         with:
           name: deneme-video
           path: cikti/*.mp4
-      - name: Takvimi güncelle
-        if: ${{ !inputs.deneme && steps.k.outputs.var == '1' }}
-        run: |
-          git config user.name "paylasim-botu"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add takvim.json
-          git diff --cached --quiet || (git commit -m "Paylaşıldı: $(date -u +%F' '%H:%M)" && git push)
+      - name: Sorun varsa uyar
+        if: ${{ always() && !inputs.deneme }}
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: python3 uyari.py takvim.json "Film sayfası" 12,18,21

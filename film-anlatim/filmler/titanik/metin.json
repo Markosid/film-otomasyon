@@ -1,0 +1,132 @@
+{
+ "hiz": "+2%",
+ "V": {
+  "film": "TİTANİK",
+  "yil": "1997",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "satirlar": [
+  {
+   "txt": "Batmaz dedikleri gemi. İlk yolculuğuna çıktıktan dört gün sonra okyanusun dibindeydi.",
+   "bas": "BATMAZ GEMİ",
+   "fx": "toz",
+   "hook": 1,
+   "img": [
+    "a colossal luxurious four-funnel ocean liner seen from low angle, majestic, golden hour, epic scale",
+    "a ghostly shipwreck resting on the dark ocean floor, rusted bow, light beams from above, eerie"
+   ]
+  },
+  {
+   "txt": "Nisan 1912. Dev gemide iki bin iki yüzden fazla insan var.",
+   "bas": "NİSAN 1912",
+   "fx": "toz",
+   "img": [
+    "crowds waving goodbye on a busy 1912 harbor dock, huge ship hull towering, confetti and steam",
+    "aerial view of a giant ocean liner sailing on a calm blue ocean, smoke from funnels"
+   ]
+  },
+  {
+   "txt": "Üst katlarda kristal avizeler, altın sofralar. Alt katlarda dar kamaralar ve umut dolu göçmenler.",
+   "bas": "İKİ DÜNYA",
+   "fx": "isik",
+   "img": [
+    "a grand ship staircase with a glass dome and crystal chandelier, elegant people in 1912 evening wear",
+    "a lively crowded lower deck party, immigrants dancing to fiddle music, warm lantern light, beer mugs"
+   ]
+  },
+  {
+   "txt": "Jack, biletini son anda bir kâğıt oyununda kazanmış, parasız ama özgür bir ressam.",
+   "bas": "JACK",
+   "fx": "toz",
+   "img": [
+    "a smoky dockside pub card game, a young blond man in suspenders slamming winning cards on the table, tickets on table",
+    "a young artist sketching charcoal drawings on the deck of a ship, wind in hair, sunny"
+   ]
+  },
+  {
+   "txt": "Rose ise zengin bir ailenin kızı. Ama kendini altın bir kafeste gibi hissediyor.",
+   "bas": "ROSE",
+   "fx": "isik",
+   "img": [
+    "a young red-haired woman in an elegant 1912 gown at a luxurious dinner table, bored and sad, surrounded by rich men",
+    "a young red-haired woman alone at a ship railing at night looking at the dark ocean, tears, moonlight"
+   ]
+  },
+  {
+   "txt": "Bir gece kaderleri kesişiyor. Rose, Jack'in yanında hayatında ilk kez gerçekten gülüyor.",
+   "bas": "ÖZGÜRLÜK",
+   "fx": "isik",
+   "img": [
+    "a young couple laughing together on a ship deck at night under stars, warm lights",
+    "two silhouettes at the very front bow of a giant ship at sunset, woman with arms wide open like flying"
+   ]
+  },
+  {
+   "txt": "Ama 14 Nisan gecesi, gözcüler karanlıkta bir şey görüyor.",
+   "bas": "14 NİSAN GECESİ",
+   "fx": "kar",
+   "img": [
+    "two lookouts in a ship's crow's nest at freezing night, breath visible, stars, tense",
+    "a pitch black calm ocean at night with a faint white shape ahead in the mist, view from ship bow"
+   ]
+  },
+  {
+   "txt": "Dev bir buzdağı! Gemi dönmeye çalışıyor, ama çok geç.",
+   "bas": "ÇARPIŞMA",
+   "fx": "kar",
+   "sars": 1,
+   "img": [
+    "a gigantic glowing iceberg towering directly in front of a huge ship bow at night, terrifying scale",
+    "an iceberg scraping along the side of a ship, chunks of ice crashing onto the deck, sparks, night"
+   ]
+  },
+  {
+   "txt": "Su hızla doluyor. Filikalar herkese yetmiyor. Müzisyenler ise son ana kadar çalmaya devam ediyor.",
+   "bas": "2 SAAT 40 DAKİKA",
+   "fx": "damla",
+   "img": [
+    "sea water rushing through a ship corridor, lights flickering, panic, dramatic",
+    "a string quartet calmly playing violins on a tilted ship deck at night while lifeboats are lowered"
+   ]
+  },
+  {
+   "txt": "Gemi ikiye bölünüp karanlık sulara gömülüyor.",
+   "bas": "BATIŞ",
+   "fx": "kar",
+   "sars": 1,
+   "img": [
+    "a giant ship tilting steeply with its stern rising high, all lights still on, night, people falling",
+    "a ship's stern disappearing into a black ocean, small lifeboats watching from afar, starry sky"
+   ]
+  },
+  {
+   "txt": "Buz gibi suda Jack, Rose'u yüzen bir tahtanın üstüne çıkarıyor ve ona bir söz aldırıyor: yaşayacaksın.",
+   "bas": "SÖZ",
+   "fx": "kar",
+   "img": [
+    "a freezing dark ocean at night, a young woman lying on a floating wooden door panel, mist, faint blue light",
+    "close up of two frost-covered hands holding each other above icy water, ice crystals, emotional"
+   ]
+  },
+  {
+   "txt": "Rose kurtuluyor ve o sözü tutuyor. Dolu dolu, cesur bir hayat yaşıyor.",
+   "bas": "YAŞADI",
+   "fx": "isik",
+   "img": [
+    "a rescue ship's lights at dawn over an icy sea, a lifeboat approaching, hope, pink sky",
+    "an elderly woman at the stern of a ship at dawn dropping a blue diamond necklace into the sea, golden light"
+   ]
+  },
+  {
+   "txt": "Peki sence o tahtada ikisine de yer var mıydı? Cevabını yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "kar",
+   "cta": 1,
+   "img": [
+    "a lonely wooden door panel floating on a calm black ocean under a sky full of stars, cinematic"
+   ]
+  }
+ ],
+ "tur": "Romantik / Dram",
+ "soru": "Sence o tahtada ikisine de yer var mıydı?"
+}
