@@ -13,11 +13,12 @@ on:
         required: false
 permissions:
   contents: write
-concurrency: paylasim
+  issues: write
+concurrency: bilmece
 jobs:
   paylas:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - name: En güncel takvimi al  # sırada bekleyen çalışma eski takvimle aynı videoyu tekrar paylaşmasın
@@ -35,7 +36,7 @@ jobs:
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-freefont-ttf fonts-jetbrains-mono fonts-noto-color-emoji
           pip install -q edge-tts numpy pillow
           (cd bilmece/tema && npm i -s --no-audit --no-fund playwright@1.49.1 && npx playwright install --with-deps chromium >/dev/null)
-      - name: Videoyu üret ve paylaş
+      - name: Videoyu üret ve paylaş (sıradaki 3 saat içindeki paylaşımları da bekleyip yapar)
         if: steps.k.outputs.var == '1'
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
@@ -44,19 +45,25 @@ jobs:
           DENEME: ${{ inputs.deneme && '1' || '' }}
           TARIH: ${{ inputs.tarih }}
           SAATLER: "11,14,17,20,22"
-        run: |  # kimlik yoksa film sayfasına yanlışlıkla bilmece atılmasın
-          [ -n "$IG_USER_ID" ] || [ -n "$DENEME" ] || { echo "bilmece.sokagi hesap kimliği workflow dosyasına yazılmamış"; exit 1; }
-          python3 paylas.py bilmece/takvim.json
+        run: |  # GitHub zamanlayıcısı saatlerce gecikebildiği için çalışma açık kalıp sıradakileri de paylaşır
+          git config user.name "paylasim-botu"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for tur in 1 2 3 4 5; do
+            python3 paylas.py bilmece/takvim.json
+            [ -n "$DENEME" ] && break
+            git add bilmece/takvim.json
+            git diff --cached --quiet || (git commit -qm "Paylaşıldı: $(date -u +%F' '%H:%M)" && git pull -q --rebase origin main && git push -q)
+            s=$(python3 paylas.py bilmece/takvim.json --bekle); echo "sıradaki için bekleme: $s sn"
+            [ "$s" -lt 0 ] && break
+            sleep "$s"; git pull -q --rebase origin main
+          done
       - name: Deneme videosunu indirilebilir yap
         if: ${{ inputs.deneme && steps.k.outputs.var == '1' }}
         uses: actions/upload-artifact@v4
         with:
           name: bilmece-deneme
           path: cikti/*.mp4
-      - name: Takvimi güncelle
-        if: ${{ !inputs.deneme && steps.k.outputs.var == '1' }}
-        run: |
-          git config user.name "paylasim-botu"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add bilmece/takvim.json
-          git diff --cached --quiet || (git commit -m "Paylaşıldı: $(date -u +%F' '%H:%M)" && git push)
+      - name: Sorun varsa uyar
+        if: ${{ always() && !inputs.deneme }}
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: python3 uyari.py bilmece/takvim.json "Bilmece" 11,14,17,20,22

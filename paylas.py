@@ -151,29 +151,43 @@ def yukle(dosya):
 SAATLER = [int(x) for x in os.environ.get("SAATLER", "12,18,21").split(",")]  # TR saatiyle günün paylaşımları
 
 
-def siradaki(takvim):
-    """Şu an paylaşılması gereken video (yoksa None). Zamanlanmış çalışmalar gecikse/atlansa da yetişir."""
-    simdi = dt.datetime.now(TR)
+def siradaki(takvim, simdi=None):
+    """Şu an paylaşılması gereken video (yoksa None). Takvim bir KUYRUK gibi çalışır:
+    kaçan paylaşım kaybolmaz, sıradaki ilk boş saatte çıkar. Günde en fazla len(SAATLER) paylaşım,
+    iki paylaşım arası en az 40 dk (geciken çalışmalar art arda yığmasın)."""
+    simdi = simdi or dt.datetime.now(TR)
     elle = os.environ.get("TARIH")
     bugun = elle or simdi.date().isoformat()
-    # GitHub zamanlayıcısı bazen saatlerce çalışmıyor: son 3 günden kaçanlar bugün sıradakilerden önce gelir
-    gun = [i for i, k in enumerate(takvim) if k["tarih"] == bugun] if elle else \
-        [i for i, k in enumerate(takvim) if (simdi.date() - dt.timedelta(days=3)).isoformat() <= k["tarih"] <= bugun]
-    bekleyen = [i for i in gun if not takvim[i]["paylasildi"]]
+    if elle:
+        bekleyen = [i for i, k in enumerate(takvim) if k["tarih"] == bugun and not k["paylasildi"]]
+        return bekleyen[0] if bekleyen else None
+    bekleyen = [i for i, k in enumerate(takvim) if k["tarih"] <= bugun and not k["paylasildi"]]
     if not bekleyen:
         return None
-    if not elle:
-        sabah = simdi.replace(hour=6, minute=0, second=0, microsecond=0).isoformat(timespec="minutes")
-        yapilan = sum(1 for i in gun if takvim[i]["paylasildi"] and takvim[i].get("paylasim_zamani", "") >= sabah)
-        if simdi.hour < SAATLER[min(yapilan, len(SAATLER) - 1)]:
-            return None
+    sabah = simdi.replace(hour=6, minute=0, second=0, microsecond=0).isoformat(timespec="minutes")
+    zamanlar = sorted(k.get("paylasim_zamani", "") for k in takvim if k["paylasildi"] and k.get("paylasim_zamani", "") >= sabah)
+    if len(zamanlar) >= len(SAATLER) or simdi.hour < SAATLER[len(zamanlar)]:
+        return None
+    if zamanlar and simdi - dt.datetime.fromisoformat(zamanlar[-1]) < dt.timedelta(minutes=40):
+        return None
     return bekleyen[0]
+
+
+def bekleme(takvim):
+    """Sıradaki paylaşıma kaç saniye var? 3 saatten uzaksa -1 (çalışma bitsin, sonraki zamanlayıcı baksın)."""
+    simdi = dt.datetime.now(TR)
+    for dk in range(0, 181, 5):
+        if siradaki(takvim, simdi + dt.timedelta(minutes=dk)) is not None:
+            return dk * 60
+    return -1
 
 
 def main():
     takvim_yolu = Path(sys.argv[1] if len(sys.argv) > 1 else "takvim.json")
     takvim = json.loads(takvim_yolu.read_text(encoding="utf-8"))
     i = siradaki(takvim)
+    if "--bekle" in sys.argv:
+        print(bekleme(takvim)); return
     if "--kontrol" in sys.argv:  # Actions: paylaşım zamanı geldi mi?
         print("Paylaşım zamanı:", "evet" if i is not None else "hayır")
         if os.environ.get("GITHUB_OUTPUT"):
