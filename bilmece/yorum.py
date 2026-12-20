@@ -64,12 +64,15 @@ def main():
         yorumlar = (api(f"{md['id']}/comments", {"fields": "id,text,username,hidden,replies{username}", "limit": 100}) or {}).get("data", [])
         for y in yorumlar:
             u, t = y.get("username", ""), y.get("text", "")
-            if u == BEN or y.get("hidden"): continue
+            if u == BEN: continue
             if any(r.get("username") == BEN for r in (y.get("replies") or {}).get("data", [])): continue
             if kufur_mu(t):
                 print("gizle:", u); n += 1
                 if not DENEME: api(y["id"], {"hide": "true"}, post=True)
                 continue
+            if y.get("hidden"):  # Instagram'ın kendi filtresi gizlemiş ama küfür yok: görünür yap
+                print("gizlilikten çıkar:", u, repr(t[:40]))
+                if not DENEME: api(y["id"], {"hide": "false"}, post=True)
             m = norm(t)
             if not no or no not in KABUL or len(m) > 120: continue
             if any(kelime_var(m, k) for k in KABUL[no]): msj = random.choice(DOGRU)

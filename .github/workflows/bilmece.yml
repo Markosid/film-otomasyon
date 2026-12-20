@@ -55,7 +55,8 @@ jobs:
             git diff --cached --quiet || (git commit -qm "Paylaşıldı: $(date -u +%F' '%H:%M)" && git pull -q --rebase origin main && git push -q)
             s=$(python3 paylas.py bilmece/takvim.json --bekle); echo "sıradaki için bekleme: $s sn"
             [ "$s" -lt 0 ] && break
-            sleep "$s"; git pull -q --rebase origin main
+            while [ "$s" -gt 0 ]; do d=$(( s < 1200 ? s : 1200 )); sleep "$d"; s=$((s-d)); python3 bilmece/yorum.py || true; done  # beklerken 20 dk'da bir yorumlara bak
+            git pull -q --rebase origin main
           done
       - name: Deneme videosunu indirilebilir yap
         if: ${{ inputs.deneme && steps.k.outputs.var == '1' }}
@@ -63,6 +64,12 @@ jobs:
         with:
           name: bilmece-deneme
           path: cikti/*.mp4
+      - name: Yorumlara bak
+        if: ${{ always() && !inputs.deneme }}
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: "17841444957782939"
+        run: python3 bilmece/yorum.py || true
       - name: Sorun varsa uyar
         if: ${{ always() && !inputs.deneme }}
         env: {GH_TOKEN: "${{ github.token }}"}
