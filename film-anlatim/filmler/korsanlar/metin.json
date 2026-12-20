@@ -1,0 +1,106 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "KARAYİP KORSANLARI",
+  "yil": "2003",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Macera / Fantastik",
+ "soru": "Kaptan Jack Sparrow iyi biri mi sence?",
+ "satirlar": [
+  {
+   "txt": "Gemisi çalındı, mürettebatı lanetlendi. Ama o, Karayip'in en kurnaz korsanıydı.",
+   "bas": "KAPTAN",
+   "fx": "isik",
+   "img": [
+    "a pirate captain with dreadlocks standing on a sinking small boat entering a harbor, sunny",
+    "a black ship with black sails in a foggy sea at night"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Vali'nin kızı Elizabeth, çocukken denizde bulduğu altın bir madalyonu saklıyor.",
+   "bas": "MADALYON",
+   "fx": "isik",
+   "img": [
+    "a young girl on a ship holding a golden skull medallion, misty sea",
+    "a young woman in an 18th century dress on a fortress balcony overlooking the sea"
+   ]
+  },
+  {
+   "txt": "Bir gece kara yelkenli bir gemi limana saldırıyor ve korsanlar Elizabeth'i kaçırıyor.",
+   "bas": "SALDIRI",
+   "fx": "toz",
+   "img": [
+    "pirate ship cannons firing at a coastal fort at night",
+    "pirates kidnapping a woman in a burning town, chaos"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Demirci Will, onu kurtarmak için hapisteki korsan Jack Sparrow ile anlaşıyor.",
+   "bas": "ANLAŞMA",
+   "fx": "toz",
+   "img": [
+    "a young blacksmith in a forge with swords",
+    "a pirate in a prison cell negotiating through bars"
+   ]
+  },
+  {
+   "txt": "Ay ışığında gerçek ortaya çıkıyor: Korsanlar lanetli. Ölümsüz iskeletlere dönüşüyorlar.",
+   "bas": "LANET",
+   "fx": "isik",
+   "img": [
+    "pirates turning into skeletons in moonlight on a ship deck",
+    "a treasure cave full of gold coins and an aztec chest"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Laneti bozmak için son altın parçasına ve bir kan damlasına ihtiyaçları var.",
+   "bas": "ALTIN",
+   "fx": "toz",
+   "img": [
+    "a golden aztec coin in a stone chest, candle light",
+    "a drop of blood falling onto a gold coin"
+   ]
+  },
+  {
+   "txt": "Jack ise kendi planını yürütüyor: Kimin tarafında olduğu asla belli değil.",
+   "bas": "KURNAZ",
+   "fx": "isik",
+   "img": [
+    "a pirate captain smiling slyly holding a compass",
+    "two pirate ships firing at each other in a storm"
+   ]
+  },
+  {
+   "txt": "Mağarada büyük düello başlıyor. Ay ışığında iskeletler, gölgede insanlar.",
+   "bas": "DÜELLO",
+   "fx": "isik",
+   "img": [
+    "a sword fight in a treasure cave, moonbeams, skeleton pirates",
+    "a pirate and a skeleton fighting with swords among gold"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Lanet bozuluyor, kötü kaptan düşüyor. Jack idam sehpasından kurtulup gemisine kavuşuyor.",
+   "bas": "ÖZGÜRLÜK",
+   "fx": "isik",
+   "img": [
+    "a pirate escaping from gallows in a fortress, soldiers chasing",
+    "a pirate captain at the helm of a black-sailed ship at sunrise"
+   ]
+  },
+  {
+   "txt": "Sence Jack Sparrow bir kahraman mı, yoksa sadece bir korsan mı? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a black pirate ship sailing into a golden sunset"
+   ],
+   "cta": 1
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "KARA ŞÖVALYE",
+  "yil": "2008",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Aksiyon / Suç",
+ "soru": "Joker'in sorusu sence haklı mı: herkes kötü olabilir mi?",
+ "satirlar": [
+  {
+   "txt": "Şehri kurtarmak için kahraman olmaktan vazgeçti. Ve suçu üstlendi.",
+   "bas": "KAHRAMAN",
+   "fx": "kar",
+   "img": [
+    "a dark masked vigilante standing on a gothic rooftop in the rain, city lights",
+    "a burning bat symbol in the night sky"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Gotham şehri suça batmış. Gece ise bir maskeli adam suçlularla savaşıyor.",
+   "bas": "GOTHAM",
+   "fx": "toz",
+   "img": [
+    "a dark crime-ridden metropolis at night, smoke and neon",
+    "a caped figure gliding between skyscrapers"
+   ]
+  },
+  {
+   "txt": "Yeni savcı Harvey Dent ise suçla yasalarla savaşıyor ve halkın umudu oluyor.",
+   "bas": "UMUT",
+   "fx": "isik",
+   "img": [
+    "a confident district attorney giving a speech in front of cameras",
+    "a city skyline at sunrise, hopeful"
+   ]
+  },
+  {
+   "txt": "Ama sahneye yeni biri çıkıyor: Kurallarsız, korkusuz, tamamen kaotik bir suçlu, Joker.",
+   "bas": "JOKER",
+   "fx": "toz",
+   "img": [
+    "a mysterious man in a purple coat seen from behind in a bank vault full of money",
+    "a deck of cards with a joker card on a wet street"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Joker şehri bir oyuna çeviriyor. Her gün bir kişi ölecek, ta ki maskeli adam teslim olana kadar.",
+   "bas": "OYUN",
+   "fx": "kar",
+   "img": [
+    "a burning pile of money in a warehouse",
+    "police cars chasing a truck in a tunnel, explosions"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Bir gece iki kişiyi kaçırıyor: Dent ve sevdiği kadın. Kahraman sadece birini kurtarabiliyor.",
+   "bas": "SEÇİM",
+   "fx": "toz",
+   "img": [
+    "two warehouses in flames on opposite sides of a city at night",
+    "a hospital exploding at night"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Dent yaşıyor ama yüzünün yarısı yanıyor, kalbi de. İntikam için yazı tura atmaya başlıyor.",
+   "bas": "İKİ YÜZ",
+   "fx": "isik",
+   "img": [
+    "a coin flipping in the air, one side scarred",
+    "a man in a burned suit in a dark hospital corridor"
+   ]
+  },
+  {
+   "txt": "Joker son bir test kuruyor: İki gemi, iki bomba. Halk birbirini mi patlatacak?",
+   "bas": "TEST",
+   "fx": "kar",
+   "img": [
+    "two ferries in a dark harbor at night with frightened passengers",
+    "a hand holding a detonator in a dark ship hold"
+   ]
+  },
+  {
+   "txt": "Halk patlatmıyor. İnsanlık testi geçiyor ve Joker yakalanıyor.",
+   "bas": "UMUT",
+   "fx": "isik",
+   "img": [
+    "a man throwing a detonator out of a ferry window",
+    "a villain hanging upside down from a building, police lights"
+   ]
+  },
+  {
+   "txt": "Ama Dent'in suçları ortaya çıkarsa umut ölecek. Maskeli adam suçu üstlenip karanlığa kaçıyor.",
+   "bas": "KARA ŞÖVALYE",
+   "fx": "kar",
+   "img": [
+    "a caped figure riding a black motorcycle into a dark tunnel",
+    "police officers chasing a shadow, dramatic light"
+   ]
+  },
+  {
+   "txt": "Sence gerçeği gizlemek doğru muydu? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "kar",
+   "img": [
+    "a dark rooftop with a broken spotlight, rain"
+   ],
+   "cta": 1
+  }
+ ]
+}

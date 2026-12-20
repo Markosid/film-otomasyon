@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "GLADYATÖR",
+  "yil": "2000",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Tarih / Aksiyon",
+ "soru": "Maximus'un intikamı haklı mıydı?",
+ "satirlar": [
+  {
+   "txt": "Roma'nın en büyük generaliydi. Bir gecede köle oldu. Ve arenada imparatora meydan okudu.",
+   "bas": "GENERAL",
+   "fx": "toz",
+   "img": [
+    "a roman general in armor standing in a misty battlefield, wheat fields",
+    "a gladiator raising his sword in a huge roman colosseum full of crowds"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "General Maximus, Roma için sayısız savaş kazanmış, askerlerinin sevdiği bir kahraman.",
+   "bas": "MAXIMUS",
+   "fx": "kar",
+   "img": [
+    "a massive ancient battle in a snowy german forest, fire arrows",
+    "a general riding a horse in front of cheering roman soldiers"
+   ]
+  },
+  {
+   "txt": "Yaşlı imparator tahtı oğluna değil, Maximus'a bırakmak istiyor.",
+   "bas": "VASİYET",
+   "fx": "isik",
+   "img": [
+    "an old roman emperor talking to a general in a candle-lit tent",
+    "a scroll with a roman seal on a table, candlelight"
+   ]
+  },
+  {
+   "txt": "Kıskanç oğul Commodus babasını öldürüyor, Maximus'un ailesinin de öldürülmesini emrediyor.",
+   "bas": "İHANET",
+   "fx": "toz",
+   "img": [
+    "a young cruel prince in dark roman armor in a shadowy tent",
+    "a burning farmhouse in the countryside at dusk, smoke"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Maximus kaçıyor ama evine geç kalıyor. Yaralı halde köle tüccarlarının eline düşüyor.",
+   "bas": "KÖLE",
+   "fx": "toz",
+   "img": [
+    "a desperate man kneeling in front of a burned house, grief",
+    "a slave caravan crossing a desert, chained men"
+   ]
+  },
+  {
+   "txt": "Afrika'nın tozlu arenalarında hayatta kalmak için dövüşüyor ve yenilmez oluyor.",
+   "bas": "ARENA",
+   "fx": "toz",
+   "img": [
+    "a gladiator fighting several enemies in a dusty provincial arena",
+    "a crowd cheering a masked gladiator, dust and sun"
+   ]
+  },
+  {
+   "txt": "Yolu sonunda Roma'ya, dev Kolezyum'a çıkıyor. Kalabalık onu seviyor.",
+   "bas": "KOLEZYUM",
+   "fx": "isik",
+   "img": [
+    "gladiators entering the giant colosseum through a gate, light rays",
+    "gladiators fighting war chariots in the colosseum arena"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "İmparator karşısında maskeli gladyatörün kim olduğunu öğreniyor. Maximus intikam yemini ediyor.",
+   "bas": "YÜZLEŞME",
+   "fx": "toz",
+   "img": [
+    "a gladiator removing his helmet in front of a shocked young emperor in the arena",
+    "a gladiator turning his back to the emperor, crowd silent"
+   ]
+  },
+  {
+   "txt": "Halk onu desteklerken imparator hileye başvuruyor. Son dövüşten önce Maximus'u bıçaklıyor.",
+   "bas": "HİLE",
+   "fx": "damla",
+   "img": [
+    "a dark dungeon under the colosseum, a chained man being stabbed in shadow",
+    "rose petals falling from the sky over a colosseum arena"
+   ]
+  },
+  {
+   "txt": "Yaralı Maximus arenada imparatoru yeniyor ve Roma'yı özgür bırakıp ailesine kavuşuyor.",
+   "bas": "ÖZGÜRLÜK",
+   "fx": "isik",
+   "img": [
+    "a wounded gladiator standing victorious in a silent colosseum",
+    "a man walking through golden wheat fields toward his family, heavenly light"
+   ]
+  },
+  {
+   "txt": "Sence Maximus bir kahraman mıydı, yoksa intikam peşindeki bir adam mı? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a hand brushing over golden wheat at sunset"
+   ],
+   "cta": 1
+  }
+ ]
+}

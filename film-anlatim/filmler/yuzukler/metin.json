@@ -1,0 +1,115 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "YÜZÜKLERİN EFENDİSİ",
+  "yil": "2001",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Fantastik / Macera",
+ "soru": "Sen olsan yüzüğü taşıyabilir miydin?",
+ "satirlar": [
+  {
+   "txt": "Dünyayı yok edebilecek tek bir yüzük. Ve onu taşıyan küçük bir kahraman.",
+   "bas": "YÜZÜK",
+   "fx": "isik",
+   "img": [
+    "a golden ring glowing with fiery letters on a dark stone",
+    "a small hobbit looking at a giant volcano in a dark land"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Huzurlu Shire'da yaşayan Frodo, amcasından gizemli bir yüzük miras alıyor.",
+   "bas": "SHIRE",
+   "fx": "isik",
+   "img": [
+    "a peaceful green village with round doors in hills, sunny",
+    "a young hobbit holding a golden ring in his palm, curious"
+   ]
+  },
+  {
+   "txt": "Büyücü Gandalf gerçeği söylüyor: Bu, karanlık lord Sauron'un kayıp yüzüğü.",
+   "bas": "GANDALF",
+   "fx": "toz",
+   "img": [
+    "an old wizard with a gray hat reading ancient scrolls by candlelight",
+    "a giant fiery eye on top of a dark tower"
+   ]
+  },
+  {
+   "txt": "Yüzüğün yok edilmesi için tek yer var: Hüküm Dağı'nın ateşi.",
+   "bas": "GÖREV",
+   "fx": "toz",
+   "img": [
+    "a council of elves, dwarves and men around a stone table in an elven city",
+    "nine companions walking on a mountain ridge at sunset"
+   ]
+  },
+  {
+   "txt": "Dokuz kişilik bir kardeşlik yola çıkıyor: insanlar, elfler, bir cüce ve hobbitler.",
+   "bas": "KARDEŞLİK",
+   "fx": "kar",
+   "img": [
+    "a fellowship walking through a snowy mountain pass in a storm",
+    "an elf archer and a dwarf with an axe in a forest"
+   ]
+  },
+  {
+   "txt": "Karanlık madenlerde dev bir ateş iblisi çıkıyor. Gandalf köprüde onları kurtarmak için düşüyor.",
+   "bas": "KÖPRÜ",
+   "fx": "toz",
+   "img": [
+    "a wizard on a narrow stone bridge facing a giant fire demon",
+    "a wizard falling into a dark abyss, fire below"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Kardeşlik dağılıyor. Frodo ve sadık dostu Sam yalnız devam ediyor.",
+   "bas": "YALNIZ",
+   "fx": "damla",
+   "img": [
+    "two hobbits rowing a small boat on a misty river",
+    "two small figures walking toward dark mountains under red sky"
+   ]
+  },
+  {
+   "txt": "Rehberleri, yüzüğe kafayı takmış zavallı Gollum. Ona güvenmek de, güvenmemek de tehlikeli.",
+   "bas": "GOLLUM",
+   "fx": "toz",
+   "img": [
+    "a pale skinny creature with big eyes crouching on rocks, moonlight",
+    "a creature whispering to itself in a dark cave"
+   ]
+  },
+  {
+   "txt": "Bu arada dostları büyük savaşlarda karanlık ordulara karşı direniyor.",
+   "bas": "SAVAŞ",
+   "fx": "kar",
+   "img": [
+    "a huge battle at a fortress in the rain at night, thousands of soldiers",
+    "riders charging down a hill at dawn into a dark army"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Sonunda Frodo yüzüğü ateşe atıyor. Karanlık kule yıkılıyor ve Orta Dünya kurtuluyor.",
+   "bas": "SON",
+   "fx": "isik",
+   "img": [
+    "a golden ring falling into lava inside a volcano",
+    "a dark tower collapsing as the sun breaks through clouds"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Sence yüzüğü yok etmek mi zordu, yoksa ona karşı koymak mı? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a peaceful green hill village at golden sunset"
+   ],
+   "cta": 1
+  }
+ ]
+}
