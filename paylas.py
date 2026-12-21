@@ -174,10 +174,13 @@ def siradaki(takvim, simdi=None):
 
 
 def bekleme(takvim):
-    """Sıradaki paylaşıma kaç saniye var? 3 saatten uzaksa -1 (çalışma bitsin, sonraki zamanlayıcı baksın)."""
+    """Bugünkü sıradaki paylaşıma kaç saniye var? Bugün başka paylaşım yoksa -1."""
     simdi = dt.datetime.now(TR)
-    for dk in range(0, 181, 5):
-        if siradaki(takvim, simdi + dt.timedelta(minutes=dk)) is not None:
+    for dk in range(0, 24 * 60, 5):
+        t = simdi + dt.timedelta(minutes=dk)
+        if t.date() != simdi.date():
+            break
+        if siradaki(takvim, t) is not None:
             return dk * 60
     return -1
 
@@ -189,6 +192,8 @@ def main():
     if "--bekle" in sys.argv:
         print(bekleme(takvim)); return
     if "--kontrol" in sys.argv:  # Actions: paylaşım zamanı geldi mi?
+        if i is None and not os.environ.get("TARIH") and bekleme(takvim) >= 0:
+            i = -1  # bugün daha paylaşım var: çalışma açık kalıp saatini bekler
         print("Paylaşım zamanı:", "evet" if i is not None else "hayır")
         if os.environ.get("GITHUB_OUTPUT"):
             with open(os.environ["GITHUB_OUTPUT"], "a") as f:

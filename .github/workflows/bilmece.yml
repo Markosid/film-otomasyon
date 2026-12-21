@@ -14,11 +14,12 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
 concurrency: bilmece
 jobs:
   paylas:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - name: En güncel takvimi al  # sırada bekleyen çalışma eski takvimle aynı videoyu tekrar paylaşmasın
@@ -48,13 +49,15 @@ jobs:
         run: |  # GitHub zamanlayıcısı saatlerce gecikebildiği için çalışma açık kalıp sıradakileri de paylaşır
           git config user.name "paylasim-botu"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for tur in 1 2 3 4 5; do
+          for tur in $(seq 1 12); do
             python3 paylas.py bilmece/takvim.json
             [ -n "$DENEME" ] && break
             git add bilmece/takvim.json
             git diff --cached --quiet || (git commit -qm "Paylaşıldı: $(date -u +%F' '%H:%M)" && git pull -q --rebase origin main && git push -q)
             s=$(python3 paylas.py bilmece/takvim.json --bekle); echo "sıradaki için bekleme: $s sn"
             [ "$s" -lt 0 ] && break
+            # GitHub zamanlayıcısı güvenilmez: iş süresi (6 sa) dolmadan kendini yeniden başlat, günün kalanını o yapsın
+            if [ $((SECONDS + s)) -gt 18000 ]; then gh api -X POST repos/${{ github.repository }}/actions/workflows/bilmece.yml/dispatches -f ref=main -F 'inputs[deneme]=false' && echo "devam için yeni çalışma başlatıldı"; break; fi
             while [ "$s" -gt 0 ]; do d=$(( s < 1200 ? s : 1200 )); sleep "$d"; s=$((s-d)); python3 bilmece/yorum.py || true; done  # beklerken 20 dk'da bir yorumlara bak
             git pull -q --rebase origin main
           done
