@@ -62,7 +62,6 @@ jobs:
             [ "$s" -lt 0 ] && break
             # GitHub zamanlayıcısı güvenilmez: iş süresi (6 sa) dolmadan kendini yeniden başlat, günün kalanını o yapsın
             if [ $((SECONDS + s)) -gt 18000 ]; then gh api -X POST repos/${{ github.repository }}/actions/workflows/paylas.yml/dispatches -f ref=main -F 'inputs[deneme]=false' && echo "devam için yeni çalışma başlatıldı"; break; fi
-            [ "$s" -gt 2400 ] && s=$((s-2400)) || s=0  # video üretimi ~35 dk sürüyor: erken başla
             sleep "$s"; git pull -q --rebase origin main
           done
       - name: Deneme videosunu indirilebilir yap
