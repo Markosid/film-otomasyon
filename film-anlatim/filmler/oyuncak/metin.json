@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "OYUNCAK HİKAYESİ",
+  "yil": "1995",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Komedi",
+ "soru": "Çocukken en sevdiğin oyuncak hangisiydi?",
+ "satirlar": [
+  {
+   "txt": "Odadan çıktığın anda oyuncaklarının canlandığını hiç düşündün mü?",
+   "bas": "CANLANIYORLAR",
+   "fx": "isik",
+   "img": [
+    "a child's bedroom full of toys, a cowboy doll on a bed, sunlight",
+    "toys moving secretly in a bedroom at night, moonlight"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Kovboy bebek Woody, Andy'nin en sevdiği oyuncak ve odadaki oyuncakların lideri.",
+   "bas": "WOODY",
+   "fx": "isik",
+   "img": [
+    "a cowboy toy standing proudly on a bed among other toys",
+    "a boy hugging his cowboy toy, warm afternoon"
+   ]
+  },
+  {
+   "txt": "Ama Andy'nin doğum gününde parlak, uçan bir uzay kahramanı geliyor: Buzz.",
+   "bas": "BUZZ",
+   "fx": "isik",
+   "img": [
+    "a shiny space ranger action figure opening its wings on a bed",
+    "toys amazed looking at a new shiny toy"
+   ]
+  },
+  {
+   "txt": "Buzz kendini gerçek bir uzay kahramanı sanıyor. Woody ise kıskançlıktan çıldırıyor.",
+   "bas": "KISKANÇLIK",
+   "fx": "toz",
+   "img": [
+    "a jealous cowboy toy frowning in a corner",
+    "a space toy trying to fly off a bed, other toys clapping"
+   ]
+  },
+  {
+   "txt": "Bir kaza sonucu ikisi evden uzakta, bir benzin istasyonunda kayboluyor.",
+   "bas": "KAYIP",
+   "fx": "damla",
+   "img": [
+    "two toys alone at a rainy gas station at night",
+    "a delivery truck driving away in the rain"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Oyuncakları parçalayan kötü komşu çocuğun eline düşüyorlar.",
+   "bas": "TEHLİKE",
+   "fx": "toz",
+   "img": [
+    "a messy scary bedroom with broken toys, a boy with a rocket",
+    "strange patched-together toys hiding under a bed"
+   ]
+  },
+  {
+   "txt": "Buzz bir reklamda gerçeği görüyor: O sadece bir oyuncak. Ve uçamıyor.",
+   "bas": "GERÇEK",
+   "fx": "kar",
+   "img": [
+    "a space toy falling down a staircase, broken arm",
+    "a sad toy looking at a television commercial"
+   ]
+  },
+  {
+   "txt": "Woody ona önemli olanın bir çocuğu mutlu etmek olduğunu anlatıyor. Birlikte kaçış planı kuruyorlar.",
+   "bas": "DOSTLUK",
+   "fx": "isik",
+   "img": [
+    "a cowboy toy cheering up a sad space toy on a windowsill",
+    "broken toys working together on a rescue plan"
+   ]
+  },
+  {
+   "txt": "Taşınma kamyonunun peşinden roketle uçarak Andy'ye yetişiyorlar.",
+   "bas": "UÇUŞ",
+   "fx": "isik",
+   "img": [
+    "two toys flying in the sky attached to a firework rocket",
+    "a moving truck on a suburban street at sunset"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Rakip olarak başladılar, en iyi arkadaş olarak bitirdiler.",
+   "bas": "ARKADAŞ",
+   "fx": "isik",
+   "img": [
+    "a cowboy toy and a space toy smiling together in a box",
+    "toys celebrating Christmas in a new house, snow outside"
+   ]
+  },
+  {
+   "txt": "Senin çocukken en sevdiğin oyuncak neydi? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a pile of old toys in a sunlit attic"
+   ],
+   "cta": 1
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "YUKARI BAK",
+  "yil": "2009",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Macera",
+ "soru": "Hayalindeki yolculuk nereye?",
+ "satirlar": [
+  {
+   "txt": "Evine binlerce balon bağladı ve gökyüzüne uçtu. Bir sözü tutmak için.",
+   "bas": "BALONLAR",
+   "fx": "isik",
+   "img": [
+    "a small wooden house flying in the sky lifted by thousands of colorful balloons",
+    "an old man steering a flying house among clouds"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Carl ve Ellie çocukken tanışıyor. İkisinin de hayali aynı: Güney Amerika'daki Cennet Şelalesi.",
+   "bas": "HAYAL",
+   "fx": "isik",
+   "img": [
+    "two kids looking at an adventure book with a waterfall picture",
+    "a giant waterfall on a flat mountain in a misty jungle"
+   ]
+  },
+  {
+   "txt": "Evleniyorlar, birlikte yaşlanıyorlar. Ama o yolculuğa hiç çıkamıyorlar.",
+   "bas": "HAYAT",
+   "fx": "toz",
+   "img": [
+    "an old couple sitting together in armchairs, warm living room",
+    "a jar of coins for a trip on a shelf"
+   ]
+  },
+  {
+   "txt": "Ellie ölüyor. Carl yapayalnız kalıyor ve evini yıkmak istiyorlar.",
+   "bas": "YALNIZ",
+   "fx": "damla",
+   "img": [
+    "a lonely old man in an empty house, rain on window",
+    "construction machines around a small old house"
+   ]
+  },
+  {
+   "txt": "Carl pes etmiyor: Binlerce balon bağlayıp evini gökyüzüne uçuruyor.",
+   "bas": "UÇUŞ",
+   "fx": "isik",
+   "img": [
+    "thousands of balloons bursting out of a chimney, house lifting off",
+    "a flying house above a city at sunrise"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Ama verandada beklenmedik bir yolcu var: İzci çocuk Russell.",
+   "bas": "RUSSELL",
+   "fx": "isik",
+   "img": [
+    "a chubby boy scout knocking on the door of a flying house",
+    "an old man and a boy inside a flying house, surprised"
+   ]
+  },
+  {
+   "txt": "Fırtınayı geçip şelalenin karşısına iniyorlar ve evi sırtlarında çekmeye başlıyorlar.",
+   "bas": "ŞELALE",
+   "fx": "damla",
+   "img": [
+    "a flying house in a thunderstorm, lightning",
+    "an old man and a boy pulling a floating house across a rocky plateau"
+   ]
+  },
+  {
+   "txt": "Yolda konuşan bir köpek ve rengârenk dev bir kuş buluyorlar.",
+   "bas": "DOSTLAR",
+   "fx": "isik",
+   "img": [
+    "a giant colorful tropical bird in a jungle, playful",
+    "a friendly golden dog wearing a collar"
+   ]
+  },
+  {
+   "txt": "Kuşu yakalamak isteyen kötü bir kâşifle havada büyük bir kapışma yaşanıyor.",
+   "bas": "MÜCADELE",
+   "fx": "toz",
+   "img": [
+    "a giant zeppelin airship above clouds, dogs flying planes",
+    "an old man fighting with a cane on top of an airship"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Carl, Ellie'nin defterinin sonunda bir not buluyor: Yeni maceraların için teşekkürler.",
+   "bas": "MACERA",
+   "fx": "isik",
+   "img": [
+    "an old scrapbook open with photos of a happy couple",
+    "a house resting beside a waterfall at sunset"
+   ]
+  },
+  {
+   "txt": "Senin hayalindeki yolculuk nereye? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "colorful balloons floating up into a blue sky"
+   ],
+   "cta": 1
+  }
+ ]
+}

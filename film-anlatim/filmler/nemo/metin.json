@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "KAYIP BALIK NEMO",
+  "yil": "2003",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Macera",
+ "soru": "Marlin'in yerinde olsan okyanusu geçer miydin?",
+ "satirlar": [
+  {
+   "txt": "Küçük bir balık okyanusta kayboldu. Babası onu bulmak için koca okyanusu geçti.",
+   "bas": "KAYIP",
+   "fx": "damla",
+   "img": [
+    "a tiny orange clownfish alone in a vast deep blue ocean",
+    "a worried orange clownfish father swimming through a huge ocean"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Marlin, oğlu Nemo'yu her şeyden korur. Çünkü geçmişte ailesini kaybetmiştir.",
+   "bas": "BABA",
+   "fx": "damla",
+   "img": [
+    "a cozy sea anemone home on a colorful coral reef, sunlight rays",
+    "a father clownfish and a small son with one small fin"
+   ]
+  },
+  {
+   "txt": "Okulun ilk günü Nemo, babasına inat açık denize yüzüyor ve bir dalgıç onu yakalıyor.",
+   "bas": "YAKALANDI",
+   "fx": "damla",
+   "img": [
+    "a small fish near a boat in open water, a diver's net approaching",
+    "a speedboat driving away on the sea surface"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Nemo kendini bir diş hekiminin akvaryumunda buluyor. Yeni arkadaşları bir kaçış planı kuruyor.",
+   "bas": "AKVARYUM",
+   "fx": "isik",
+   "img": [
+    "a fish tank in a dentist office with colorful fish",
+    "aquarium fish making a secret plan, pebbles and bubbles"
+   ]
+  },
+  {
+   "txt": "Marlin ise unutkan ama neşeli Dori ile yollara düşüyor.",
+   "bas": "DORİ",
+   "fx": "damla",
+   "img": [
+    "a cheerful blue fish and a nervous orange fish swimming together",
+    "a big blue tang fish laughing in sunlit water"
+   ]
+  },
+  {
+   "txt": "Köpekbalıkları, karanlık derinliklerde fener balığı ve denizanası tarlası. Her adım tehlike.",
+   "bas": "TEHLİKE",
+   "fx": "kar",
+   "img": [
+    "a giant scary anglerfish with a glowing lure in the dark deep sea",
+    "a field of glowing pink jellyfish, two fish swimming through"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Dev deniz kaplumbağalarıyla akıntıya kapılıp okyanusu geçiyorlar.",
+   "bas": "AKINTI",
+   "fx": "isik",
+   "img": [
+    "sea turtles surfing a giant ocean current tunnel, joyful",
+    "a young turtle and a small fish laughing in the current"
+   ]
+  },
+  {
+   "txt": "Bir balinanın ağzından fırlıyor ve sonunda Sidney limanına varıyorlar.",
+   "bas": "SİDNEY",
+   "fx": "damla",
+   "img": [
+    "two small fish inside a giant whale mouth, light ahead",
+    "a harbor city with an opera house at sunset seen from water"
+   ]
+  },
+  {
+   "txt": "Nemo lavabodan kaçıp denize ulaşıyor. Baba oğul sonunda kavuşuyor.",
+   "bas": "KAVUŞMA",
+   "fx": "isik",
+   "img": [
+    "a small fish escaping through a pipe into the sea",
+    "a father and son clownfish hugging, bubbles and sunlight"
+   ]
+  },
+  {
+   "txt": "Marlin öğreniyor: Sevmek, bazen bırakabilmektir.",
+   "bas": "DERS",
+   "fx": "isik",
+   "img": [
+    "a small fish swimming off to school with friends, father waving",
+    "a colorful coral reef full of life in sunlight"
+   ]
+  },
+  {
+   "txt": "Sence Marlin fazla mı koruyucuydu? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "damla",
+   "img": [
+    "a sea anemone on a bright coral reef with sunbeams"
+   ],
+   "cta": 1
+  }
+ ]
+}

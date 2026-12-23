@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "HARRY POTTER VE FELSEFE TAŞI",
+  "yil": "2001",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Fantastik / Macera",
+ "soru": "Hangi binaya seçilmek isterdin?",
+ "satirlar": [
+  {
+   "txt": "Merdiven altındaki bir dolapta yaşayan çocuk, aslında bir büyücüydü.",
+   "bas": "BÜYÜCÜ",
+   "fx": "isik",
+   "img": [
+    "a small boy with round glasses in a tiny cupboard under stairs, candle",
+    "a magical castle on a cliff above a lake at night, lights in windows"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Harry, onu hiç sevmeyen teyzesinin evinde yaşıyor. On birinci doğum gününde mektuplar yağmaya başlıyor.",
+   "bas": "MEKTUPLAR",
+   "fx": "toz",
+   "img": [
+    "hundreds of letters flying through a fireplace into a living room",
+    "an owl holding a letter on a windowsill at dawn"
+   ]
+  },
+  {
+   "txt": "Dev bir adam, Hagrid, kapıyı kırıp gerçeği söylüyor: Sen bir büyücüsün Harry.",
+   "bas": "HAGRID",
+   "fx": "damla",
+   "img": [
+    "a giant bearded man at a broken door during a stormy night",
+    "a giant handing a birthday cake to a boy in a hut"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Gizli bir sokakta asasını alıyor, peronda duvardan geçip okula giden trene biniyor.",
+   "bas": "PERON",
+   "fx": "toz",
+   "img": [
+    "a magical hidden shopping street with crooked shops and owls",
+    "a red steam train in a station with mist"
+   ]
+  },
+  {
+   "txt": "Büyülü şapka onu cesurların binasına seçiyor. Ron ve Hermione ile dostluk başlıyor.",
+   "bas": "DOSTLUK",
+   "fx": "isik",
+   "img": [
+    "a great hall with floating candles and long tables, students",
+    "three young friends laughing in a castle corridor"
+   ]
+  },
+  {
+   "txt": "Uçan süpürgeyle oynanan oyunda yetenekli bir oyuncu olduğunu keşfediyor.",
+   "bas": "SÜPÜRGE",
+   "fx": "isik",
+   "img": [
+    "kids flying on broomsticks over a castle field, sunny",
+    "a boy catching a tiny flying golden ball in the air"
+   ]
+  },
+  {
+   "txt": "Okulda gizli bir taş korunuyor: Sonsuz yaşam veren Felsefe Taşı.",
+   "bas": "TAŞ",
+   "fx": "toz",
+   "img": [
+    "a three-headed giant dog guarding a trapdoor, dark room",
+    "a glowing red stone in a dark stone chamber"
+   ]
+  },
+  {
+   "txt": "Üç arkadaş, taşı çalmak isteyen birinin peşine düşüyor. Dev satranç tahtasında canlı taşlarla oynuyorlar.",
+   "bas": "SATRANÇ",
+   "fx": "kar",
+   "img": [
+    "a giant chess board with huge stone pieces, three kids playing",
+    "a stone knight smashing a chess piece, dust"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Sonunda Harry, kötü büyücünün gölgesiyle yüz yüze geliyor ve taşı korumayı başarıyor.",
+   "bas": "YÜZLEŞME",
+   "fx": "isik",
+   "img": [
+    "a boy facing a dark shadowy figure in a chamber with a mirror",
+    "a magic mirror glowing with a red stone reflection"
+   ]
+  },
+  {
+   "txt": "Okul yılı biterken Harry ilk kez gerçek bir evi olduğunu hissediyor.",
+   "bas": "EV",
+   "fx": "isik",
+   "img": [
+    "a feast in a great hall with colorful banners, celebration",
+    "an owl flying over a castle at sunset"
+   ]
+  },
+  {
+   "txt": "Sen olsan hangi binaya seçilirdin? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "an old pointed wizard hat on a stool in candlelight"
+   ],
+   "cta": 1
+  }
+ ]
+}
