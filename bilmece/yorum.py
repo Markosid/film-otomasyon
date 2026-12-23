@@ -22,7 +22,7 @@ KABUL = {1: ["benim ad", "senin ad", "kendi ad", "sofor ben", "ben"], 2: ["kel",
  48: ["6", "alti"], 49: ["alt basamak", "ilk basamak", "en alt", "birinci basamak"], 50: ["patates"], 51: ["gomlek", "tisort", "kazak", "ceket", "elbise"],
  52: ["sise"], 53: ["ayakkabi"], 54: ["yas"], 55: ["at", "pazartesi"], 56: ["47", "kirk yedi"], 57: ["gece"], 58: ["2", "iki"], 59: ["4", "dort"], 60: ["37", "otuz yedi"],
  61: ["bank"], 62: ["bulut"], 63: ["yol"], 64: ["ruzgar"], 65: ["golge"], 66: ["3", "uc"], 67: ["gelecek", "yarin"], 68: ["0", "sifir", "3", "uc"],
- 69: ["beyaz", "kutup ayisi"], 70: ["guney", "penguen kuzeyde"], 71: ["harita"]}
+ 69: ["beyaz", "kutup ayisi"], 70: ["guney", "penguen kuzeyde"], 71: ["harita"], 72: ['sünger', 'sunger'], 73: ['mum'], 74: ['saat'], 75: ['yanki', 'eko'], 76: ['anahtar'], 77: ['kitap'], 78: ['buz'], 79: ['pul'], 80: ['ates', 'alev'], 81: ['sir'], 82: ['abla', 'kadin', 'kiz', 'kizkardes', 'bayan'], 83: ['elif'], 84: ['gozluk'], 85: ['semsiye'], 86: ['ayna'], 87: ['yastik']}
 KUFUR = ["amk", "aq", "mk", "oç", "piç", "sik", "göt", "mal", "ibne", "yarak", "kahpe", "gavat", "pezevenk", "orospu", "orosbu", "yarrak", "amcık", "amına", "amina",
  "sikey", "sikim", "sikik", "sikiy", "siktir", "sikiş", "sikerim", "anan", "ananı", "şerefsiz", "salak", "aptal", "gerizekalı", "dalyarak", "yavşak", "götveren"]  # Türkçe harfle, katlamadan bakılır
 DOGRU = ["Tebrikler @{u}, doğru cevap! 🎉", "Bravo @{u}! Bildin 🧠✨", "Helal olsun @{u}, tam isabet! 🎯", "Süpersin @{u}, cevap doğru! 👏", "@{u} dahi misin? Doğru! 🏆"]
