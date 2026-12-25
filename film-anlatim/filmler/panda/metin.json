@@ -1,0 +1,115 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "KUNG FU PANDA",
+  "yil": "2008",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Komedi",
+ "soru": "Sence kahraman olmak için özel bir sır gerekir mi?",
+ "satirlar": [
+  {
+   "txt": "Kimse ondan bir şey beklemiyordu. Tombul bir panda, ejderha savaşçısı seçildi.",
+   "bas": "SEÇİLDİ",
+   "fx": "isik",
+   "img": [
+    "a chubby panda landing in a temple courtyard surrounded by shocked kung fu masters",
+    "a mountain temple in ancient china at sunrise"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Po, babasının erişte dükkânında çalışan ve kung fu hayranı bir panda.",
+   "bas": "PO",
+   "fx": "toz",
+   "img": [
+    "a panda serving noodles in a busy village restaurant",
+    "a panda dreaming of kung fu heroes, posters"
+   ]
+  },
+  {
+   "txt": "Ejderha savaşçısının seçileceği gün, yanlışlıkla gökyüzünden törenin ortasına düşüyor.",
+   "bas": "KAZA",
+   "fx": "isik",
+   "img": [
+    "a panda strapped to a chair of fireworks flying into the sky",
+    "a panda falling into a crowded ceremony courtyard"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Bilge kaplumbağa Oogway onu seçiyor. Ama usta Shifu ve beş kahraman buna inanmıyor.",
+   "bas": "ŞÜPHE",
+   "fx": "toz",
+   "img": [
+    "an old wise turtle with a staff under a peach tree",
+    "a small red panda master looking annoyed at a big panda"
+   ]
+  },
+  {
+   "txt": "Bu arada hapisteki güçlü kar leoparı Tai Lung kaçıyor ve vadiye doğru geliyor.",
+   "bas": "TAI LUNG",
+   "fx": "kar",
+   "img": [
+    "a snow leopard warrior escaping from a mountain prison, explosion",
+    "a snowy fortress bridge collapsing"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Shifu, Po'nun yemek için her şeyi yapabildiğini fark ediyor ve onu yemekle eğitiyor.",
+   "bas": "EĞİTİM",
+   "fx": "isik",
+   "img": [
+    "a panda doing kung fu moves to catch a dumpling with chopsticks",
+    "a training fight on a mountain peak, misty"
+   ]
+  },
+  {
+   "txt": "Ejderha parşömenini açıyorlar ve içinde hiçbir şey yazmadığını görüyorlar.",
+   "bas": "BOŞ PARŞÖMEN",
+   "fx": "isik",
+   "img": [
+    "a panda opening a golden scroll that reflects his own face",
+    "a scroll shining like a mirror"
+   ]
+  },
+  {
+   "txt": "Babası ona sırrını söylüyor: Özel bir malzeme yok. Özel olan, ona inanmak.",
+   "bas": "SIR",
+   "fx": "isik",
+   "img": [
+    "a goose father telling a secret to a panda in a noodle shop",
+    "a big bowl of noodle soup steaming"
+   ]
+  },
+  {
+   "txt": "Po, Tai Lung'la savaşıyor ve kendi tarzıyla onu yeniyor.",
+   "bas": "SAVAŞ",
+   "fx": "toz",
+   "img": [
+    "a panda fighting a snow leopard in a village square, dust",
+    "a golden shockwave blast over a village"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Vadi kurtuluyor. Herkes artık tombul pandanın gerçek ejderha savaşçısı olduğunu biliyor.",
+   "bas": "KAHRAMAN",
+   "fx": "isik",
+   "img": [
+    "villagers bowing to a panda hero at sunset",
+    "a panda and his master eating dumplings together"
+   ]
+  },
+  {
+   "txt": "Sence başarının sırrı kendine inanmak mı? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a peach tree on a mountain with petals blowing"
+   ],
+   "cta": 1
+  }
+ ]
+}

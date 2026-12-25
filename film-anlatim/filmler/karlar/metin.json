@@ -1,0 +1,115 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "KARLAR ÜLKESİ",
+  "yil": "2013",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Müzikal",
+ "soru": "Sence gerçek sevgi nedir?",
+ "satirlar": [
+  {
+   "txt": "Dokunduğu her şeyi dondurabiliyordu. Bu güç, bir krallığı sonsuz kışa gömdü.",
+   "bas": "BUZ GÜCÜ",
+   "fx": "kar",
+   "img": [
+    "a young queen with ice magic swirling from her hands, glowing snowflakes",
+    "a fjord kingdom frozen in eternal winter, ice everywhere"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "İki kız kardeş, Elsa ve Anna, çocukken birlikte kardan adam yapıyor.",
+   "bas": "KARDEŞLER",
+   "fx": "kar",
+   "img": [
+    "two little princess sisters playing in a snowy castle ballroom",
+    "a cute snowman made of magic snow, laughing kids"
+   ]
+  },
+  {
+   "txt": "Bir kaza sonucu Elsa'nın büyüsü Anna'yı yaralıyor. Elsa yıllarca kapısını kapatıyor.",
+   "bas": "KAPALI KAPI",
+   "fx": "kar",
+   "img": [
+    "a little girl knocking on a closed white door in a castle corridor",
+    "a lonely girl in a room with frost spreading on the walls"
+   ]
+  },
+  {
+   "txt": "Taç giyme gününde sır ortaya çıkıyor. Elsa korkuyla dağlara kaçıyor.",
+   "bas": "KAÇIŞ",
+   "fx": "kar",
+   "img": [
+    "a frightened queen shooting ice by accident in a crowded ballroom",
+    "a queen running across a frozen fjord at night"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Dağın tepesinde buzdan bir saray yapıyor ve ilk kez özgür hissediyor.",
+   "bas": "ÖZGÜR",
+   "fx": "kar",
+   "img": [
+    "a magnificent ice palace on a mountain peak glowing blue",
+    "a queen in a sparkling ice dress spinning happily"
+   ]
+  },
+  {
+   "txt": "Anna, buz satıcısı Kristoff, ren geyiği Sven ve konuşan kardan adam Olaf ile ablasını aramaya çıkıyor.",
+   "bas": "YOLCULUK",
+   "fx": "kar",
+   "img": [
+    "a young woman, a mountain man and a reindeer traveling through snowy forest",
+    "a cheerful snowman with a carrot nose in a snowy meadow"
+   ]
+  },
+  {
+   "txt": "Ama Elsa geri dönmüyor. Büyüsü bu kez Anna'nın kalbini donduruyor.",
+   "bas": "DONAN KALP",
+   "fx": "kar",
+   "img": [
+    "a young woman with a streak of white hair clutching her chest in an ice palace",
+    "a giant snow monster chasing people down a mountain"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Sadece gerçek bir sevgi hareketi Anna'yı kurtarabilir. Prens Hans ise ihanet ediyor.",
+   "bas": "İHANET",
+   "fx": "kar",
+   "img": [
+    "a prince leaving a freezing princess alone by a dying fireplace",
+    "a blizzard storm over a frozen fjord"
+   ]
+  },
+  {
+   "txt": "Son anda Anna kendini Elsa'yı korumak için siper ediyor ve buza dönüşüyor.",
+   "bas": "FEDAKÂRLIK",
+   "fx": "kar",
+   "img": [
+    "a princess turning into an ice statue protecting her sister from a sword",
+    "a queen crying hugging a frozen statue of her sister"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Kardeş sevgisi buzu eritiyor. Elsa gücünü kontrol etmeyi öğreniyor, yaz geri dönüyor.",
+   "bas": "SEVGİ",
+   "fx": "isik",
+   "img": [
+    "ice melting into sparkles, a frozen kingdom thawing in sunshine",
+    "two sisters ice skating together in a castle courtyard"
+   ]
+  },
+  {
+   "txt": "Sence gerçek sevgi bir aşk mı, yoksa aile bağı mı? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "kar",
+   "img": [
+    "a glowing ice snowflake over a sunny fjord"
+   ],
+   "cta": 1
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "COCO",
+  "yil": "2017",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Müzikal",
+ "soru": "Sence bizi gerçekten ne zaman unuturlar?",
+ "satirlar": [
+  {
+   "txt": "Ölüler diyarına girdi. Gün doğmadan dönemezse sonsuza kadar orada kalacaktı.",
+   "bas": "ÖLÜLER DİYARI",
+   "fx": "isik",
+   "img": [
+    "a glowing colorful city of the dead with bridges of orange marigold petals",
+    "a boy on a bridge of orange petals at night"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Miguel müzisyen olmak istiyor. Ama ailesinde müzik yıllardır yasak.",
+   "bas": "YASAK",
+   "fx": "toz",
+   "img": [
+    "a mexican boy playing a guitar secretly in an attic",
+    "a shoemaker family workshop in a colorful mexican town"
+   ]
+  },
+  {
+   "txt": "Ölüler Günü'nde, ünlü bir şarkıcının mezarındaki gitara dokununca görünmez oluyor.",
+   "bas": "GİTAR",
+   "fx": "isik",
+   "img": [
+    "a boy touching a white guitar in a candle-lit mausoleum, marigold petals swirling",
+    "a cemetery full of candles and marigolds at night"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Kendini ölmüş akrabalarının arasında buluyor: Rengârenk iskeletlerden oluşan bir dünya.",
+   "bas": "AKRABALAR",
+   "fx": "isik",
+   "img": [
+    "friendly colorful skeleton family members with flowers, surprised",
+    "a glowing city of skeletons with towers and lights"
+   ]
+  },
+  {
+   "txt": "Geri dönmek için bir akrabasının onayı gerek. Ama onay şartlı: Müziği bırakacaksın.",
+   "bas": "ŞART",
+   "fx": "toz",
+   "img": [
+    "a skeleton grandmother with a stern face holding a marigold petal",
+    "a boy running away through glowing streets"
+   ]
+  },
+  {
+   "txt": "Miguel, dolandırıcı ama sevimli iskelet Héctor ile büyük ustayı aramaya başlıyor.",
+   "bas": "HÉCTOR",
+   "fx": "isik",
+   "img": [
+    "a skinny funny skeleton with a straw hat and a boy, adventure",
+    "a music competition stage glowing with lights"
+   ]
+  },
+  {
+   "txt": "Büyük usta ise korkunç bir sırrı saklıyor: Şöhretini Héctor'u zehirleyerek çalmış.",
+   "bas": "SIR",
+   "fx": "toz",
+   "img": [
+    "a famous skeleton singer in a white suit in a grand mansion, menacing",
+    "an old memory of a poisoned drink, sepia"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Héctor aslında Miguel'in büyük büyükbabası. Ve yaşayanlar onu unuttuğu için yok olmak üzere.",
+   "bas": "UNUTULMAK",
+   "fx": "kar",
+   "img": [
+    "a skeleton fading into golden dust, a boy crying",
+    "an old torn family photo with a missing face"
+   ]
+  },
+  {
+   "txt": "Miguel son anda eve dönüyor ve yaşlı Coco ninesine babasının şarkısını söylüyor.",
+   "bas": "ŞARKI",
+   "fx": "isik",
+   "img": [
+    "a boy singing with a guitar to a very old grandmother in a chair",
+    "an old woman smiling with tears, remembering"
+   ]
+  },
+  {
+   "txt": "Coco babasını hatırlıyor. Aile müziği yeniden kucaklıyor.",
+   "bas": "HATIRLA",
+   "fx": "isik",
+   "img": [
+    "a family altar with photos and marigolds, candles",
+    "a happy family playing music in a courtyard at night"
+   ]
+  },
+  {
+   "txt": "Sence sevdiklerimizi hatırladıkça yaşarlar mı? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a guitar on a family altar with marigolds and candles"
+   ],
+   "cta": 1
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "RATATUY",
+  "yil": "2007",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Komedi",
+ "soru": "Sence herkes aşçı olabilir mi?",
+ "satirlar": [
+  {
+   "txt": "Paris'in en ünlü restoranında gizli bir şef vardı. Ve o bir fareydi.",
+   "bas": "GİZLİ ŞEF",
+   "fx": "isik",
+   "img": [
+    "a little rat chef in a famous paris restaurant kitchen at night",
+    "paris rooftops and the eiffel tower at night"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Remy, harika bir koku ve tat duygusuna sahip bir fare. Hayali aşçı olmak.",
+   "bas": "REMY",
+   "fx": "toz",
+   "img": [
+    "a small rat sniffing herbs in a countryside kitchen",
+    "a rat reading a cookbook by a window"
+   ]
+  },
+  {
+   "txt": "Bir kaza sonucu ailesinden ayrılıyor ve kanalizasyondan Paris'e çıkıyor.",
+   "bas": "PARİS",
+   "fx": "damla",
+   "img": [
+    "a rat floating on a cookbook through a sewer stream",
+    "a rat on a paris rooftop seeing the city lights"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Restoranda beceriksiz bir çırak, Linguini, yanlışlıkla çorbayı bozuyor. Remy onu düzeltiyor.",
+   "bas": "ÇORBA",
+   "fx": "toz",
+   "img": [
+    "a busy restaurant kitchen, a rat secretly adding spices to a soup",
+    "a clumsy young cook in a white hat panicking"
+   ]
+  },
+  {
+   "txt": "Çorba olay oluyor. Remy, Linguini'nin şapkasının altına saklanıp saçını çekerek onu yönetiyor.",
+   "bas": "ŞAPKA",
+   "fx": "isik",
+   "img": [
+    "a rat hiding under a chef hat controlling a young cook",
+    "a young chef cooking perfectly with a hidden rat"
+   ]
+  },
+  {
+   "txt": "Restoran yeniden ünleniyor. Ama kıskanç baş aşçı bir şeylerden şüpheleniyor.",
+   "bas": "ŞÜPHE",
+   "fx": "toz",
+   "img": [
+    "a short angry head chef spying in a kitchen",
+    "a crowded elegant restaurant dining room"
+   ]
+  },
+  {
+   "txt": "Ve korkunç yemek eleştirmeni Ego restorana geleceğini duyuruyor.",
+   "bas": "EGO",
+   "fx": "kar",
+   "img": [
+    "a tall gloomy food critic in a dark office shaped like a coffin",
+    "a restaurant kitchen in panic"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Gerçek ortaya çıkıyor ve bütün aşçılar Linguini'yi terk ediyor.",
+   "bas": "YALNIZ",
+   "fx": "damla",
+   "img": [
+    "an empty restaurant kitchen, a sad cook alone",
+    "rain on a paris restaurant window"
+   ]
+  },
+  {
+   "txt": "Remy'nin ailesi yardıma geliyor. Remy, eleştirmene basit bir köylü yemeği hazırlıyor: Ratatuy.",
+   "bas": "RATATUY",
+   "fx": "isik",
+   "img": [
+    "hundreds of rats cooking together in a kitchen, teamwork",
+    "a beautiful plate of ratatouille vegetables layered in a spiral"
+   ]
+  },
+  {
+   "txt": "Ego ilk lokmada çocukluğuna dönüyor ve hayatının en güzel yazısını yazıyor.",
+   "bas": "TAT",
+   "fx": "isik",
+   "img": [
+    "a stern critic tasting food and remembering his childhood kitchen",
+    "a small cozy bistro full of happy people at night"
+   ]
+  },
+  {
+   "txt": "Sence büyük şefler her yerden çıkabilir mi? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a small chef hat on a wooden kitchen table"
+   ],
+   "cta": 1
+  }
+ ]
+}
