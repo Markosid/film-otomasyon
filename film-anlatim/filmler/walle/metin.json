@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "WALL-E",
+  "yil": "2008",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Bilim kurgu",
+ "soru": "Sence dünyayı biz de terk etmek zorunda kalır mıyız?",
+ "satirlar": [
+  {
+   "txt": "Yedi yüz yıl boyunca dünyada tek başına çöp topladı. Sonra gökten biri indi.",
+   "bas": "YALNIZ ROBOT",
+   "fx": "toz",
+   "img": [
+    "a small rusty box-shaped robot alone among towers of garbage, dusty orange sky",
+    "a sleek white egg-shaped robot descending from a spaceship"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "İnsanlar çöple dolan dünyayı terk etmiş. Geride sadece küçük temizlik robotu WALL-E kalmış.",
+   "bas": "ÇÖP DÜNYA",
+   "fx": "toz",
+   "img": [
+    "a ruined city buried in skyscrapers made of trash",
+    "a little robot compacting trash into cubes, a cockroach friend"
+   ]
+  },
+  {
+   "txt": "Gün boyu çalışıyor, akşamları bulduğu ilginç eşyaları biriktirip eski bir müzikal izliyor.",
+   "bas": "HAZİNELER",
+   "fx": "isik",
+   "img": [
+    "a robot's cozy home full of collected trinkets and lights",
+    "a robot watching an old musical on a small screen, holding hands with itself"
+   ]
+  },
+  {
+   "txt": "Bir gün EVE adında parlak bir robot geliyor. WALL-E ona âşık oluyor.",
+   "bas": "EVE",
+   "fx": "isik",
+   "img": [
+    "a white flying robot scanning the desert, a small robot hiding",
+    "two robots watching city lights together at night"
+   ]
+  },
+  {
+   "txt": "WALL-E ona bulduğu küçük yeşil bir filizi veriyor. EVE filizi alıp kapanıyor.",
+   "bas": "FİLİZ",
+   "fx": "isik",
+   "img": [
+    "a tiny green plant sprout in an old boot",
+    "a white robot closing up with a glowing plant symbol"
+   ]
+  },
+  {
+   "txt": "Bir uzay gemisi EVE'i almaya geliyor. WALL-E gemiye tutunup peşinden uzaya gidiyor.",
+   "bas": "UZAY",
+   "fx": "isik",
+   "img": [
+    "a small robot clinging to a rocket launching into space",
+    "a giant luxury spaceship cruising among stars"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Gemideki insanlar yüzyıllardır yürümemiş. Uçan koltuklarda ekranlara bakarak yaşıyorlar.",
+   "bas": "İNSANLAR",
+   "fx": "isik",
+   "img": [
+    "chubby people on floating chairs staring at screens in a giant mall spaceship",
+    "a spaceship captain bored in front of control panels"
+   ]
+  },
+  {
+   "txt": "Geminin otomatik pilotu dünyaya dönüşü engellemek için filizi yok etmeye çalışıyor.",
+   "bas": "OTOPİLOT",
+   "fx": "kar",
+   "img": [
+    "a menacing red-eyed steering wheel robot on a ship bridge",
+    "robots chasing a little robot through spaceship corridors"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "WALL-E ezilme pahasına yolu açık tutuyor. Kaptan ilk kez ayağa kalkıyor.",
+   "bas": "AYAĞA KALK",
+   "fx": "isik",
+   "img": [
+    "a captain standing up for the first time, shaky legs",
+    "a small damaged robot holding open a machine gate"
+   ]
+  },
+  {
+   "txt": "Gemi dünyaya dönüyor. EVE, WALL-E'yi onarıyor ve ikisi el ele tutuşuyor. Toprakta yeni bitkiler filizleniyor.",
+   "bas": "YENİ BAŞLANGIÇ",
+   "fx": "isik",
+   "img": [
+    "two robots holding hands under a starry sky",
+    "green plants growing in a cleaned city, people planting"
+   ]
+  },
+  {
+   "txt": "Sence dünyayı korumak için ne yapmalıyız? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a small green plant growing from soil in sunlight"
+   ],
+   "cta": 1
+  }
+ ]
+}

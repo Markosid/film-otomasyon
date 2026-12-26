@@ -1,0 +1,115 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "İNANILMAZ AİLE",
+  "yil": "2004",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Aksiyon",
+ "soru": "Senin süper gücün ne olsun isterdin?",
+ "satirlar": [
+  {
+   "txt": "Süper güçleri yasaklandı. Normal bir aile gibi yaşamak zorundaydılar. Ama dünya onlara ihtiyaç duydu.",
+   "bas": "SÜPER AİLE",
+   "fx": "isik",
+   "img": [
+    "a superhero family in red suits posing on a city rooftop",
+    "a city skyline with a giant robot attacking"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Bay İnanılmaz bir zamanlar şehrin en büyük kahramanıydı. Ama süper kahramanlık yasaklandı.",
+   "bas": "YASAK",
+   "fx": "toz",
+   "img": [
+    "a muscular superhero saving people from a burning building",
+    "newspaper headlines and protests against superheroes"
+   ]
+  },
+  {
+   "txt": "Şimdi sıkıcı bir sigorta şirketinde çalışıyor. Ailesi de güçlerini saklıyor.",
+   "bas": "SIRADAN HAYAT",
+   "fx": "toz",
+   "img": [
+    "a huge man squeezed into a tiny office cubicle, bored",
+    "a family at a dinner table with a stretchy mom, fast boy and shy girl"
+   ]
+  },
+  {
+   "txt": "Gizemli bir kadından gizli bir görev teklifi geliyor. Bay İnanılmaz gizlice kabul ediyor.",
+   "bas": "GİZLİ GÖREV",
+   "fx": "isik",
+   "img": [
+    "a mysterious message on a tablet in a dark room",
+    "a tropical volcano island at night"
+   ]
+  },
+  {
+   "txt": "Ama bu bir tuzak. Kendini süper kahramanları yok etmek isteyen Sendrom'un adasında buluyor.",
+   "bas": "TUZAK",
+   "fx": "kar",
+   "img": [
+    "a hero trapped in glowing energy restraints in a lab",
+    "a villain with a tall orange hair in a high-tech lair"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Elastigirl kocasını kurtarmak için yola çıkıyor. Çocuklar da gizlice uçağa biniyor.",
+   "bas": "AİLE",
+   "fx": "isik",
+   "img": [
+    "a stretchy superhero mom flying a jet over the ocean",
+    "two kids hiding in a plane"
+   ]
+  },
+  {
+   "txt": "Uçakları vuruluyor. Anne paraşüt, kız kalkan, oğlan süper hız oluyor.",
+   "bas": "GÜÇLER",
+   "fx": "damla",
+   "img": [
+    "a mother stretching into a parachute holding her kids above the ocean",
+    "a boy running so fast on water that he skims across"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Aile adada birlikte savaşıyor. Ama Sendrom dev bir robotu şehre salıyor.",
+   "bas": "ROBOT",
+   "fx": "toz",
+   "img": [
+    "a giant black spider robot destroying a city",
+    "a superhero family running through a jungle"
+   ]
+  },
+  {
+   "txt": "Ailece robotu yeniyorlar. Bebek Jak-Jak'ın da gizli güçleri ortaya çıkıyor.",
+   "bas": "ZAFER",
+   "fx": "isik",
+   "img": [
+    "a family of heroes defeating a giant robot together",
+    "a baby bursting into flames and turning into a little monster, villain shocked"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Halk süper kahramanları yeniden seviyor. Aile artık birlikte kahraman.",
+   "bas": "BİRLİKTE",
+   "fx": "isik",
+   "img": [
+    "a superhero family standing together in front of a cheering crowd",
+    "a family in masks ready for action, sunset"
+   ]
+  },
+  {
+   "txt": "Senin süper gücün ne olurdu? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a red superhero mask on a table"
+   ],
+   "cta": 1
+  }
+ ]
+}
