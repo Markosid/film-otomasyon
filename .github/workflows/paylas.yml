@@ -61,7 +61,7 @@ jobs:
             s=$(python3 paylas.py takvim.json --bekle); echo "sıradaki için bekleme: $s sn"
             [ "$s" -lt 0 ] && break
             # GitHub zamanlayıcısı güvenilmez: iş süresi (6 sa) dolmadan kendini yeniden başlat, günün kalanını o yapsın
-            if [ $((SECONDS + s)) -gt 18000 ]; then gh api -X POST repos/${{ github.repository }}/actions/workflows/paylas.yml/dispatches -f ref=main -F 'inputs[deneme]=false' && echo "devam için yeni çalışma başlatıldı"; break; fi
+            if [ $((SECONDS + s)) -gt 18000 ]; then [ "$s" -lt 17000 ] && gh api -X POST repos/${{ github.repository }}/actions/workflows/paylas.yml/dispatches -f ref=main -F 'inputs[deneme]=false' && echo "devam için yeni çalışma başlatıldı"; break; fi
             sleep "$s"; git pull -q --rebase origin main
           done
       - name: Deneme videosunu indirilebilir yap
