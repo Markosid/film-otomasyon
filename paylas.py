@@ -161,7 +161,7 @@ def siradaki(takvim, simdi=None):
     if elle:
         bekleyen = [i for i, k in enumerate(takvim) if k["tarih"] == bugun and not k["paylasildi"]]
         return bekleyen[0] if bekleyen else None
-    bekleyen = [i for i, k in enumerate(takvim) if k["tarih"] <= bugun and not k["paylasildi"]]
+    bekleyen = [i for i, k in enumerate(takvim) if not k["paylasildi"]]  # saf kuyruk: tarih sadece sıralama içindir
     if not bekleyen:
         return None
     sabah = simdi.replace(hour=6, minute=0, second=0, microsecond=0).isoformat(timespec="minutes")
