@@ -1,0 +1,115 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "EJDERHANI NASIL EĞİTİRSİN",
+  "yil": "2010",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Macera",
+ "soru": "Sen olsan bir ejderhan olmasını ister miydin?",
+ "satirlar": [
+  {
+   "txt": "Köyünde herkes ejderha avlıyordu. O ise bir ejderhayla dost oldu.",
+   "bas": "DOST",
+   "fx": "isik",
+   "img": [
+    "a skinny viking boy touching the nose of a black dragon, magical light",
+    "viking village on a rocky island under attack by dragons at night"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Hıçkıdık, güçlü Vikinglerin köyünde zayıf ve sakar bir çocuk. Babası ise köyün reisi.",
+   "bas": "HIÇKIDIK",
+   "fx": "toz",
+   "img": [
+    "a skinny boy in a blacksmith workshop inventing machines",
+    "a huge bearded viking chief frowning"
+   ]
+  },
+  {
+   "txt": "Bir gece icat ettiği makineyle efsanevi Gece Hiddeti ejderhasını düşürüyor.",
+   "bas": "GECE HİDDETİ",
+   "fx": "kar",
+   "img": [
+    "a bola net flying into the night sky hitting a black dragon",
+    "a black dragon falling into a forest, sparks"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Ama onu öldüremiyor. Ejderhanın da korktuğunu görüyor ve serbest bırakıyor.",
+   "bas": "MERHAMET",
+   "fx": "toz",
+   "img": [
+    "a boy with a knife hesitating over a tied dragon in a forest",
+    "a dragon and a boy looking into each other's eyes"
+   ]
+  },
+  {
+   "txt": "Yaralı kuyruğu yüzünden uçamayan ejderhaya Dişsiz adını veriyor ve yapay bir kuyruk yapıyor.",
+   "bas": "DİŞSİZ",
+   "fx": "isik",
+   "img": [
+    "a boy feeding fish to a black dragon in a hidden cove",
+    "a boy attaching a leather tail fin to a dragon"
+   ]
+  },
+  {
+   "txt": "Birlikte uçmayı öğreniyorlar. Hıçkıdık ejderhaların aslında kötü olmadığını keşfediyor.",
+   "bas": "UÇUŞ",
+   "fx": "isik",
+   "img": [
+    "a boy riding a black dragon above clouds at sunset",
+    "dragons playing peacefully in a forest"
+   ]
+  },
+  {
+   "txt": "Ejderha eğitiminde öğrendiklerini kullanınca köyün yıldızı oluyor.",
+   "bas": "EĞİTİM",
+   "fx": "toz",
+   "img": [
+    "a boy calming a fierce dragon in an arena, crowd amazed",
+    "young vikings in training with shields"
+   ]
+  },
+  {
+   "txt": "Ama babası gerçeği öğreniyor ve Dişsiz'i yakalayıp ejderha yuvasına götürüyor.",
+   "bas": "İHANET",
+   "fx": "kar",
+   "img": [
+    "vikings capturing a black dragon in chains on a ship",
+    "a fleet of viking ships sailing into fog"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Yuvada dev bir ejderha kraliçe var. Hıçkıdık ve arkadaşları ejderhalara binip savaşa koşuyor.",
+   "bas": "DEV EJDERHA",
+   "fx": "toz",
+   "img": [
+    "a gigantic monster dragon rising from a volcano",
+    "teenagers riding dragons into battle through smoke"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Dişsiz ile birlikte devi yeniyorlar. Hıçkıdık bir bacağını kaybediyor ama köy ejderhalarla barışıyor.",
+   "bas": "BARIŞ",
+   "fx": "isik",
+   "img": [
+    "a black dragon carrying a boy out of fire",
+    "a viking village with dragons living peacefully with people"
+   ]
+  },
+  {
+   "txt": "Sen olsan hangi ejderhaya binmek isterdin? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a black dragon silhouette flying over a sunset sea"
+   ],
+   "cta": 1
+  }
+ ]
+}

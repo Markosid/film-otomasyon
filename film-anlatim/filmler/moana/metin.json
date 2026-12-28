@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "MOANA",
+  "yil": "2016",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Macera",
+ "soru": "Sen olsan okyanusa açılır mıydın?",
+ "satirlar": [
+  {
+   "txt": "Okyanus onu seçti. Adasını kurtarmak için tek başına uçsuz bucaksız denize açıldı.",
+   "bas": "SEÇİLMİŞ",
+   "fx": "damla",
+   "img": [
+    "a polynesian girl on a small canoe in a huge ocean, waves glowing",
+    "the ocean forming a wave hand reaching toward a girl"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Moana, bir ada şefinin kızı. Ama kalbi hep resiflerin ötesindeki denizde.",
+   "bas": "ADA",
+   "fx": "isik",
+   "img": [
+    "a lush tropical island village with palm trees",
+    "a girl looking at the horizon from a beach"
+   ]
+  },
+  {
+   "txt": "Adada bitkiler kuruyor, balıklar kayboluyor. Büyük bir lanet yayılıyor.",
+   "bas": "LANET",
+   "fx": "toz",
+   "img": [
+    "coconuts turning black, dying plants on an island",
+    "empty fishing nets on a beach"
+   ]
+  },
+  {
+   "txt": "Ninesi sırrı anlatıyor: Atalar denizcidir. Ve yarı tanrı Maui, tanrıçanın kalbini çalmıştır.",
+   "bas": "KALP",
+   "fx": "isik",
+   "img": [
+    "an old grandmother with tattoos telling stories at night by fire",
+    "a glowing green stone heart spiral"
+   ]
+  },
+  {
+   "txt": "Moana kalbi geri götürmek için bir kanoya binip denize açılıyor.",
+   "bas": "YOLCULUK",
+   "fx": "damla",
+   "img": [
+    "a girl sailing a canoe through a storm",
+    "a small canoe under a sky full of stars"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Kibirli ama komik yarı tanrı Maui'yi buluyor. Maui önce yardım etmek istemiyor.",
+   "bas": "MAUİ",
+   "fx": "isik",
+   "img": [
+    "a giant tattooed demigod with a magic hook on a desert island",
+    "a girl and a demigod arguing on a beach"
+   ]
+  },
+  {
+   "txt": "Hindistancevizi korsanları, dev bir yengeç ve canavarlar diyarı. Her adım tehlike.",
+   "bas": "TEHLİKE",
+   "fx": "toz",
+   "img": [
+    "tiny coconut pirates on boats attacking",
+    "a giant glittering crab in an underwater cave"
+   ]
+  },
+  {
+   "txt": "Lav iblisi Te Ka karşısında yenilince Maui gidiyor. Moana yalnız kalıyor.",
+   "bas": "TE KA",
+   "fx": "toz",
+   "img": [
+    "a giant lava demon rising from the sea, fire",
+    "a girl crying alone on a canoe at night"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Ninesinin ruhu ona kim olduğunu hatırlatıyor. Moana tek başına devam ediyor.",
+   "bas": "BEN MOANA'YIM",
+   "fx": "isik",
+   "img": [
+    "a glowing manta ray spirit swimming under a canoe",
+    "a girl standing tall on a canoe at sunrise, determined"
+   ]
+  },
+  {
+   "txt": "Te Ka'nın aslında kalbi çalınan tanrıça olduğunu anlıyor. Kalbi geri verince adalar yeşeriyor.",
+   "bas": "YEŞİL ADA",
+   "fx": "isik",
+   "img": [
+    "a girl placing a glowing stone on a lava creature's chest",
+    "an island blooming green with flowers, a goddess of nature"
+   ]
+  },
+  {
+   "txt": "Sen olsan okyanusa açılır mıydın? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "damla",
+   "img": [
+    "a canoe sail at sunset on a calm ocean"
+   ],
+   "cta": 1
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "ZOOTROPOLİS",
+  "yil": "2016",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Macera",
+ "soru": "Sence önyargılar nasıl yıkılır?",
+ "satirlar": [
+  {
+   "txt": "Herkes onun polis olamayacağını söyledi. Çünkü o küçük bir tavşandı.",
+   "bas": "TAVŞAN POLİS",
+   "fx": "isik",
+   "img": [
+    "a small bunny in a police uniform standing proudly in front of a huge animal city",
+    "a modern city with districts of ice, desert and rainforest"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Judy Hops, köyünden kalkıp hayvanların birlikte yaşadığı dev şehre geliyor.",
+   "bas": "BÜYÜK ŞEHİR",
+   "fx": "isik",
+   "img": [
+    "a bunny on a train looking at a giant city skyline",
+    "a busy city street with animals of all sizes"
+   ]
+  },
+  {
+   "txt": "Ama polis şefi ona sadece park cezası kesme görevi veriyor.",
+   "bas": "CEZA",
+   "fx": "toz",
+   "img": [
+    "a big buffalo police chief giving a small bunny a parking ticket job",
+    "a bunny writing parking tickets quickly"
+   ]
+  },
+  {
+   "txt": "Bir gün kurnaz bir tilki, Nick, onu kandırıyor. Ama aynı tilki şehrin sırlarını da biliyor.",
+   "bas": "NICK",
+   "fx": "toz",
+   "img": [
+    "a sly fox in a hawaiian shirt with a smirk",
+    "a fox and a bunny arguing on a sidewalk"
+   ]
+  },
+  {
+   "txt": "Şehirde hayvanlar kayboluyor. Judy, 48 saatte bulamazsa işinden olacak.",
+   "bas": "48 SAAT",
+   "fx": "kar",
+   "img": [
+    "a missing animal poster on a police board",
+    "a clock showing 48 hours, a determined bunny"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Judy ve Nick isteksizce ortak oluyor ve izleri takip ediyor.",
+   "bas": "ORTAKLIK",
+   "fx": "isik",
+   "img": [
+    "a bunny and a fox in a car chase through a rainforest district",
+    "a fox and bunny sneaking through a secret lab"
+   ]
+  },
+  {
+   "txt": "Kaybolan hayvanlar vahşileşmiş. Biri onları gizli bir zehirle yırtıcıya çeviriyor.",
+   "bas": "ZEHİR",
+   "fx": "kar",
+   "img": [
+    "wild animals in cages in a dark hidden facility",
+    "a jaguar going wild in the rain, glowing eyes"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Judy bir basın toplantısında önyargılı konuşuyor ve Nick'in kalbini kırıyor.",
+   "bas": "ÖNYARGI",
+   "fx": "damla",
+   "img": [
+    "a bunny at a press conference with microphones",
+    "a sad fox walking away in the rain"
+   ]
+  },
+  {
+   "txt": "Judy özür diliyor. Birlikte asıl kötüyü buluyorlar: Masum görünen küçük bir koyun.",
+   "bas": "ASIL KÖTÜ",
+   "fx": "toz",
+   "img": [
+    "a fox and bunny making up under a bridge",
+    "a small sheep with a sinister smile holding a dart gun"
+   ]
+  },
+  {
+   "txt": "Komplo çözülüyor. Nick polis oluyor ve iki ortak şehrin en iyi ekibi oluyor.",
+   "bas": "EKİP",
+   "fx": "isik",
+   "img": [
+    "a fox and a bunny in police uniforms in a police car, smiling",
+    "a city celebrating with a concert"
+   ]
+  },
+  {
+   "txt": "Sence önyargılarımızı nasıl yeneriz? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a police badge on a city street at sunset"
+   ],
+   "cta": 1
+  }
+ ]
+}

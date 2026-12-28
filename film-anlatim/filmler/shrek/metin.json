@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "SHREK",
+  "yil": "2001",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Komedi",
+ "soru": "Sence gerçek güzellik nerede?",
+ "satirlar": [
+  {
+   "txt": "Herkes ondan korkuyordu. Ama prensesi kurtaran o oldu.",
+   "bas": "DEV",
+   "fx": "toz",
+   "img": [
+    "a big green ogre standing in a swamp at sunrise, grumpy",
+    "a castle tower guarded by a dragon, stormy sky"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Shrek, bataklığında yalnız yaşamayı seven, yeşil ve huysuz bir dev.",
+   "bas": "BATAKLIK",
+   "fx": "toz",
+   "img": [
+    "a cozy swamp house made from a tree stump, mud and fireflies",
+    "a green ogre taking a mud bath happily"
+   ]
+  },
+  {
+   "txt": "Bir gün Lord Farquaad bütün masal yaratıklarını onun bataklığına sürgün ediyor.",
+   "bas": "İSTİLA",
+   "fx": "toz",
+   "img": [
+    "fairy tale creatures crowding a swamp, three little pigs and a wolf",
+    "a tiny arrogant lord on a big castle balcony"
+   ]
+  },
+  {
+   "txt": "Bataklığını geri almak için bir anlaşma yapıyor: Prenses Fiona'yı kurtaracak.",
+   "bas": "ANLAŞMA",
+   "fx": "isik",
+   "img": [
+    "an ogre and a talking donkey walking on a country road",
+    "a tournament arena, an ogre fighting knights"
+   ]
+  },
+  {
+   "txt": "Yanında hiç susmayan konuşkan bir eşek var. Bir de ejderhanın koruduğu bir kule.",
+   "bas": "EJDERHA",
+   "fx": "kar",
+   "img": [
+    "a huge pink dragon breathing fire in a lava castle",
+    "an ogre and a donkey crossing a rickety bridge over lava"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Fiona'yı kurtarıyor. Ama prenses, kurtarıcısının bir dev olduğunu görünce şaşırıyor.",
+   "bas": "PRENSES",
+   "fx": "isik",
+   "img": [
+    "a princess in a green dress surprised in a tower room",
+    "an ogre carrying a princess out of a castle"
+   ]
+  },
+  {
+   "txt": "Yolda ikisi birbirine yakınlaşıyor. Ama Fiona'nın bir sırrı var: Gün batınca değişiyor.",
+   "bas": "SIR",
+   "fx": "isik",
+   "img": [
+    "an ogre and a princess laughing at a campfire at sunset",
+    "a mysterious silhouette in a windmill at night"
+   ]
+  },
+  {
+   "txt": "Yanlış anlaşılma yüzünden Shrek kalbi kırık halde bataklığına dönüyor.",
+   "bas": "KIRIK KALP",
+   "fx": "damla",
+   "img": [
+    "a sad ogre alone in a swamp in the rain",
+    "a talking donkey trying to cheer up an ogre"
+   ]
+  },
+  {
+   "txt": "Düğünün ortasına dalıyor ve Fiona'ya duygularını itiraf ediyor.",
+   "bas": "DÜĞÜN",
+   "fx": "isik",
+   "img": [
+    "an ogre bursting into a cathedral wedding",
+    "a dragon crashing through a cathedral window"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Lanet bozuluyor ve Fiona gerçek haline dönüşüyor: O da bir dev. Ve mutlu sonsuza dek.",
+   "bas": "MUTLU SON",
+   "fx": "isik",
+   "img": [
+    "two green ogres smiling at each other in magical light",
+    "an ogre wedding party in a swamp with fairy tale creatures dancing"
+   ]
+  },
+  {
+   "txt": "Sence güzellik dışarıda mı, içeride mi? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a swamp at sunset with fireflies"
+   ],
+   "cta": 1
+  }
+ ]
+}
