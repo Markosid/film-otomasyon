@@ -1,0 +1,115 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "MADAGASKAR",
+  "yil": "2005",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Komedi",
+ "soru": "Sen olsan hayvanat bahçesinde mi yaşardın, vahşi doğada mı?",
+ "satirlar": [
+  {
+   "txt": "Hayvanat bahçesinin yıldızlarıydı. Bir gün kendilerini vahşi bir adada buldular.",
+   "bas": "YILDIZLAR",
+   "fx": "isik",
+   "img": [
+    "a lion, zebra, hippo and giraffe on a tropical beach looking shocked",
+    "a busy city zoo at night"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Aslan Alex, New York hayvanat bahçesinin şovmeni. Zebra Marty ise vahşi doğayı merak ediyor.",
+   "bas": "NEW YORK",
+   "fx": "isik",
+   "img": [
+    "a lion performing on a rock for a cheering crowd",
+    "a zebra dreaming of the wild"
+   ]
+  },
+  {
+   "txt": "Marty doğum gününde kaçıyor. Dostları onu bulmak için peşine düşüyor.",
+   "bas": "KAÇIŞ",
+   "fx": "toz",
+   "img": [
+    "a zebra running through a city at night",
+    "zoo animals in a subway train"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Yakalanıyorlar ve gemiyle Afrika'ya gönderiliyorlar. Ama penguenler gemiyi ele geçiriyor.",
+   "bas": "PENGUENLER",
+   "fx": "damla",
+   "img": [
+    "four penguins taking over a cargo ship bridge",
+    "wooden crates falling into the ocean in a storm"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Sandıkları Madagaskar adasına vuruyor. Ne bekçi var, ne de hazır yemek.",
+   "bas": "ADA",
+   "fx": "isik",
+   "img": [
+    "crates washing up on a tropical beach",
+    "a lion, zebra, hippo and giraffe in a jungle, confused"
+   ]
+  },
+  {
+   "txt": "Adada çılgın parti yapan lemurlar ve kendini kral sanan bir lemur var.",
+   "bas": "LEMURLAR",
+   "fx": "isik",
+   "img": [
+    "dancing lemurs in a jungle party with lights",
+    "a lemur king with a leaf crown"
+   ]
+  },
+  {
+   "txt": "Ama Alex açlıktan doğasını hatırlıyor: Arkadaşlarını yemek olarak görmeye başlıyor.",
+   "bas": "AÇLIK",
+   "fx": "toz",
+   "img": [
+    "a hungry lion dreaming of steaks floating in the sky",
+    "a scared zebra running from a lion"
+   ]
+  },
+  {
+   "txt": "Alex arkadaşlarına zarar vermemek için kendini adanın vahşi tarafına sürgün ediyor.",
+   "bas": "SÜRGÜN",
+   "fx": "damla",
+   "img": [
+    "a lonely lion sitting in the rain on a cliff",
+    "a zebra crying on the beach"
+   ]
+  },
+  {
+   "txt": "Marty onu bulmaya gidiyor ve yırtıcılar saldırınca Alex dostlarını koruyor.",
+   "bas": "DOSTLUK",
+   "fx": "isik",
+   "img": [
+    "a lion roaring to protect friends from fossa predators",
+    "friends hugging on a beach"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Penguenler sushi getiriyor ve dostluk açlığı yeniyor. Eve dönmeye karar veriyorlar.",
+   "bas": "EVE DÖNÜŞ",
+   "fx": "isik",
+   "img": [
+    "a lion eating sushi happily with penguins",
+    "a ship sailing away from a tropical island at sunset"
+   ]
+  },
+  {
+   "txt": "Sen olsan hayvanat bahçesinde mi yaşardın, vahşi doğada mı? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a tropical beach at sunset with palm trees"
+   ],
+   "cta": 1
+  }
+ ]
+}

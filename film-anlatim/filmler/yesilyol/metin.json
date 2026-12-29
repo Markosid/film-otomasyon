@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "YEŞİL YOL",
+  "yil": "1999",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Dram / Fantastik",
+ "soru": "Sence John Coffey'i kurtarmak mümkün müydü?",
+ "satirlar": [
+  {
+   "txt": "İdam koridoruna dev bir adam geldi. Suçlu dediler. Ama elleri mucize yapıyordu.",
+   "bas": "MUCİZE",
+   "fx": "isik",
+   "img": [
+    "a gentle giant man in a prison cell with glowing light around his hands",
+    "a green painted prison corridor at night"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "1935. Paul, idam mahkûmlarının tutulduğu Yeşil Yol koğuşunun gardiyanı.",
+   "bas": "YEŞİL YOL",
+   "fx": "toz",
+   "img": [
+    "a 1930s prison guard walking down a green floored corridor",
+    "old prison cells with bars, warm lamp light"
+   ]
+  },
+  {
+   "txt": "Koğuşa iki küçük kızı öldürmekle suçlanan dev bir adam geliyor: John Coffey. Karanlıktan korkuyor.",
+   "bas": "JOHN COFFEY",
+   "fx": "toz",
+   "img": [
+    "a huge gentle man in chains looking scared",
+    "a giant man asking for a night light in a cell"
+   ]
+  },
+  {
+   "txt": "Bir gün Paul'un hastalığını eliyle iyileştiriyor. Paul gözlerine inanamıyor.",
+   "bas": "İYİLEŞTİRME",
+   "fx": "isik",
+   "img": [
+    "a giant prisoner touching a guard through bars, glowing light",
+    "tiny lights like fireflies coming from a man's mouth"
+   ]
+  },
+  {
+   "txt": "Koğuşta kimseye zararı olmayan minik bir fare var. Bir mahkûm onu eğitiyor.",
+   "bas": "FARE",
+   "fx": "isik",
+   "img": [
+    "a small mouse with a spool in a prison cell",
+    "a prisoner smiling at a trained mouse"
+   ]
+  },
+  {
+   "txt": "Ama kötü kalpli bir gardiyan fareyi eziyor. John fareyi yeniden hayata döndürüyor.",
+   "bas": "HAYAT",
+   "fx": "isik",
+   "img": [
+    "a cruel young guard laughing in a prison corridor",
+    "a mouse coming back to life in giant gentle hands"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Gardiyanlar gizlice John'u, hasta olan müdürün karısını iyileştirmesi için dışarı çıkarıyor.",
+   "bas": "GİZLİ GECE",
+   "fx": "kar",
+   "img": [
+    "a prison truck driving at night with a giant man inside",
+    "a giant man healing a sick woman in bed, glowing light"
+   ]
+  },
+  {
+   "txt": "John aldığı hastalığı kötü kalpli gardiyana aktarıyor ve gerçek katili ortaya çıkarıyor.",
+   "bas": "GERÇEK",
+   "fx": "toz",
+   "img": [
+    "a giant man grabbing a guard through bars, dark energy",
+    "a vision of the real criminal in a cornfield"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Paul, John'un masum olduğunu biliyor. Ama John kaçmak istemiyor: Dünyadaki acıdan yoruldum.",
+   "bas": "YORGUN",
+   "fx": "damla",
+   "img": [
+    "a guard crying in front of a prisoner's cell",
+    "a giant man watching a movie in a dark room with tears, angels dancing on screen"
+   ]
+  },
+  {
+   "txt": "Paul, ömrünün sonuna kadar bu adamı ve mucizesini unutamıyor.",
+   "bas": "HATIRA",
+   "fx": "isik",
+   "img": [
+    "a very old man walking in a nursing home garden",
+    "an old mouse in a box under warm light"
+   ]
+  },
+  {
+   "txt": "Sence John Coffey kaçmalı mıydı? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "an empty prison chair under a single lamp"
+   ],
+   "cta": 1
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "TERS YÜZ",
+  "yil": "2015",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Komedi",
+ "soru": "Sende en baskın duygu hangisi?",
+ "satirlar": [
+  {
+   "txt": "On bir yaşındaki bir kızın kafasının içinde beş duygu yaşıyordu. Ve bir gün her şey karıştı.",
+   "bas": "DUYGULAR",
+   "fx": "isik",
+   "img": [
+    "a colorful control room inside a girl's mind with five emotion characters",
+    "glowing memory orbs on shelves"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Riley'nin beyninde Neşe, Üzüntü, Korku, Öfke ve İğrenme bir kontrol panelini yönetiyor.",
+   "bas": "KONTROL",
+   "fx": "isik",
+   "img": [
+    "five colorful emotion creatures at a big control panel",
+    "a happy girl playing hockey"
+   ]
+  },
+  {
+   "txt": "Her anı renkli bir küre olarak saklanıyor. En önemlileri kişilik adalarını oluşturuyor.",
+   "bas": "ANILAR",
+   "fx": "isik",
+   "img": [
+    "floating islands of family, friendship and hockey inside a mind",
+    "golden glowing memory spheres rolling"
+   ]
+  },
+  {
+   "txt": "Ailesi yeni bir şehre taşınıyor. Riley için her şey yabancı ve gri.",
+   "bas": "TAŞINMA",
+   "fx": "damla",
+   "img": [
+    "a gray empty new house in a city, a sad girl",
+    "a girl crying in front of a new class"
+   ]
+  },
+  {
+   "txt": "Üzüntü bir anıya dokununca anı maviye dönüyor. Neşe paniğe kapılıyor.",
+   "bas": "MAVİ ANI",
+   "fx": "damla",
+   "img": [
+    "a golden memory turning blue, worried emotions",
+    "two emotions fighting over a memory sphere"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Bir kaza sonucu Neşe ve Üzüntü merkezden kopup uçsuz bucaksız anı labirentine düşüyor.",
+   "bas": "KAYIP",
+   "fx": "isik",
+   "img": [
+    "two emotions sucked through a tube into a giant maze of memory shelves",
+    "a huge labyrinth of colorful memories"
+   ]
+  },
+  {
+   "txt": "Merkezde sadece Korku, Öfke ve İğrenme kalıyor. Riley'nin adaları bir bir yıkılıyor.",
+   "bas": "YIKIM",
+   "fx": "toz",
+   "img": [
+    "a floating island crumbling into darkness",
+    "a girl angry at dinner with her parents"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Neşe, unutulmuş hayali arkadaş Bing Bong ile geri dönmenin yolunu arıyor.",
+   "bas": "BING BONG",
+   "fx": "isik",
+   "img": [
+    "a pink elephant-cat-cotton candy imaginary friend with a rocket wagon",
+    "a dark pit of forgotten memories"
+   ]
+  },
+  {
+   "txt": "Neşe sonunda anlıyor: Üzüntü de gerekli. Bazen ağlamak insanları birbirine yaklaştırır.",
+   "bas": "ANLAMAK",
+   "fx": "isik",
+   "img": [
+    "a happy emotion hugging a sad blue emotion",
+    "a girl crying in her parents' arms, warm light"
+   ]
+  },
+  {
+   "txt": "Riley ailesine sarılıyor. Yeni anılar artık hem mutlu hem hüzünlü renklerde.",
+   "bas": "YENİ ANILAR",
+   "fx": "isik",
+   "img": [
+    "memory spheres with mixed gold and blue colors",
+    "a family laughing together at a hockey game"
+   ]
+  },
+  {
+   "txt": "Sende en baskın duygu hangisi? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "five colorful glowing orbs on a shelf"
+   ],
+   "cta": 1
+  }
+ ]
+}

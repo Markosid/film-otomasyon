@@ -1,0 +1,113 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "HACHIKO",
+  "yil": "2009",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Dram",
+ "soru": "Sence köpekler insanlardan daha sadık mı?",
+ "satirlar": [
+  {
+   "txt": "Sahibini her gün istasyonda bekledi. Sahibi bir gün dönmedi. O ise on yıl boyunca beklemeye devam etti.",
+   "bas": "SADAKAT",
+   "fx": "kar",
+   "img": [
+    "a loyal akita dog sitting alone at a small train station in snow",
+    "an old train station clock above a waiting dog, years passing"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Bir akşam üniversite profesörü Parker, istasyonda kaybolmuş küçük bir yavru köpek buluyor.",
+   "bas": "YAVRU",
+   "fx": "isik",
+   "img": [
+    "a professor finding a fluffy puppy at a train station at dusk",
+    "a small akita puppy in a wooden crate with a tag"
+   ]
+  },
+  {
+   "txt": "Kimse sahiplenmeyince köpeği eve götürüyor ve adını Hachi koyuyor.",
+   "bas": "HACHİ",
+   "fx": "isik",
+   "img": [
+    "a man playing with a puppy in a cozy living room",
+    "a puppy sleeping by a fireplace"
+   ]
+  },
+  {
+   "txt": "Hachi büyüyor ve her sabah Parker'ı istasyona kadar uğurluyor.",
+   "bas": "UĞURLAMA",
+   "fx": "isik",
+   "img": [
+    "a man and a dog walking together to a train station in the morning",
+    "a dog sitting at a station entrance watching a man leave"
+   ]
+  },
+  {
+   "txt": "Her akşam saat beşte de istasyonun önünde onu bekliyor. Bu, kasabanın en sevdiği görüntü oluyor.",
+   "bas": "SAAT BEŞ",
+   "fx": "isik",
+   "img": [
+    "a dog greeting a man at the station at sunset, joy",
+    "townspeople smiling at a waiting dog"
+   ]
+  },
+  {
+   "txt": "Bir gün Parker işteyken kalp krizi geçiriyor ve bir daha eve dönmüyor.",
+   "bas": "AYRILIK",
+   "fx": "damla",
+   "img": [
+    "an empty classroom with a fallen piece of chalk",
+    "a dog waiting at the station in the rain, the man never comes"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Hachi o akşam saat beşte yine istasyonda. Ertesi gün de, ondan sonraki gün de.",
+   "bas": "BEKLEYİŞ",
+   "fx": "kar",
+   "img": [
+    "a dog sitting alone in front of a station at night under a street lamp",
+    "a dog waiting in falling snow"
+   ]
+  },
+  {
+   "txt": "Aile taşınıyor ama Hachi kaçıp istasyona dönüyor. Kasaba halkı onu besliyor.",
+   "bas": "KASABA",
+   "fx": "kar",
+   "img": [
+    "a hot dog seller feeding a waiting dog in winter",
+    "a dog sleeping under a train carriage"
+   ]
+  },
+  {
+   "txt": "Mevsimler geçiyor, Hachi yaşlanıyor. Tam on yıl boyunca her akşam bekliyor.",
+   "bas": "10 YIL",
+   "fx": "kar",
+   "img": [
+    "an old gray dog sitting in the same spot, autumn leaves",
+    "seasons changing around a waiting dog, time-lapse feeling"
+   ]
+  },
+  {
+   "txt": "Son bir karlı gecede gözlerini kapatıyor ve rüyasında sahibinin geldiğini görüyor.",
+   "bas": "KAVUŞMA",
+   "fx": "kar",
+   "img": [
+    "an old dog closing its eyes in the snow at night, peaceful",
+    "a ghostly man and a dog walking together in warm light"
+   ]
+  },
+  {
+   "txt": "Sence köpekler insanlardan daha sadık mı? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "kar",
+   "img": [
+    "a bronze statue of a dog at a train station in snow"
+   ],
+   "cta": 1
+  }
+ ]
+}
