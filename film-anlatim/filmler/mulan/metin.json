@@ -1,0 +1,115 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "MULAN",
+  "yil": "1998",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Macera",
+ "soru": "Sen olsan ailen için Mulan'ın yaptığını yapar mıydın?",
+ "satirlar": [
+  {
+   "txt": "Yaşlı babası savaşa gitmesin diye saçlarını kesti, erkek kılığına girdi ve orduya katıldı.",
+   "bas": "CESARET",
+   "fx": "toz",
+   "img": [
+    "a young chinese woman cutting her long hair with a sword in moonlight",
+    "an ancient chinese army camp in mist"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Mulan, ailesini onurlandırmak isteyen ama kalıplara sığmayan bir genç kız.",
+   "bas": "MULAN",
+   "fx": "isik",
+   "img": [
+    "a girl in a beautiful village with cherry blossoms",
+    "a nervous girl at a matchmaker meeting, ink spilled"
+   ]
+  },
+  {
+   "txt": "İmparatorluğa saldırı başlıyor. Her aileden bir erkek savaşa gidecek. Mulan'ın babası yaşlı ve hasta.",
+   "bas": "ÇAĞRI",
+   "fx": "toz",
+   "img": [
+    "an imperial messenger reading a scroll in a village square",
+    "an old father with a cane accepting a conscription notice"
+   ]
+  },
+  {
+   "txt": "Mulan gece babasının zırhını giyip atına biniyor ve gizlice yola çıkıyor.",
+   "bas": "GİZLİ YOL",
+   "fx": "damla",
+   "img": [
+    "a girl in armor riding a horse through rain at night",
+    "a family shrine with glowing incense"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Yanında küçük ama kendini büyük sanan bir ejderha koruyucu var.",
+   "bas": "KORUYUCU",
+   "fx": "isik",
+   "img": [
+    "a tiny red dragon talking on a soldier's shoulder",
+    "a lucky cricket in a cage"
+   ]
+  },
+  {
+   "txt": "Orduda en beceriksiz asker o. Ama zekâsı ve azmiyle en iyisi oluyor.",
+   "bas": "EĞİTİM",
+   "fx": "isik",
+   "img": [
+    "a soldier climbing a tall pole with weights at sunrise",
+    "soldiers training with staffs in a camp"
+   ]
+  },
+  {
+   "txt": "Karlı dağlarda düşman ordusu saldırıyor. Mulan son topu dağa ateşleyip çığ başlatıyor.",
+   "bas": "ÇIĞ",
+   "fx": "kar",
+   "img": [
+    "a huge cavalry army charging through snowy mountains",
+    "a giant avalanche burying an army"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Yaralanınca kadın olduğu anlaşılıyor ve ordudan atılıyor.",
+   "bas": "SIR",
+   "fx": "kar",
+   "img": [
+    "a wounded woman alone in the snow, army leaving",
+    "a soldier's helmet in the snow"
+   ]
+  },
+  {
+   "txt": "Ama düşman liderinin hayatta olduğunu görüyor ve imparatoru kurtarmak için saraya koşuyor.",
+   "bas": "SARAY",
+   "fx": "toz",
+   "img": [
+    "fireworks over an imperial palace during a festival",
+    "a woman fighting on palace rooftops with a fan"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "İmparator ona eğiliyor. Mulan evine kahraman olarak dönüyor ve babasına sarılıyor.",
+   "bas": "ONUR",
+   "fx": "isik",
+   "img": [
+    "an emperor bowing to a young woman, crowd bowing",
+    "a daughter hugging her father under a blossoming tree"
+   ]
+  },
+  {
+   "txt": "Sen olsan ailen için onun yaptığını yapar mıydın? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a magnolia blossom falling in a garden"
+   ],
+   "cta": 1
+  }
+ ]
+}

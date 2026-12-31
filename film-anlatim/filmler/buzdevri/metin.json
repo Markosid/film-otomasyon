@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "BUZ DEVRİ",
+  "yil": "2002",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Komedi",
+ "soru": "Sence en iyi dostluk en zor anlarda mı kurulur?",
+ "satirlar": [
+  {
+   "txt": "Bir mamut, bir tembel hayvan ve bir kılıç dişli kaplan. Kayıp bir bebeği ailesine götürmeye çalıştılar.",
+   "bas": "SÜRÜ",
+   "fx": "kar",
+   "img": [
+    "a woolly mammoth, a sloth and a saber-tooth tiger walking through a snowy valley",
+    "a tiny human baby wrapped in fur in the snow"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Buz çağı yaklaşıyor. Bütün hayvanlar sıcak güneye göç ediyor.",
+   "bas": "GÖÇ",
+   "fx": "kar",
+   "img": [
+    "a herd of prehistoric animals migrating across a frozen plain",
+    "glaciers moving across a valley"
+   ]
+  },
+  {
+   "txt": "Huysuz mamut Manny ters yöne yürüyor. Peşine geveze tembel hayvan Sid takılıyor.",
+   "bas": "MANNY VE SİD",
+   "fx": "kar",
+   "img": [
+    "a grumpy mammoth walking alone against a migrating herd",
+    "a silly sloth chattering next to a mammoth"
+   ]
+  },
+  {
+   "txt": "Nehir kenarında kayıp bir insan bebeği buluyorlar. Annesi onu kurtarırken kaybolmuş.",
+   "bas": "BEBEK",
+   "fx": "damla",
+   "img": [
+    "a mother on a waterfall edge holding up a baby, emotional",
+    "a mammoth gently lifting a baby with his trunk"
+   ]
+  },
+  {
+   "txt": "Kaplan Diego yardım etmeyi teklif ediyor. Ama aslında sürüsü için bebeği kaçırmak istiyor.",
+   "bas": "DİEGO",
+   "fx": "toz",
+   "img": [
+    "a sly saber-tooth tiger offering help, shadows",
+    "a pack of saber-tooth tigers plotting in a cave"
+   ]
+  },
+  {
+   "txt": "Buz mağaralarından, lav nehirlerinden geçiyorlar. Bebek ilk adımlarını onlarla atıyor.",
+   "bas": "YOLCULUK",
+   "fx": "kar",
+   "img": [
+    "animals sliding through a giant ice cave slide, laughing",
+    "a baby taking first steps toward a mammoth"
+   ]
+  },
+  {
+   "txt": "Manny bir mağarada ailesini kaybettiği anıları görüyor. Onu neden yalnız olduğunu anlıyoruz.",
+   "bas": "ANI",
+   "fx": "isik",
+   "img": [
+    "cave paintings of a mammoth family",
+    "a sad mammoth touching a cave wall painting"
+   ]
+  },
+  {
+   "txt": "Diego da bu tuhaf sürüyü sevmeye başlıyor. Ve gerçeği itiraf ediyor.",
+   "bas": "İTİRAF",
+   "fx": "kar",
+   "img": [
+    "a tiger confessing to a mammoth and sloth on a snowy cliff",
+    "a tense moment in a narrow mountain pass"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Kaplanlar saldırınca Diego dostlarını korumak için kendini siper ediyor.",
+   "bas": "FEDAKÂRLIK",
+   "fx": "kar",
+   "img": [
+    "a saber-tooth tiger leaping to protect a mammoth from attackers",
+    "a wounded tiger lying in the snow"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Bebeği babasına teslim ediyorlar. Üç yalnız hayvan artık bir aile.",
+   "bas": "AİLE",
+   "fx": "isik",
+   "img": [
+    "a mammoth handing a baby to a father in a snowy camp",
+    "a mammoth, sloth and tiger walking together into sunset"
+   ]
+  },
+  {
+   "txt": "Sence en iyi dostluklar en zor anlarda mı kurulur? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "kar",
+   "img": [
+    "an acorn frozen in a block of ice, funny"
+   ],
+   "cta": 1
+  }
+ ]
+}

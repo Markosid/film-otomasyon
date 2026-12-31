@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "GELECEĞE DÖNÜŞ",
+  "yil": "1985",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Bilim kurgu / Macera",
+ "soru": "Sen olsan zamanda nereye giderdin?",
+ "satirlar": [
+  {
+   "txt": "Yanlışlıkla otuz yıl geçmişe gitti. Ve kendi annesiyle babasının tanışmasını bozdu.",
+   "bas": "ZAMAN",
+   "fx": "isik",
+   "img": [
+    "a teenager standing next to a silver time machine car with fire trails",
+    "a 1950s small town street with old cars"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Marty, gitar çalmayı seven sıradan bir genç. En yakın arkadaşı çılgın bilim insanı Doc.",
+   "bas": "MARTY",
+   "fx": "isik",
+   "img": [
+    "a teenager on a skateboard in a 1980s town",
+    "a crazy scientist with white wild hair in a garage full of clocks"
+   ]
+  },
+  {
+   "txt": "Doc, bir arabayı zaman makinesine çeviriyor. Saatte 88 mile ulaşınca zamanda yolculuk ediyor.",
+   "bas": "88 MİL",
+   "fx": "toz",
+   "img": [
+    "a silver car disappearing in blue lightning, fire tracks on the road",
+    "a dashboard showing time circuits"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Bir saldırı sırasında Marty arabaya atlıyor ve kendini 1955'te buluyor.",
+   "bas": "1955",
+   "fx": "toz",
+   "img": [
+    "a car crashing into a barn in a farm in 1955",
+    "a teenager looking at an old cinema marquee"
+   ]
+  },
+  {
+   "txt": "Genç annesi babası yerine Marty'ye âşık oluyor. Bu da Marty'nin varlığını tehlikeye atıyor.",
+   "bas": "TEHLİKE",
+   "fx": "isik",
+   "img": [
+    "a 1950s teenage girl smiling at a boy in a diner",
+    "a family photo fading away"
+   ]
+  },
+  {
+   "txt": "Genç Doc'u bulup yardım istiyor. Geri dönmek için tek bir enerji kaynağı var: bir yıldırım.",
+   "bas": "YILDIRIM",
+   "fx": "kar",
+   "img": [
+    "a young scientist with wild hair in a 1955 lab",
+    "a clock tower in a town square at night"
+   ]
+  },
+  {
+   "txt": "Marty, annesiyle babasını okul dansında buluşturmak için plan yapıyor.",
+   "bas": "DANS",
+   "fx": "isik",
+   "img": [
+    "a 1950s high school dance with balloons",
+    "a teenager playing electric guitar on stage, crowd amazed"
+   ]
+  },
+  {
+   "txt": "Babası ilk kez cesaret gösteriyor ve annesini kurtarıyor. Tanışma gerçekleşiyor.",
+   "bas": "İLK ÖPÜCÜK",
+   "fx": "isik",
+   "img": [
+    "a shy teenager standing up to a bully in a parking lot",
+    "a couple kissing on a dance floor"
+   ]
+  },
+  {
+   "txt": "Yıldırım saat kulesine düştüğü anda araba 88 mile ulaşıyor.",
+   "bas": "KULE",
+   "fx": "kar",
+   "img": [
+    "lightning striking a clock tower with a cable",
+    "a car speeding toward a wire at night, sparks"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Marty 1985'e dönüyor. Ailesi artık daha mutlu, ama Doc yine geliyor: Gelecekte bir sorun var!",
+   "bas": "GELECEK",
+   "fx": "isik",
+   "img": [
+    "a teenager waking up in a happy family home",
+    "a flying car taking off into the sky"
+   ]
+  },
+  {
+   "txt": "Sen olsan zamanda nereye giderdin? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "an old clock tower at sunset"
+   ],
+   "cta": 1
+  }
+ ]
+}
