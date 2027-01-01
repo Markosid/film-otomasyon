@@ -1,0 +1,114 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "ALADDİN",
+  "yil": "1992",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Macera",
+ "soru": "Sihirli lambadan 3 dileğin olsa ne isterdin?",
+ "satirlar": [
+  {
+   "txt": "Sokakların yoksul bir hırsızıydı. Bir lamba buldu ve hayatı sonsuza dek değişti.",
+   "bas": "LAMBA",
+   "fx": "isik",
+   "img": [
+    "a young man holding a golden oil lamp in a cave of treasures",
+    "a big blue genie coming out of a lamp in smoke"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Aladdin, maymunu Abu ile çölün ortasındaki şehirde yaşayan sokak çocuğu.",
+   "bas": "SOKAK ÇOCUĞU",
+   "fx": "toz",
+   "img": [
+    "a young man and a monkey running over rooftops in a desert city",
+    "a bazaar full of colors and spices"
+   ]
+  },
+  {
+   "txt": "Sıkıcı saray hayatından kaçan Prenses Yasemin kılık değiştirip pazara iniyor.",
+   "bas": "YASEMİN",
+   "fx": "isik",
+   "img": [
+    "a princess in disguise in a busy market",
+    "a young man helping a girl escape guards on rooftops"
+   ]
+  },
+  {
+   "txt": "Kötü vezir Cafer, Aladdin'i tehlikeli Sihirli Mağara'ya gönderiyor.",
+   "bas": "MAĞARA",
+   "fx": "toz",
+   "img": [
+    "a giant tiger-head cave rising from desert sand at night",
+    "a cave full of gold with a glowing lamp on a pedestal"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Lambayı ovalayınca dev bir cin çıkıyor ve ona üç dilek hakkı veriyor.",
+   "bas": "CİN",
+   "fx": "isik",
+   "img": [
+    "a huge friendly blue genie laughing with fireworks around",
+    "a flying carpet soaring out of a cave"
+   ]
+  },
+  {
+   "txt": "Aladdin prens olmayı diliyor ve görkemli bir geçitle saraya geliyor.",
+   "bas": "PRENS",
+   "fx": "isik",
+   "img": [
+    "a grand parade with an elephant entering a palace city",
+    "a young prince bowing to a princess on a balcony"
+   ]
+  },
+  {
+   "txt": "Uçan halıyla yıldızların altında dünyayı geziyorlar.",
+   "bas": "UÇAN HALI",
+   "fx": "isik",
+   "img": [
+    "a couple on a flying carpet over pyramids at night",
+    "a flying carpet over clouds under stars"
+   ]
+  },
+  {
+   "txt": "Cafer lambayı çalıyor, padişah oluyor ve sarayı yerle bir ediyor.",
+   "bas": "CAFER",
+   "fx": "toz",
+   "img": [
+    "a villain with a snake staff using a lamp, red smoke",
+    "a palace lifted to a mountain top by magic"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Aladdin hile ile Cafer'i kendi dileğiyle lambaya hapsettiriyor.",
+   "bas": "ZEKÂ",
+   "fx": "isik",
+   "img": [
+    "a giant red genie being sucked into a black lamp",
+    "a young man smiling cleverly"
+   ]
+  },
+  {
+   "txt": "Son dileğini kendisi için değil, cini özgür bırakmak için kullanıyor.",
+   "bas": "ÖZGÜRLÜK",
+   "fx": "isik",
+   "img": [
+    "a blue genie free, shooting into the sky joyfully",
+    "a couple on a flying carpet under the moon"
+   ]
+  },
+  {
+   "txt": "Senin üç dileğin ne olurdu? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a golden oil lamp on sand under stars"
+   ],
+   "cta": 1
+  }
+ ]
+}

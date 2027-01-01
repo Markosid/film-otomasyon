@@ -1,0 +1,115 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "GÜZEL VE ÇİRKİN",
+  "yil": "1991",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Müzikal",
+ "soru": "Sence sevgi bir insanı değiştirebilir mi?",
+ "satirlar": [
+  {
+   "txt": "Bir prens, kibri yüzünden canavara dönüştü. Büyüyü sadece gerçek bir sevgi bozabilirdi.",
+   "bas": "LANET",
+   "fx": "kar",
+   "img": [
+    "a dark enchanted castle in a snowy forest at night",
+    "an enchanted rose under a glass dome, petals falling"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Belle kitapları seven, köyünde tuhaf bulunan akıllı bir genç kız.",
+   "bas": "BELLE",
+   "fx": "isik",
+   "img": [
+    "a young woman reading a book walking through a french village",
+    "a cozy village bookshop"
+   ]
+  },
+  {
+   "txt": "Babası ormanda kayboluyor ve canavarın şatosunda esir düşüyor.",
+   "bas": "ŞATO",
+   "fx": "kar",
+   "img": [
+    "an old inventor lost in a dark forest with wolves",
+    "a huge beast in shadow in a castle hall"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Belle babasının yerine kalmayı kabul ediyor. Şatoda konuşan eşyalar onu karşılıyor.",
+   "bas": "TAKAS",
+   "fx": "isik",
+   "img": [
+    "a young woman in a castle dungeon talking to a beast",
+    "a talking candlestick, clock and teapot in a castle kitchen"
+   ]
+  },
+  {
+   "txt": "Canavar öfkeli ve kaba. Ama Belle ormanda kurtlara karşı onu koruyunca bir şey değişiyor.",
+   "bas": "KURTLAR",
+   "fx": "kar",
+   "img": [
+    "a beast fighting wolves in a snowy forest to protect a woman",
+    "a woman bandaging a beast's wounded arm by a fireplace"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Canavar ona devasa kütüphanesini hediye ediyor. İkisi yavaş yavaş birbirini tanıyor.",
+   "bas": "KÜTÜPHANE",
+   "fx": "isik",
+   "img": [
+    "a giant library with a woman amazed",
+    "a beast and a woman feeding birds in the snow"
+   ]
+  },
+  {
+   "txt": "Sarı elbiseler, büyük balo salonu. Birlikte dans ediyorlar.",
+   "bas": "DANS",
+   "fx": "isik",
+   "img": [
+    "a woman in a golden gown dancing with a beast in a grand ballroom",
+    "a glowing chandelier over a ballroom"
+   ]
+  },
+  {
+   "txt": "Ama köyün kibirli avcısı Gaston halkı kışkırtıp şatoya saldırıyor.",
+   "bas": "SALDIRI",
+   "fx": "toz",
+   "img": [
+    "an angry mob with torches marching to a castle at night",
+    "a muscular hunter with a bow on a castle roof in the rain"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Canavar yaralanıyor. Son gül yaprağı düşmeden önce Belle ona seni seviyorum diyor.",
+   "bas": "SON YAPRAK",
+   "fx": "damla",
+   "img": [
+    "a woman crying over a dying beast in the rain on a balcony",
+    "the last petal of a rose falling"
+   ]
+  },
+  {
+   "txt": "Büyü bozuluyor. Canavar prense dönüşüyor, şato yeniden ışıl ışıl oluyor.",
+   "bas": "SEVGİ",
+   "fx": "isik",
+   "img": [
+    "a beast transforming into a prince in swirling magical light",
+    "a castle shining in sunlight, people celebrating"
+   ]
+  },
+  {
+   "txt": "Sence sevgi bir insanı değiştirebilir mi? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a red rose under a glass dome glowing"
+   ],
+   "cta": 1
+  }
+ ]
+}

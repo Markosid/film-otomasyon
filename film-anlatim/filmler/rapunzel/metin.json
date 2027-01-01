@@ -1,0 +1,115 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "KARMAKARIŞIK",
+  "yil": "2010",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Macera",
+ "soru": "Sen olsan kuleden çıkmaya cesaret eder miydin?",
+ "satirlar": [
+  {
+   "txt": "On sekiz yıl boyunca bir kuleden hiç çıkmadı. Her doğum gününde gökyüzünde binlerce ışık gördü.",
+   "bas": "KULE",
+   "fx": "isik",
+   "img": [
+    "a tall stone tower in a hidden valley with a girl with very long golden hair at the window",
+    "thousands of floating lanterns in the night sky over a lake"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Rapunzel'in sihirli saçları yaraları iyileştiriyor. Onu çocukken kaçıran kadın da bu yüzden kulede saklıyor.",
+   "bas": "SİHİRLİ SAÇ",
+   "fx": "isik",
+   "img": [
+    "glowing golden hair healing a wound",
+    "an old woman looking young in a mirror, sinister"
+   ]
+  },
+  {
+   "txt": "Bir gün kaçak bir hırsız, Flynn, kuleye sığınıyor. Rapunzel onu tavayla bayıltıyor.",
+   "bas": "FLYNN",
+   "fx": "toz",
+   "img": [
+    "a handsome thief climbing a tower wall",
+    "a girl holding a frying pan over a knocked-out man, funny"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Bir anlaşma yapıyorlar: Flynn onu ışıkları görmeye götürecek.",
+   "bas": "ANLAŞMA",
+   "fx": "isik",
+   "img": [
+    "a girl stepping barefoot on grass for the first time, joy",
+    "a girl and a thief walking through a forest"
+   ]
+  },
+  {
+   "txt": "Yolda korkunç görünen ama hayalperest haydutlarla dolu bir meyhaneye giriyorlar.",
+   "bas": "HAYDUTLAR",
+   "fx": "toz",
+   "img": [
+    "rough thugs in a tavern singing and dancing",
+    "a girl charming tough men in a pub"
+   ]
+  },
+  {
+   "txt": "Peşlerinde muhafızlar ve inatçı bir at var. Bir barajda sular altında kalıyorlar.",
+   "bas": "KAÇIŞ",
+   "fx": "damla",
+   "img": [
+    "a dam bursting with water flooding a canyon",
+    "a girl's glowing hair lighting an underwater cave"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Sonunda krallıkta, fenerler göğe yükselirken teknede yan yana oturuyorlar.",
+   "bas": "FENERLER",
+   "fx": "isik",
+   "img": [
+    "a girl and a man in a small boat surrounded by floating lanterns",
+    "a kingdom celebrating with lanterns"
+   ]
+  },
+  {
+   "txt": "Rapunzel gerçeği fark ediyor: O kayıp prenses. Ve fenerler onun için uçuruluyor.",
+   "bas": "PRENSES",
+   "fx": "isik",
+   "img": [
+    "a girl realizing a sun symbol painted everywhere in her room",
+    "a royal mural of a baby with golden hair"
+   ]
+  },
+  {
+   "txt": "Kötü kadın Flynn'i yaralıyor. Rapunzel özgürlüğünü feda etmeyi kabul ediyor.",
+   "bas": "FEDAKÂRLIK",
+   "fx": "toz",
+   "img": [
+    "a wounded man on a tower floor, a crying girl",
+    "long golden hair being cut, turning brown"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Flynn saçını kesiyor, büyü bozuluyor. Bir gözyaşı onu iyileştiriyor ve Rapunzel ailesine kavuşuyor.",
+   "bas": "KAVUŞMA",
+   "fx": "isik",
+   "img": [
+    "a glowing golden tear falling onto a man's cheek",
+    "a king and queen hugging their lost daughter"
+   ]
+  },
+  {
+   "txt": "Sen olsan kuleden çıkmaya cesaret eder miydin? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a single floating lantern over a calm lake at night"
+   ],
+   "cta": 1
+  }
+ ]
+}
