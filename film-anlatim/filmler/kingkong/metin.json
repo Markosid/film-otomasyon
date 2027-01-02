@@ -1,0 +1,117 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "KİNG KONG",
+  "yil": "2005",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Macera / Dram",
+ "soru": "Sence asıl canavar kimdi?",
+ "satirlar": [
+  {
+   "txt": "Keşfedilmemiş bir adada dev bir goril yaşıyordu. Onu New York'a getirdiler ve her şey yıkıldı.",
+   "bas": "ADA",
+   "fx": "toz",
+   "img": [
+    "a giant gorilla standing on a misty jungle island cliff",
+    "a giant ape on top of a skyscraper at dawn with biplanes"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "1930'lar. Hırslı bir film yapımcısı, gizemli bir haritayla ekibini bir gemiye bindiriyor.",
+   "bas": "HARİTA",
+   "fx": "damla",
+   "img": [
+    "an old steamship leaving New York harbor in the 1930s",
+    "an old map of an unknown skull-shaped island"
+   ]
+  },
+  {
+   "txt": "Sisli adaya vardıklarında devasa bir duvar ve korkunç yerlilerle karşılaşıyorlar.",
+   "bas": "DUVAR",
+   "fx": "toz",
+   "img": [
+    "a giant ancient wall on a foggy island",
+    "a ship anchored near dark rocky cliffs in fog"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Genç oyuncu Ann kaçırılıyor ve duvarın ardındaki dev yaratığa sunuluyor.",
+   "bas": "KURBAN",
+   "fx": "toz",
+   "img": [
+    "a young blonde woman tied between pillars at night with torches",
+    "huge eyes of a gorilla in the jungle darkness"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Kong onu yemiyor. Aksine dinozorlardan koruyor.",
+   "bas": "KORUYUCU",
+   "fx": "toz",
+   "img": [
+    "a giant gorilla fighting dinosaurs in a jungle",
+    "a tiny woman sitting in a giant ape's palm"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Dağın tepesinde gün batımını birlikte izliyorlar. Aralarında tuhaf bir bağ oluşuyor.",
+   "bas": "GÜN BATIMI",
+   "fx": "isik",
+   "img": [
+    "a giant gorilla and a woman watching a sunset from a mountain top",
+    "golden clouds over a jungle island"
+   ]
+  },
+  {
+   "txt": "Ama ekip Kong'u bayıltıp zincirlerle New York'a götürüyor.",
+   "bas": "ESİR",
+   "fx": "kar",
+   "img": [
+    "a giant ape chained on a theater stage with flashing cameras",
+    "a crowd in a 1930s theater"
+   ]
+  },
+  {
+   "txt": "Kong zincirleri koparıyor ve şehirde Ann'i arıyor.",
+   "bas": "KAÇIŞ",
+   "fx": "kar",
+   "img": [
+    "a giant gorilla running through snowy New York streets",
+    "a giant ape holding a woman gently in a frozen park"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Ann'i alıp şehrin en yüksek binasına tırmanıyor. Savaş uçakları yaklaşıyor.",
+   "bas": "ZİRVE",
+   "fx": "isik",
+   "img": [
+    "a giant ape climbing a skyscraper at dawn",
+    "biplanes circling a skyscraper top"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Kong, son kez Ann'e bakıyor ve düşüyor. Güzellik canavarı öldürdü diyorlar.",
+   "bas": "SON",
+   "fx": "isik",
+   "img": [
+    "a wounded giant ape looking sadly at a woman on a skyscraper",
+    "a huge shadow falling in a city street, crowds below"
+   ]
+  },
+  {
+   "txt": "Sence asıl canavar kimdi? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a skyscraper at sunrise with an empty sky"
+   ],
+   "cta": 1
+  }
+ ]
+}

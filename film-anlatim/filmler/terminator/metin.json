@@ -1,0 +1,116 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "TERMİNATÖR 2",
+  "yil": "1991",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Bilim kurgu / Aksiyon",
+ "soru": "Sence makineler bir gün insanları anlayabilir mi?",
+ "satirlar": [
+  {
+   "txt": "Gelecekten iki makine geldi. Biri çocuğu öldürmek için. Diğeri onu korumak için.",
+   "bas": "İKİ MAKİNE",
+   "fx": "isik",
+   "img": [
+    "two mysterious figures arriving in electric spheres at night",
+    "a boy on a dirt bike in a storm drain"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Gelecekte makineler insanlara savaş açacak. Direnişin lideri ise şimdi on yaşında bir çocuk: John.",
+   "bas": "JOHN",
+   "fx": "toz",
+   "img": [
+    "a post-apocalyptic battlefield with robot skeletons and lasers",
+    "a rebellious boy playing arcade games"
+   ]
+  },
+  {
+   "txt": "Annesi Sarah bu geleceği bildiği için kimse ona inanmıyor ve bir akıl hastanesinde tutuluyor.",
+   "bas": "SARAH",
+   "fx": "toz",
+   "img": [
+    "a strong woman doing pull-ups in a hospital cell",
+    "a dream of a city burning in a nuclear blast"
+   ]
+  },
+  {
+   "txt": "Sıvı metalden yapılmış bir robot John'u arıyor. Her şeye dönüşebiliyor.",
+   "bas": "SIVI METAL",
+   "fx": "isik",
+   "img": [
+    "a liquid chrome robot rising from a floor",
+    "a silver arm turning into a blade"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Alışveriş merkezinde ikisi karşılaşıyor. Koruyucu robot John'u kurtarıyor.",
+   "bas": "KARŞILAŞMA",
+   "fx": "toz",
+   "img": [
+    "a big man in leather jacket protecting a boy in a mall corridor",
+    "a motorbike chase in a concrete canal with a truck"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "John, robota insan gibi olmayı öğretiyor: gülmeyi, konuşmayı, kimseyi öldürmemeyi.",
+   "bas": "ÖĞRENMEK",
+   "fx": "isik",
+   "img": [
+    "a boy and a big man in sunglasses sitting in a desert gas station",
+    "a robot trying to smile awkwardly"
+   ]
+  },
+  {
+   "txt": "Sarah, geleceği değiştirmek için makineleri yaratacak bilim insanının peşine düşüyor.",
+   "bas": "KARAR",
+   "fx": "toz",
+   "img": [
+    "a woman aiming at a house at night, lights on",
+    "a scientist's lab with a robotic arm chip"
+   ]
+  },
+  {
+   "txt": "Laboratuvarı havaya uçuruyorlar. Sıvı metal robot peşlerini bırakmıyor.",
+   "bas": "PATLAMA",
+   "fx": "toz",
+   "img": [
+    "a big office building exploding at night",
+    "police cars surrounding a building with helicopters"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Bir çelik fabrikasında son savaş. Sıvı metal robot erimiş çeliğe düşüyor.",
+   "bas": "ÇELİK",
+   "fx": "isik",
+   "img": [
+    "a fight in a steel mill with molten metal and sparks",
+    "a liquid metal robot melting in orange molten steel"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Koruyucu robot geleceği kurtarmak için kendini de eritmek zorunda. Başparmağını kaldırarak veda ediyor.",
+   "bas": "VEDA",
+   "fx": "isik",
+   "img": [
+    "a robot lowered into molten steel giving a thumbs up",
+    "a crying boy watching in a steel mill"
+   ]
+  },
+  {
+   "txt": "Sence makineler bir gün insanları anlayabilir mi? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a dark road at night with headlights"
+   ],
+   "cta": 1
+  }
+ ]
+}

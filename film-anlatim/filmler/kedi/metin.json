@@ -1,0 +1,115 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "ÇİZMELİ KEDİ",
+  "yil": "2011",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Macera",
+ "soru": "Sence dostluk her şeyden değerli mi?",
+ "satirlar": [
+  {
+   "txt": "Altın yumurtlayan kazı çalmak için eski dostuyla yeniden ortak oldu. Ama bu bir tuzaktı.",
+   "bas": "TUZAK",
+   "fx": "toz",
+   "img": [
+    "a cat in boots and a feathered hat with a sword",
+    "a golden goose in a castle in the clouds"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Çizmeli Kedi, İspanya'nın ünlü kanun kaçağı. Kaşları havada, kılıcı elinde.",
+   "bas": "KAÇAK",
+   "fx": "isik",
+   "img": [
+    "a swashbuckling cat jumping over rooftops at night",
+    "wanted posters of a cat on a wall"
+   ]
+  },
+  {
+   "txt": "Çocukken yetimhanede yumurta kafalı Humpty ile en iyi arkadaştı.",
+   "bas": "HUMPTY",
+   "fx": "isik",
+   "img": [
+    "a little cat and an egg-shaped boy in an orphanage",
+    "two kids looking for magic beans under a full moon"
+   ]
+  },
+  {
+   "txt": "Bir hata yüzünden suçlu sayıldı ve kasabadan kaçtı. Dostuyla araları bozuldu.",
+   "bas": "İHANET",
+   "fx": "damla",
+   "img": [
+    "a cat running from a town guard at night on a bridge",
+    "a lonely egg character on a bridge in the rain"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Yıllar sonra Humpty ve dans ustası Kitty ile sihirli fasulyeleri çalıyorlar.",
+   "bas": "FASULYE",
+   "fx": "toz",
+   "img": [
+    "a cat thief and a masked cat duel-dancing in a tavern",
+    "glowing magic beans in a cart"
+   ]
+  },
+  {
+   "txt": "Fasulyeler dev bir sarmaşık gibi göğe yükseliyor. Bulutların üstünde bir şato var.",
+   "bas": "BULUTLAR",
+   "fx": "isik",
+   "img": [
+    "a giant beanstalk rising into the sky",
+    "a castle on clouds above the world"
+   ]
+  },
+  {
+   "txt": "Altın yumurtlayan kazı kapıp aşağı iniyorlar. Kasaba onları kahraman ilan ediyor.",
+   "bas": "ALTIN KAZ",
+   "fx": "isik",
+   "img": [
+    "a golden goose laying a golden egg",
+    "a town celebrating a cat hero"
+   ]
+  },
+  {
+   "txt": "Ama her şey Humpty'nin bir planıydı. Kedi tutuklanıyor.",
+   "bas": "PLAN",
+   "fx": "toz",
+   "img": [
+    "a cat behind prison bars",
+    "an egg character laughing with bags of gold"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Kazın dev annesi kasabayı yerle bir etmeye geliyor. Kedi hapisten kaçıp savaşıyor.",
+   "bas": "DEV ANNE",
+   "fx": "toz",
+   "img": [
+    "a giant goose monster stomping a town",
+    "a cat riding a horse through a collapsing town"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Humpty dostunu kurtarmak için kendini feda ediyor ve altın bir yumurtaya dönüşüyor.",
+   "bas": "DOSTLUK",
+   "fx": "isik",
+   "img": [
+    "an egg character falling off a bridge into golden light",
+    "a giant golden egg rising into the sky"
+   ]
+  },
+  {
+   "txt": "Sence dostluk her şeyden değerli mi? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a cat's boot and hat on a rooftop at sunset"
+   ],
+   "cta": 1
+  }
+ ]
+}

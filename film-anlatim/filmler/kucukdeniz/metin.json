@@ -1,0 +1,116 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "KÜÇÜK DENİZ KIZI",
+  "yil": "1989",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Müzikal",
+ "soru": "Sevdiğin biri için sesinden vazgeçer miydin?",
+ "satirlar": [
+  {
+   "txt": "Karaya çıkmak için en değerli şeyini verdi: sesini.",
+   "bas": "SES",
+   "fx": "damla",
+   "img": [
+    "a red-haired mermaid sitting on a rock by the sea at sunset",
+    "a glowing golden voice orb floating into a shell necklace"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Deniz kızı Ariel, insan dünyasını merak eden bir prenses. Gizli mağarasında insan eşyaları biriktiriyor.",
+   "bas": "MAĞARA",
+   "fx": "damla",
+   "img": [
+    "an underwater cave full of human treasures like forks and clocks",
+    "a mermaid swimming with a yellow fish"
+   ]
+  },
+  {
+   "txt": "Bir fırtına gecesi bir gemi batıyor. Ariel boğulmak üzere olan prensi kurtarıyor.",
+   "bas": "FIRTINA",
+   "fx": "damla",
+   "img": [
+    "a ship burning in a storm at night with lightning",
+    "a mermaid pulling a young man onto a beach"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Babası Kral Triton öfkeleniyor ve Ariel'in hazinelerini yok ediyor.",
+   "bas": "KRAL",
+   "fx": "isik",
+   "img": [
+    "a powerful sea king with a glowing trident in anger",
+    "a destroyed underwater treasure cave"
+   ]
+  },
+  {
+   "txt": "Çaresiz Ariel deniz cadısına gidiyor. Cadı bir anlaşma teklif ediyor.",
+   "bas": "CADI",
+   "fx": "toz",
+   "img": [
+    "a purple octopus sea witch in a dark lair with eels",
+    "a glowing contract scroll underwater"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Üç gün içinde prens onu öpmezse Ariel sonsuza dek cadının olacak.",
+   "bas": "ÜÇ GÜN",
+   "fx": "isik",
+   "img": [
+    "a mermaid's tail turning into legs in swirling golden light",
+    "a girl gasping on a beach, new legs"
+   ]
+  },
+  {
+   "txt": "Konuşamasa da prensle yakınlaşıyor. Bir gölde kayıkta öpüşmek üzereler.",
+   "bas": "GÖL",
+   "fx": "isik",
+   "img": [
+    "a couple in a rowboat on a lagoon at night with fireflies",
+    "flamingos and turtles around a lagoon"
+   ]
+  },
+  {
+   "txt": "Ama cadı, Ariel'in sesiyle güzel bir kadın kılığına girip prensi büyülüyor.",
+   "bas": "HİLE",
+   "fx": "toz",
+   "img": [
+    "a mysterious dark-haired woman singing with a glowing shell necklace",
+    "a wedding ship at sunset"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Düğün gemisinde büyü bozuluyor ama güneş batıyor. Cadı dev bir canavara dönüşüyor.",
+   "bas": "DEV CADI",
+   "fx": "damla",
+   "img": [
+    "a gigantic octopus witch rising from a stormy sea",
+    "a shipwreck mast piercing a giant sea witch"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Kral, kızının mutluluğu için onu insana çeviriyor. Ariel ve prens evleniyor.",
+   "bas": "MUTLULUK",
+   "fx": "isik",
+   "img": [
+    "a sea king turning a mermaid into a human with a rainbow",
+    "a wedding on a ship with merpeople waving"
+   ]
+  },
+  {
+   "txt": "Sevdiğin biri için sesinden vazgeçer miydin? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "damla",
+   "img": [
+    "a seashell on a rock by a calm sea at sunset"
+   ],
+   "cta": 1
+  }
+ ]
+}

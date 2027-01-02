@@ -1,0 +1,115 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "RUHLARIN KAÇIŞI",
+  "yil": "2001",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Fantastik",
+ "soru": "Sen olsan bu dünyadan nasıl kaçardın?",
+ "satirlar": [
+  {
+   "txt": "Ailesiyle terk edilmiş bir tünelden geçti. Diğer tarafta ruhların dünyası vardı.",
+   "bas": "TÜNEL",
+   "fx": "isik",
+   "img": [
+    "a girl standing in front of a red tunnel gate in a green field",
+    "a magical bathhouse town glowing with lanterns at dusk"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "Annesi ve babası sahipsiz bir lokantada yemek yiyor ve domuza dönüşüyor.",
+   "bas": "DOMUZ",
+   "fx": "toz",
+   "img": [
+    "a table full of glowing food in an empty street",
+    "two pigs in clothes eating, a girl screaming"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Gece olunca hayaletler geliyor. Küçük kız Chihiro yavaşça kaybolmaya başlıyor.",
+   "bas": "GECE",
+   "fx": "isik",
+   "img": [
+    "shadowy ghosts walking on a lantern lit street",
+    "a girl's transparent hands fading"
+   ]
+  },
+  {
+   "txt": "Gizemli bir çocuk, Haku, ona yardım ediyor ve hamamda çalışmasını söylüyor.",
+   "bas": "HAKU",
+   "fx": "isik",
+   "img": [
+    "a boy in traditional clothes helping a girl on a bridge",
+    "a huge bathhouse with steam and red lanterns"
+   ]
+  },
+  {
+   "txt": "Hamamın sahibi cadı, Chihiro'nun adını alıp ona Sen diyor. Adını unutursa hiç dönemez.",
+   "bas": "İSİM",
+   "fx": "toz",
+   "img": [
+    "a big-headed old witch at a desk signing a contract",
+    "a name written on paper magically floating away"
+   ]
+  },
+  {
+   "txt": "Pis kokulu bir misafir geliyor. Chihiro onu temizleyince bir nehir ruhu olduğu ortaya çıkıyor.",
+   "bas": "NEHİR RUHU",
+   "fx": "damla",
+   "img": [
+    "a giant muddy spirit in a bathhouse tub",
+    "a golden dragon-like river spirit flying away, water splashing"
+   ]
+  },
+  {
+   "txt": "Yüzsüz bir hayalet altın dağıtıyor, açgözlü herkesi yutuyor.",
+   "bas": "YÜZSÜZ",
+   "fx": "toz",
+   "img": [
+    "a black masked ghost offering gold coins",
+    "a huge monster eating food in a bathhouse, chaos"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Haku yaralı bir ejderhaya dönüşüyor. Chihiro onu kurtarmak için trenle uzaklara gidiyor.",
+   "bas": "TREN",
+   "fx": "damla",
+   "img": [
+    "a white dragon wounded flying in the sky",
+    "a train crossing a flooded sea at sunset with silent passengers"
+   ]
+  },
+  {
+   "txt": "Chihiro, Haku'nun gerçek adını hatırlıyor: o çocukken düştüğü nehrin ruhu.",
+   "bas": "ASIL AD",
+   "fx": "isik",
+   "img": [
+    "a girl riding a white dragon through the night sky",
+    "scales falling off a dragon turning into a boy"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Domuzların içinde anne babasını doğru tahmin ediyor ve tünelden eve dönüyor.",
+   "bas": "EVE DÖNÜŞ",
+   "fx": "isik",
+   "img": [
+    "a girl looking at a group of pigs confidently",
+    "a girl walking out of a tunnel back to her family"
+   ]
+  },
+  {
+   "txt": "Sen olsan bu dünyadan nasıl kaçardın? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a red tunnel entrance in tall grass"
+   ],
+   "cta": 1
+  }
+ ]
+}

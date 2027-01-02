@@ -1,0 +1,116 @@
+{
+ "hiz": "+4%",
+ "V": {
+  "film": "DEMİR DEV",
+  "yil": "1999",
+  "alt": "TÜM HİKÂYE TEK VİDEODA"
+ },
+ "tur": "Animasyon / Bilim kurgu",
+ "soru": "Sence bir silah, iyi olmayı seçebilir mi?",
+ "satirlar": [
+  {
+   "txt": "Uzaydan düşen dev bir robot buldu. Herkes ondan korkuyordu ama o sadece bir dost arıyordu.",
+   "bas": "DEV ROBOT",
+   "fx": "isik",
+   "img": [
+    "a giant metal robot standing in a misty forest at night",
+    "a boy looking up at a giant robot in a junkyard"
+   ],
+   "hook": 1
+  },
+  {
+   "txt": "1957, küçük bir Amerikan kasabası. Herkes uzaydan bir saldırı bekliyor.",
+   "bas": "1957",
+   "fx": "isik",
+   "img": [
+    "a small 1950s american coastal town",
+    "people watching a satellite in the night sky"
+   ]
+  },
+  {
+   "txt": "Fırtınalı bir gece gökten bir şey düşüyor. Dokuz yaşındaki Hogarth ormana giriyor.",
+   "bas": "DÜŞÜŞ",
+   "fx": "damla",
+   "img": [
+    "a glowing object falling into the ocean in a storm",
+    "a boy with a flashlight in a dark forest"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Elektrik santralinde kablolara takılmış dev bir robot buluyor ve onu kurtarıyor.",
+   "bas": "KURTARIŞ",
+   "fx": "isik",
+   "img": [
+    "a giant robot tangled in power lines with sparks",
+    "a boy pulling a lever to shut off electricity"
+   ]
+  },
+  {
+   "txt": "Robot metal yiyor. Hogarth onu hurdalığa saklıyor ve ona kelimeler öğretiyor.",
+   "bas": "HURDALIK",
+   "fx": "isik",
+   "img": [
+    "a giant robot eating old cars in a junkyard",
+    "a boy teaching a robot to read comics"
+   ]
+  },
+  {
+   "txt": "Hükümet ajanı robotun izini sürüyor. Onu tehlikeli bir silah sanıyor.",
+   "bas": "AJAN",
+   "fx": "toz",
+   "img": [
+    "a suspicious agent with a hat spying in a diner",
+    "army trucks and tanks arriving at a town"
+   ]
+  },
+  {
+   "txt": "Bir oyun sırasında robotun içindeki silah sistemi açılıyor. O aslında bir savaş makinesi.",
+   "bas": "SİLAH",
+   "fx": "toz",
+   "img": [
+    "a robot's eyes glowing red as cannons emerge from its body",
+    "a frightened boy in a forest"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Ordu saldırıyor. Robot öfkelenip karşılık veriyor ama Hogarth onu sakinleştiriyor.",
+   "bas": "SALDIRI",
+   "fx": "toz",
+   "img": [
+    "tanks firing at a giant robot in a town square",
+    "a boy standing between a robot and tanks"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Yanlışlıkla kasabaya bir füze ateşleniyor. Herkes yok olacak.",
+   "bas": "FÜZE",
+   "fx": "isik",
+   "img": [
+    "a missile flying into the sky over a town",
+    "people screaming looking at the sky"
+   ],
+   "sars": 1
+  },
+  {
+   "txt": "Robot, Hogarth'ın sözünü hatırlıyor: Ne olmak istersen o olursun. Füzeye doğru uçuyor ve kasabayı kurtarıyor.",
+   "bas": "KAHRAMAN",
+   "fx": "isik",
+   "img": [
+    "a giant robot flying into space toward a missile, smiling",
+    "a huge explosion high in the sky like a star"
+   ]
+  },
+  {
+   "txt": "Sence bir silah, iyi olmayı seçebilir mi? Yoruma yaz.",
+   "bas": "SENCE?",
+   "fx": "isik",
+   "img": [
+    "a robot's bolt on snowy ice glowing"
+   ],
+   "cta": 1
+  }
+ ]
+}
